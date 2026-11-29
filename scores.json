@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:38:18.924Z",
+  "generatedAt": "2026-11-29T23:56:18.953Z",
   "snapshotDate": "2026-11-29",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -574,6 +574,40 @@
       }
     },
     {
+      "tag": "#QU0VVP8RJ",
+      "name": "DaHairyVeer",
+      "role": "coLeader",
+      "th": 11,
+      "firstSeen": "2026-09-30",
+      "daysPresent": 60,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 17,
+      "warsTotal": 43,
+      "clan": {
+        "total": 67,
+        "pillars": {
+          "donations": 41,
+          "raids": 78,
+          "loot": 93
+        },
+        "tier": "Rare"
+      },
+      "war": {
+        "total": 84.1,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 100,
+          "performance": 60
+        },
+        "available": 10,
+        "used": 10,
+        "misses": 0,
+        "tier": "Epic"
+      }
+    },
+    {
       "tag": "#LCVCL0LU0",
       "name": "Limeranch",
       "role": "coLeader",
@@ -639,40 +673,6 @@
         "used": 4,
         "misses": 6,
         "tier": "Uncommon"
-      }
-    },
-    {
-      "tag": "#QU0VVP8RJ",
-      "name": "DaHairyVeer",
-      "role": "coLeader",
-      "th": 11,
-      "firstSeen": "2026-09-30",
-      "daysPresent": 60,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 17,
-      "warsTotal": 43,
-      "clan": {
-        "total": 62.5,
-        "pillars": {
-          "donations": 30,
-          "raids": 78,
-          "loot": 93
-        },
-        "tier": "Rare"
-      },
-      "war": {
-        "total": 84.1,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 60
-        },
-        "available": 10,
-        "used": 10,
-        "misses": 0,
-        "tier": "Epic"
       }
     },
     {
