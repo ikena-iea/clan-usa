@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:34:47.162Z",
+  "generatedAt": "2026-11-29T17:38:18.924Z",
   "snapshotDate": "2026-11-29",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -132,6 +132,40 @@
       }
     },
     {
+      "tag": "#GYC8Q2R20",
+      "name": "lucky",
+      "role": "admin",
+      "th": 13,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 124,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 30,
+      "warsTotal": 43,
+      "clan": {
+        "total": 94.4,
+        "pillars": {
+          "donations": 96,
+          "raids": 100,
+          "loot": 85
+        },
+        "tier": "Legendary"
+      },
+      "war": {
+        "total": 75.7,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 90,
+          "performance": 54
+        },
+        "available": 10,
+        "used": 9,
+        "misses": 1,
+        "tier": "Epic"
+      }
+    },
+    {
       "tag": "#2299L899V",
       "name": "Dr.B00m",
       "role": "admin",
@@ -203,7 +237,7 @@
       "tag": "#9Y8JCVPGL",
       "name": ",,,",
       "role": "admin",
-      "th": 18,
+      "th": 19,
       "firstSeen": "2026-09-18",
       "daysPresent": 72,
       "inGrace": false,
@@ -401,40 +435,6 @@
         "used": 8,
         "misses": 2,
         "tier": "Rare"
-      }
-    },
-    {
-      "tag": "#GYC8Q2R20",
-      "name": "lucky",
-      "role": "admin",
-      "th": 13,
-      "firstSeen": "2026-07-28",
-      "daysPresent": 124,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 30,
-      "warsTotal": 43,
-      "clan": {
-        "total": 89.1,
-        "pillars": {
-          "donations": 82,
-          "raids": 100,
-          "loot": 85
-        },
-        "tier": "Legendary"
-      },
-      "war": {
-        "total": 75.7,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 90,
-          "performance": 54
-        },
-        "available": 10,
-        "used": 9,
-        "misses": 1,
-        "tier": "Epic"
       }
     },
     {
@@ -687,9 +687,9 @@
       "warsJoined": 15,
       "warsTotal": 43,
       "clan": {
-        "total": 59.7,
+        "total": 61.2,
         "pillars": {
-          "donations": 21,
+          "donations": 25,
           "raids": 100,
           "loot": 66
         },
@@ -913,6 +913,40 @@
       }
     },
     {
+      "tag": "#LQV9Q00R2",
+      "name": "Electro Dragon",
+      "role": "member",
+      "th": 15,
+      "firstSeen": "2026-11-10",
+      "daysPresent": 19,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 3,
+      "warsTotal": 43,
+      "clan": {
+        "total": 23.4,
+        "pillars": {
+          "donations": 58,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": 85.7,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 88,
+          "performance": 83
+        },
+        "available": 6,
+        "used": 6,
+        "misses": 0,
+        "tier": "Legendary"
+      }
+    },
+    {
       "tag": "#YJCYRGRU",
       "name": "JoAaKeR",
       "role": "admin",
@@ -944,40 +978,6 @@
         "used": 5,
         "misses": 5,
         "tier": "Uncommon"
-      }
-    },
-    {
-      "tag": "#LQV9Q00R2",
-      "name": "Electro Dragon",
-      "role": "member",
-      "th": 15,
-      "firstSeen": "2026-11-10",
-      "daysPresent": 19,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 3,
-      "warsTotal": 43,
-      "clan": {
-        "total": 22.6,
-        "pillars": {
-          "donations": 56,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Common"
-      },
-      "war": {
-        "total": 85.7,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 88,
-          "performance": 83
-        },
-        "available": 6,
-        "used": 6,
-        "misses": 0,
-        "tier": "Legendary"
       }
     },
     {
@@ -1561,7 +1561,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 0,
+          "donations": 100,
           "raids": null,
           "loot": null
         },
