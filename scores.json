@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:24:22.545Z",
+  "generatedAt": "2026-11-29T08:34:47.162Z",
   "snapshotDate": "2026-11-29",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -687,13 +687,13 @@
       "warsJoined": 15,
       "warsTotal": 43,
       "clan": {
-        "total": 51.4,
+        "total": 59.7,
         "pillars": {
-          "donations": 0,
+          "donations": 21,
           "raids": 100,
           "loot": 66
         },
-        "tier": "Uncommon"
+        "tier": "Rare"
       },
       "war": {
         "total": 40.7,
@@ -981,6 +981,39 @@
       }
     },
     {
+      "tag": "#P9JRU9GY2",
+      "name": "yuwen",
+      "role": "member",
+      "th": 13,
+      "firstSeen": "2026-11-11",
+      "daysPresent": 18,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 0,
+      "warsTotal": 43,
+      "clan": {
+        "total": 16.7,
+        "pillars": {
+          "donations": 42,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": null,
+        "status": "New",
+        "pillars": {
+          "reliability": null,
+          "performance": null
+        },
+        "available": 0,
+        "used": 0,
+        "misses": 0,
+        "tier": null
+      }
+    },
+    {
       "tag": "#G8VGPGY8J",
       "name": "asap",
       "role": "admin",
@@ -1047,39 +1080,6 @@
       }
     },
     {
-      "tag": "#P9JRU9GY2",
-      "name": "yuwen",
-      "role": "member",
-      "th": 13,
-      "firstSeen": "2026-11-11",
-      "daysPresent": 18,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 0,
-      "warsTotal": 43,
-      "clan": {
-        "total": 8.8,
-        "pillars": {
-          "donations": 22,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Common"
-      },
-      "war": {
-        "total": null,
-        "status": "New",
-        "pillars": {
-          "reliability": null,
-          "performance": null
-        },
-        "available": 0,
-        "used": 0,
-        "misses": 0,
-        "tier": null
-      }
-    },
-    {
       "tag": "#R0LJC8GJG",
       "name": "lemonyakult",
       "role": "member",
@@ -1117,7 +1117,7 @@
       "tag": "#LVCJPGLQC",
       "name": "KhanSher",
       "role": "admin",
-      "th": 17,
+      "th": 18,
       "firstSeen": "2026-10-23",
       "daysPresent": 37,
       "inGrace": false,
@@ -1295,7 +1295,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 0,
+          "donations": 100,
           "raids": null,
           "loot": null
         },
@@ -1328,7 +1328,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 0,
+          "donations": 100,
           "raids": null,
           "loot": null
         },
@@ -1412,6 +1412,39 @@
         "available": 6,
         "used": 0,
         "misses": 6,
+        "tier": null
+      }
+    },
+    {
+      "tag": "#LPVVJURPJ",
+      "name": "K. L. P",
+      "role": "member",
+      "th": 13,
+      "firstSeen": "2026-11-29",
+      "daysPresent": 1,
+      "inGrace": true,
+      "gracePeriodEndsIn": 13,
+      "warsJoined": 0,
+      "warsTotal": 43,
+      "clan": {
+        "total": null,
+        "pillars": {
+          "donations": 0,
+          "raids": null,
+          "loot": null
+        },
+        "tier": null
+      },
+      "war": {
+        "total": null,
+        "status": "New",
+        "pillars": {
+          "reliability": null,
+          "performance": null
+        },
+        "available": 0,
+        "used": 0,
+        "misses": 0,
         "tier": null
       }
     },

@@ -1,8 +1,8 @@
 {
   "date": "2026-11-29",
-  "capturedAt": "2026-11-29T00:24:21.934Z",
+  "capturedAt": "2026-11-29T08:34:46.595Z",
   "clanLevel": 10,
-  "memberCount": 46,
+  "memberCount": 47,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -21,9 +21,9 @@
       "role": "admin",
       "th": 17,
       "expLevel": 272,
-      "trophies": 92,
+      "trophies": 111,
       "donations": 1344,
-      "donationsReceived": 2610,
+      "donationsReceived": 2615,
       "capitalContributions": 0
     },
     {
@@ -32,8 +32,8 @@
       "role": "admin",
       "th": 18,
       "expLevel": 218,
-      "trophies": 333,
-      "donations": 2127,
+      "trophies": 361,
+      "donations": 2129,
       "donationsReceived": 295,
       "capitalContributions": 0
     },
@@ -55,7 +55,7 @@
       "th": 17,
       "expLevel": 171,
       "trophies": 115,
-      "donations": 421,
+      "donations": 431,
       "donationsReceived": 860,
       "capitalContributions": 0
     },
@@ -88,8 +88,8 @@
       "th": 16,
       "expLevel": 150,
       "trophies": 393,
-      "donations": 2671,
-      "donationsReceived": 2756,
+      "donations": 2724,
+      "donationsReceived": 2839,
       "capitalContributions": 0
     },
     {
@@ -111,7 +111,7 @@
       "expLevel": 142,
       "trophies": 466,
       "donations": 2574,
-      "donationsReceived": 1802,
+      "donationsReceived": 1915,
       "capitalContributions": 0
     },
     {
@@ -130,7 +130,7 @@
       "name": "jude",
       "role": "admin",
       "th": 14,
-      "expLevel": 126,
+      "expLevel": 127,
       "trophies": 400,
       "donations": 260,
       "donationsReceived": 0,
@@ -155,7 +155,7 @@
       "expLevel": 185,
       "trophies": 413,
       "donations": 143,
-      "donationsReceived": 498,
+      "donationsReceived": 581,
       "capitalContributions": 0
     },
     {
@@ -176,8 +176,8 @@
       "th": 15,
       "expLevel": 214,
       "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 159,
+      "donations": 81,
+      "donationsReceived": 318,
       "capitalContributions": 0
     },
     {
@@ -186,9 +186,9 @@
       "role": "member",
       "th": 15,
       "expLevel": 178,
-      "trophies": 235,
-      "donations": 0,
-      "donationsReceived": 0,
+      "trophies": 251,
+      "donations": 106,
+      "donationsReceived": 53,
       "capitalContributions": 0
     },
     {
@@ -240,7 +240,7 @@
       "name": "thegodlynoob",
       "role": "admin",
       "th": 13,
-      "expLevel": 110,
+      "expLevel": 111,
       "trophies": 308,
       "donations": 3,
       "donationsReceived": 0,
@@ -265,6 +265,17 @@
       "expLevel": 101,
       "trophies": 0,
       "donations": 409,
+      "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#LPVVJURPJ",
+      "name": "K. L. P",
+      "role": "member",
+      "th": 13,
+      "expLevel": 140,
+      "trophies": 250,
+      "donations": 130,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -308,8 +319,8 @@
       "th": 13,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 53,
-      "donationsReceived": 839,
+      "donations": 100,
+      "donationsReceived": 886,
       "capitalContributions": 0
     },
     {
@@ -320,7 +331,7 @@
       "expLevel": 103,
       "trophies": 0,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 47,
       "capitalContributions": 0
     },
     {
@@ -328,8 +339,8 @@
       "name": "thenerve",
       "role": "admin",
       "th": 13,
-      "expLevel": 117,
-      "trophies": 72,
+      "expLevel": 118,
+      "trophies": 103,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -340,7 +351,7 @@
       "role": "coLeader",
       "th": 11,
       "expLevel": 74,
-      "trophies": 361,
+      "trophies": 378,
       "donations": 118,
       "donationsReceived": 1723,
       "capitalContributions": 0
@@ -374,7 +385,7 @@
       "th": 15,
       "expLevel": 223,
       "trophies": 0,
-      "donations": 0,
+      "donations": 83,
       "donationsReceived": 371,
       "capitalContributions": 0
     },
@@ -382,7 +393,7 @@
       "tag": "#LVCJPGLQC",
       "name": "KhanSher",
       "role": "admin",
-      "th": 17,
+      "th": 18,
       "expLevel": 169,
       "trophies": 0,
       "donations": 0,
@@ -396,7 +407,7 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 1739,
+      "donations": 1850,
       "donationsReceived": 629,
       "capitalContributions": 0
     },
@@ -430,7 +441,7 @@
       "expLevel": 186,
       "trophies": 0,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 33,
       "capitalContributions": 0
     },
     {
