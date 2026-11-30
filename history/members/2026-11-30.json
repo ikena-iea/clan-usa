@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
-  "capturedAt": "2026-11-30T07:54:25.946Z",
+  "capturedAt": "2026-11-30T21:09:56.800Z",
   "clanLevel": 10,
-  "memberCount": 46,
+  "memberCount": 45,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -10,9 +10,20 @@
       "role": "admin",
       "th": 18,
       "expLevel": 237,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
+      "trophies": 21,
+      "donations": 40,
+      "donationsReceived": 89,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#28UUJQGVC",
+      "name": "Kickass",
+      "role": "admin",
+      "th": 18,
+      "expLevel": 219,
+      "trophies": 26,
+      "donations": 2,
+      "donationsReceived": 59,
       "capitalContributions": 0
     },
     {
@@ -27,24 +38,13 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#28UUJQGVC",
-      "name": "Kickass",
-      "role": "admin",
-      "th": 18,
-      "expLevel": 219,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#92L2Y2JG",
       "name": "Seth",
       "role": "admin",
       "th": 17,
       "expLevel": 219,
       "trophies": 0,
-      "donations": 0,
+      "donations": 30,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -87,9 +87,9 @@
       "role": "admin",
       "th": 16,
       "expLevel": 151,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
+      "trophies": 171,
+      "donations": 60,
+      "donationsReceived": 51,
       "capitalContributions": 0
     },
     {
@@ -98,9 +98,9 @@
       "role": "admin",
       "th": 16,
       "expLevel": 182,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
+      "trophies": 120,
+      "donations": 79,
+      "donationsReceived": 103,
       "capitalContributions": 0
     },
     {
@@ -131,7 +131,7 @@
       "role": "admin",
       "th": 14,
       "expLevel": 127,
-      "trophies": 0,
+      "trophies": 26,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -153,7 +153,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 185,
-      "trophies": 0,
+      "trophies": 19,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -164,7 +164,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 183,
-      "trophies": 0,
+      "trophies": 23,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -176,7 +176,18 @@
       "th": 15,
       "expLevel": 214,
       "trophies": 0,
-      "donations": 40,
+      "donations": 91,
+      "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GRGL2UUUJ",
+      "name": "Toslim",
+      "role": "admin",
+      "th": 13,
+      "expLevel": 122,
+      "trophies": 80,
+      "donations": 113,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -189,17 +200,6 @@
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#PL9J2JC22",
-      "name": "simon",
-      "role": "member",
-      "th": 15,
-      "expLevel": 178,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 40,
       "capitalContributions": 0
     },
     {
@@ -225,12 +225,12 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#GRGL2UUUJ",
-      "name": "Toslim",
-      "role": "admin",
-      "th": 13,
-      "expLevel": 122,
-      "trophies": 0,
+      "tag": "#LUV2VPQ0P",
+      "name": "Hilkeröderjunge",
+      "role": "member",
+      "th": 14,
+      "expLevel": 140,
+      "trophies": 13,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -241,18 +241,7 @@
       "role": "admin",
       "th": 13,
       "expLevel": 111,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#LUV2VPQ0P",
-      "name": "Hilkeröderjunge",
-      "role": "member",
-      "th": 14,
-      "expLevel": 140,
-      "trophies": 0,
+      "trophies": 9,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -340,7 +329,7 @@
       "role": "coLeader",
       "th": 11,
       "expLevel": 75,
-      "trophies": 0,
+      "trophies": 10,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -396,7 +385,7 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 55,
+      "donations": 63,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -429,8 +418,8 @@
       "th": 18,
       "expLevel": 186,
       "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
+      "donations": 44,
+      "donationsReceived": 55,
       "capitalContributions": 0
     },
     {
@@ -507,7 +496,7 @@
       "expLevel": 242,
       "trophies": 0,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 60,
       "capitalContributions": 0
     }
   ]

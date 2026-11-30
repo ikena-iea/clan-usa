@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:54:26.516Z",
+  "generatedAt": "2026-11-30T21:09:57.471Z",
   "snapshotDate": "2026-11-30",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -1344,39 +1344,6 @@
         },
         "available": 0,
         "used": 0,
-        "misses": 0,
-        "tier": null
-      }
-    },
-    {
-      "tag": "#PL9J2JC22",
-      "name": "simon",
-      "role": "member",
-      "th": 15,
-      "firstSeen": "2026-11-27",
-      "daysPresent": 3,
-      "inGrace": true,
-      "gracePeriodEndsIn": 11,
-      "warsJoined": 1,
-      "warsTotal": 44,
-      "clan": {
-        "total": null,
-        "pillars": {
-          "donations": 100,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": null
-      },
-      "war": {
-        "total": null,
-        "status": "New",
-        "pillars": {
-          "reliability": null,
-          "performance": null
-        },
-        "available": 2,
-        "used": 2,
         "misses": 0,
         "tier": null
       }
