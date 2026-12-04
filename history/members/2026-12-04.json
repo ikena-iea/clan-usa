@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "capturedAt": "2026-12-04T07:43:40.064Z",
+  "capturedAt": "2026-12-04T16:50:52.254Z",
   "clanLevel": 10,
   "memberCount": 44,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 237,
-      "trophies": 429,
+      "trophies": 577,
       "donations": 80,
       "donationsReceived": 148,
       "capitalContributions": 0
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 219,
-      "trophies": 136,
+      "trophies": 163,
       "donations": 223,
       "donationsReceived": 59,
       "capitalContributions": 0
@@ -34,7 +34,7 @@
       "expLevel": 272,
       "trophies": 0,
       "donations": 0,
-      "donationsReceived": 55,
+      "donationsReceived": 110,
       "capitalContributions": 0
     },
     {
@@ -54,7 +54,7 @@
       "role": "admin",
       "th": 19,
       "expLevel": 205,
-      "trophies": 270,
+      "trophies": 301,
       "donations": 59,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -64,7 +64,7 @@
       "name": "Limeranch",
       "role": "coLeader",
       "th": 18,
-      "expLevel": 156,
+      "expLevel": 157,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -109,7 +109,7 @@
       "role": "admin",
       "th": 16,
       "expLevel": 182,
-      "trophies": 249,
+      "trophies": 259,
       "donations": 111,
       "donationsReceived": 156,
       "capitalContributions": 0
@@ -120,7 +120,7 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 137,
-      "trophies": 9,
+      "trophies": 18,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -164,7 +164,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 183,
-      "trophies": 93,
+      "trophies": 111,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -230,7 +230,7 @@
       "role": "member",
       "th": 14,
       "expLevel": 129,
-      "trophies": 55,
+      "trophies": 76,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -263,7 +263,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 111,
-      "trophies": 38,
+      "trophies": 78,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -328,7 +328,7 @@
       "name": "samia",
       "role": "member",
       "th": 9,
-      "expLevel": 49,
+      "expLevel": 50,
       "trophies": 221,
       "donations": 0,
       "donationsReceived": 0,
@@ -484,7 +484,7 @@
       "th": 19,
       "expLevel": 242,
       "trophies": 0,
-      "donations": 0,
+      "donations": 55,
       "donationsReceived": 124,
       "capitalContributions": 0
     }
