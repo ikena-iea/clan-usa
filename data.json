@@ -1,32 +1,44 @@
 {
   "clanTag": "#2CGG82GUJ",
   "season": "2026-12-02",
-  "fetchedAt": "2026-12-04T16:50:51.921Z",
+  "fetchedAt": "2026-12-04T23:45:37.221Z",
   "totalRounds": 7,
   "rounds": [
     {
       "round": 1,
-      "state": "inWar",
+      "state": "warEnded",
       "teamSize": 30,
       "opponent": "GAME OVER",
       "opponentTag": "#2RCYQQ2QV",
       "ourStars": 54,
-      "theirStars": 57,
+      "theirStars": 66,
       "ourDestruction": 65.6,
-      "theirDestruction": 66.3,
+      "theirDestruction": 76.3,
       "endTime": "20261204T194153.000Z"
     },
     {
       "round": 2,
-      "state": "preparation",
+      "state": "inWar",
       "teamSize": 30,
       "opponent": "black coc",
       "opponentTag": "#2LL2PQPCY",
+      "ourStars": 18,
+      "theirStars": 3,
+      "ourDestruction": 20,
+      "theirDestruction": 3.3333333333333335,
+      "endTime": "20261205T195002.000Z"
+    },
+    {
+      "round": 3,
+      "state": "preparation",
+      "teamSize": 30,
+      "opponent": "✨️صراع العروش✨️",
+      "opponentTag": "#2JCCQPJV8",
       "ourStars": 0,
       "theirStars": 0,
       "ourDestruction": 0,
       "theirDestruction": 0,
-      "endTime": "20261205T195002.000Z"
+      "endTime": "20261206T195006.000Z"
     }
   ],
   "attacks": [
@@ -92,8 +104,8 @@
       "dmap": null,
       "stars": 0,
       "dest": 0,
-      "missed": false,
-      "pending": true
+      "missed": true,
+      "pending": false
     },
     {
       "round": 1,
@@ -105,8 +117,8 @@
       "dmap": null,
       "stars": 0,
       "dest": 0,
-      "missed": false,
-      "pending": true
+      "missed": true,
+      "pending": false
     },
     {
       "round": 1,
@@ -144,8 +156,8 @@
       "dmap": null,
       "stars": 0,
       "dest": 0,
-      "missed": false,
-      "pending": true
+      "missed": true,
+      "pending": false
     },
     {
       "round": 1,
@@ -183,8 +195,8 @@
       "dmap": null,
       "stars": 0,
       "dest": 0,
-      "missed": false,
-      "pending": true
+      "missed": true,
+      "pending": false
     },
     {
       "round": 1,
@@ -287,8 +299,8 @@
       "dmap": null,
       "stars": 0,
       "dest": 0,
-      "missed": false,
-      "pending": true
+      "missed": true,
+      "pending": false
     },
     {
       "round": 1,
@@ -339,8 +351,8 @@
       "dmap": null,
       "stars": 0,
       "dest": 0,
-      "missed": false,
-      "pending": true
+      "missed": true,
+      "pending": false
     },
     {
       "round": 1,
@@ -378,8 +390,8 @@
       "dmap": null,
       "stars": 0,
       "dest": 0,
-      "missed": false,
-      "pending": true
+      "missed": true,
+      "pending": false
     },
     {
       "round": 1,
@@ -419,6 +431,396 @@
       "dest": 100,
       "missed": false,
       "pending": false
+    },
+    {
+      "round": 2,
+      "name": "FHM",
+      "tag": "#RYLL90GG",
+      "ath": 15,
+      "dth": null,
+      "amap": 12,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Limeranch",
+      "tag": "#LCVCL0LU0",
+      "ath": 18,
+      "dth": null,
+      "amap": 9,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "DROGBA",
+      "tag": "#YCUPQPCY2",
+      "ath": 16,
+      "dth": null,
+      "amap": 10,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "THE ROCK",
+      "tag": "#QLV80QQCY",
+      "ath": 15,
+      "dth": null,
+      "amap": 13,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Oso",
+      "tag": "#QV9LVYCUR",
+      "ath": 15,
+      "dth": null,
+      "amap": 14,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Checheng.",
+      "tag": "#8YCVGRC08",
+      "ath": 17,
+      "dth": null,
+      "amap": 5,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Kickass",
+      "tag": "#28UUJQGVC",
+      "ath": 18,
+      "dth": null,
+      "amap": 6,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "thegodlynoob",
+      "tag": "#PJ22QYY22",
+      "ath": 13,
+      "dth": null,
+      "amap": 21,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Baba Ganoush",
+      "tag": "#P29Y2RLYL",
+      "ath": 17,
+      "dth": null,
+      "amap": 8,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Aaron",
+      "tag": "#Q8QPY2L2",
+      "ath": 19,
+      "dth": 17,
+      "amap": 1,
+      "dmap": 1,
+      "stars": 3,
+      "dest": 100,
+      "missed": false,
+      "pending": false
+    },
+    {
+      "round": 2,
+      "name": "lemonyakult",
+      "tag": "#R0LJC8GJG",
+      "ath": 13,
+      "dth": null,
+      "amap": 25,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "ريتاج احمد",
+      "tag": "#GV2LCQPYC",
+      "ath": 13,
+      "dth": null,
+      "amap": 24,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "lucky",
+      "tag": "#GYC8Q2R20",
+      "ath": 13,
+      "dth": null,
+      "amap": 23,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "DaHairyVeer",
+      "tag": "#QU0VVP8RJ",
+      "ath": 11,
+      "dth": 13,
+      "amap": 29,
+      "dmap": 29,
+      "stars": 3,
+      "dest": 100,
+      "missed": false,
+      "pending": false
+    },
+    {
+      "round": 2,
+      "name": "Schlitz",
+      "tag": "#CVLPRGYY",
+      "ath": 16,
+      "dth": null,
+      "amap": 11,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "L Lawliet",
+      "tag": "#QUV9Q9VC",
+      "ath": 18,
+      "dth": 16,
+      "amap": 3,
+      "dmap": 2,
+      "stars": 3,
+      "dest": 100,
+      "missed": false,
+      "pending": false
+    },
+    {
+      "round": 2,
+      "name": "Meitei",
+      "tag": "#GYVCGJJG2",
+      "ath": 18,
+      "dth": null,
+      "amap": 4,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "zaman777",
+      "tag": "#GC28UJL8L",
+      "ath": 17,
+      "dth": null,
+      "amap": 7,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "DaHairyVeer2",
+      "tag": "#GYVPLJRRL",
+      "ath": 15,
+      "dth": 13,
+      "amap": 17,
+      "dmap": 17,
+      "stars": 3,
+      "dest": 100,
+      "missed": false,
+      "pending": false
+    },
+    {
+      "round": 2,
+      "name": "SayedRrules",
+      "tag": "#PVGPV2CR",
+      "ath": 14,
+      "dth": null,
+      "amap": 19,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Sekhon",
+      "tag": "#2L2LGVR0Y",
+      "ath": 19,
+      "dth": 15,
+      "amap": 2,
+      "dmap": 3,
+      "stars": 3,
+      "dest": 100,
+      "missed": false,
+      "pending": false
+    },
+    {
+      "round": 2,
+      "name": "thenerve",
+      "tag": "#Y9P09C9LR",
+      "ath": 13,
+      "dth": null,
+      "amap": 27,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "LegitN00b98",
+      "tag": "#R8GPLGRVQ",
+      "ath": 13,
+      "dth": null,
+      "amap": 22,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": ",,,",
+      "tag": "#9Y8JCVPGL",
+      "ath": 19,
+      "dth": null,
+      "amap": 16,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Electro Dragon",
+      "tag": "#LQV9Q00R2",
+      "ath": 15,
+      "dth": 13,
+      "amap": 15,
+      "dmap": 15,
+      "stars": 3,
+      "dest": 100,
+      "missed": false,
+      "pending": false
+    },
+    {
+      "round": 2,
+      "name": "samia",
+      "tag": "#R0U9URRJQ",
+      "ath": 9,
+      "dth": null,
+      "amap": 30,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "ano jay",
+      "tag": "#GCGVGG09Q",
+      "ath": 13,
+      "dth": null,
+      "amap": 26,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "cjpick5",
+      "tag": "#QLJ289CPL",
+      "ath": 12,
+      "dth": null,
+      "amap": 28,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "Toslim",
+      "tag": "#GRGL2UUUJ",
+      "ath": 13,
+      "dth": null,
+      "amap": 20,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
+    },
+    {
+      "round": 2,
+      "name": "jude",
+      "tag": "#GGRR02GLG",
+      "ath": 14,
+      "dth": null,
+      "amap": 18,
+      "dmap": null,
+      "stars": 0,
+      "dest": 0,
+      "missed": false,
+      "pending": true
     }
   ]
 }

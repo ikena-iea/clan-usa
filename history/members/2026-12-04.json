@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "capturedAt": "2026-12-04T16:50:52.254Z",
+  "capturedAt": "2026-12-04T23:45:37.441Z",
   "clanLevel": 10,
   "memberCount": 44,
   "members": [
@@ -11,8 +11,8 @@
       "th": 18,
       "expLevel": 237,
       "trophies": 577,
-      "donations": 80,
-      "donationsReceived": 148,
+      "donations": 163,
+      "donationsReceived": 203,
       "capitalContributions": 0
     },
     {
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 219,
-      "trophies": 163,
+      "trophies": 248,
       "donations": 223,
       "donationsReceived": 59,
       "capitalContributions": 0
@@ -89,7 +89,7 @@
       "expLevel": 143,
       "trophies": 449,
       "donations": 181,
-      "donationsReceived": 276,
+      "donationsReceived": 326,
       "capitalContributions": 0
     },
     {
@@ -153,9 +153,9 @@
       "role": "member",
       "th": 15,
       "expLevel": 186,
-      "trophies": 194,
-      "donations": 121,
-      "donationsReceived": 0,
+      "trophies": 217,
+      "donations": 176,
+      "donationsReceived": 83,
       "capitalContributions": 0
     },
     {
@@ -196,7 +196,7 @@
       "name": "Aryak",
       "role": "member",
       "th": 15,
-      "expLevel": 93,
+      "expLevel": 94,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -374,7 +374,7 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 441,
+      "donations": 491,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
