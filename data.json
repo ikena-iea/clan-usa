@@ -1,7 +1,7 @@
 {
   "clanTag": "#2CGG82GUJ",
   "season": "2026-12-02",
-  "fetchedAt": "2026-12-04T23:45:37.221Z",
+  "fetchedAt": "2026-12-05T07:23:19.847Z",
   "totalRounds": 7,
   "rounds": [
     {
@@ -22,10 +22,10 @@
       "teamSize": 30,
       "opponent": "black coc",
       "opponentTag": "#2LL2PQPCY",
-      "ourStars": 18,
-      "theirStars": 3,
-      "ourDestruction": 20,
-      "theirDestruction": 3.3333333333333335,
+      "ourStars": 32,
+      "theirStars": 22,
+      "ourDestruction": 39.53333333333333,
+      "theirDestruction": 26.566666666666666,
       "endTime": "20261205T195002.000Z"
     },
     {
@@ -463,13 +463,13 @@
       "name": "DROGBA",
       "tag": "#YCUPQPCY2",
       "ath": 16,
-      "dth": null,
+      "dth": 14,
       "amap": 10,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 10,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -528,13 +528,13 @@
       "name": "thegodlynoob",
       "tag": "#PJ22QYY22",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 21,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 21,
+      "stars": 1,
+      "dest": 92,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -593,13 +593,13 @@
       "name": "lucky",
       "tag": "#GYC8Q2R20",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 23,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 23,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -658,13 +658,13 @@
       "name": "zaman777",
       "tag": "#GC28UJL8L",
       "ath": 17,
-      "dth": null,
+      "dth": 15,
       "amap": 7,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 4,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -710,13 +710,13 @@
       "name": "thenerve",
       "tag": "#Y9P09C9LR",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 27,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 22,
+      "stars": 1,
+      "dest": 56,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -762,13 +762,13 @@
       "name": "samia",
       "tag": "#R0U9URRJQ",
       "ath": 9,
-      "dth": null,
+      "dth": 13,
       "amap": 30,
-      "dmap": null,
+      "dmap": 30,
       "stars": 0,
-      "dest": 0,
+      "dest": 38,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -801,13 +801,13 @@
       "name": "Toslim",
       "tag": "#GRGL2UUUJ",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 20,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 20,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
