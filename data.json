@@ -1,7 +1,7 @@
 {
   "clanTag": "#2CGG82GUJ",
   "season": "2026-12-02",
-  "fetchedAt": "2026-12-05T07:23:19.847Z",
+  "fetchedAt": "2026-12-05T17:00:19.374Z",
   "totalRounds": 7,
   "rounds": [
     {
@@ -22,10 +22,10 @@
       "teamSize": 30,
       "opponent": "black coc",
       "opponentTag": "#2LL2PQPCY",
-      "ourStars": 32,
-      "theirStars": 22,
-      "ourDestruction": 39.53333333333333,
-      "theirDestruction": 26.566666666666666,
+      "ourStars": 55,
+      "theirStars": 40,
+      "ourDestruction": 64.36666666666666,
+      "theirDestruction": 47.3,
       "endTime": "20261205T195002.000Z"
     },
     {
@@ -450,13 +450,13 @@
       "name": "Limeranch",
       "tag": "#LCVCL0LU0",
       "ath": 18,
-      "dth": null,
+      "dth": 14,
       "amap": 9,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 9,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -515,13 +515,13 @@
       "name": "Kickass",
       "tag": "#28UUJQGVC",
       "ath": 18,
-      "dth": null,
+      "dth": 14,
       "amap": 6,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 6,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -580,13 +580,13 @@
       "name": "ريتاج احمد",
       "tag": "#GV2LCQPYC",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 24,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 30,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -619,13 +619,13 @@
       "name": "Schlitz",
       "tag": "#CVLPRGYY",
       "ath": 16,
-      "dth": null,
+      "dth": 14,
       "amap": 11,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 11,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -645,13 +645,13 @@
       "name": "Meitei",
       "tag": "#GYVCGJJG2",
       "ath": 18,
-      "dth": null,
+      "dth": 13,
       "amap": 4,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 14,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -723,26 +723,26 @@
       "name": "LegitN00b98",
       "tag": "#R8GPLGRVQ",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 22,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 27,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
       "name": ",,,",
       "tag": "#9Y8JCVPGL",
       "ath": 19,
-      "dth": null,
+      "dth": 15,
       "amap": 16,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 5,
+      "stars": 2,
+      "dest": 83,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,
@@ -788,13 +788,13 @@
       "name": "cjpick5",
       "tag": "#QLJ289CPL",
       "ath": 12,
-      "dth": null,
+      "dth": 12,
       "amap": 28,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 28,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 2,

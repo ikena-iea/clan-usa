@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
-  "capturedAt": "2026-12-05T07:23:20.140Z",
+  "capturedAt": "2026-12-05T17:00:19.657Z",
   "clanLevel": 10,
-  "memberCount": 44,
+  "memberCount": 45,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -44,7 +44,7 @@
       "th": 17,
       "expLevel": 220,
       "trophies": 0,
-      "donations": 221,
+      "donations": 235,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -66,7 +66,7 @@
       "th": 18,
       "expLevel": 157,
       "trophies": 0,
-      "donations": 0,
+      "donations": 48,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -89,7 +89,7 @@
       "expLevel": 143,
       "trophies": 476,
       "donations": 246,
-      "donationsReceived": 326,
+      "donationsReceived": 340,
       "capitalContributions": 0
     },
     {
@@ -99,7 +99,7 @@
       "th": 16,
       "expLevel": 152,
       "trophies": 412,
-      "donations": 521,
+      "donations": 551,
       "donationsReceived": 326,
       "capitalContributions": 0
     },
@@ -131,7 +131,7 @@
       "role": "admin",
       "th": 14,
       "expLevel": 127,
-      "trophies": 375,
+      "trophies": 388,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -153,8 +153,8 @@
       "role": "member",
       "th": 15,
       "expLevel": 186,
-      "trophies": 217,
-      "donations": 176,
+      "trophies": 289,
+      "donations": 180,
       "donationsReceived": 83,
       "capitalContributions": 0
     },
@@ -164,7 +164,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 183,
-      "trophies": 111,
+      "trophies": 130,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -176,8 +176,8 @@
       "th": 15,
       "expLevel": 123,
       "trophies": 386,
-      "donations": 30,
-      "donationsReceived": 184,
+      "donations": 77,
+      "donationsReceived": 277,
       "capitalContributions": 0
     },
     {
@@ -187,8 +187,8 @@
       "th": 13,
       "expLevel": 123,
       "trophies": 335,
-      "donations": 448,
-      "donationsReceived": 124,
+      "donations": 493,
+      "donationsReceived": 171,
       "capitalContributions": 0
     },
     {
@@ -218,7 +218,7 @@
       "name": "LegitN00b98",
       "role": "coLeader",
       "th": 13,
-      "expLevel": 101,
+      "expLevel": 102,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -252,9 +252,9 @@
       "role": "member",
       "th": 13,
       "expLevel": 111,
-      "trophies": 78,
+      "trophies": 87,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 45,
       "capitalContributions": 0
     },
     {
@@ -348,7 +348,7 @@
     {
       "tag": "#9Q08VPPQ",
       "name": "Bros118",
-      "role": "member",
+      "role": "admin",
       "th": 15,
       "expLevel": 183,
       "trophies": 0,
@@ -396,8 +396,8 @@
       "th": 18,
       "expLevel": 187,
       "trophies": 0,
-      "donations": 44,
-      "donationsReceived": 436,
+      "donations": 85,
+      "donationsReceived": 521,
       "capitalContributions": 0
     },
     {
@@ -467,6 +467,17 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#PJG2020UV",
+      "name": "bithi bivash",
+      "role": "member",
+      "th": 13,
+      "expLevel": 156,
+      "trophies": 0,
+      "donations": 0,
+      "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#QLJ289CPL",
       "name": "cjpick5",
       "role": "member",
@@ -484,7 +495,7 @@
       "th": 19,
       "expLevel": 242,
       "trophies": 0,
-      "donations": 55,
+      "donations": 110,
       "donationsReceived": 124,
       "capitalContributions": 0
     }

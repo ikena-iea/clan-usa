@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:23:22.666Z",
+  "generatedAt": "2026-12-05T17:00:22.737Z",
   "snapshotDate": "2026-12-05",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -856,9 +856,9 @@
       "warsJoined": 5,
       "warsTotal": 45,
       "clan": {
-        "total": 38.9,
+        "total": 39.4,
         "pillars": {
-          "donations": 97,
+          "donations": 98,
           "raids": 0,
           "loot": 0
         },
@@ -1227,7 +1227,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 75,
+          "donations": 100,
           "raids": null,
           "loot": null
         },
@@ -1349,7 +1349,7 @@
     {
       "tag": "#9Q08VPPQ",
       "name": "Bros118",
-      "role": "member",
+      "role": "admin",
       "th": 15,
       "firstSeen": "2026-12-05",
       "daysPresent": 1,
@@ -1426,7 +1426,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 71,
+          "donations": 100,
           "raids": 0,
           "loot": 0
         },
@@ -1462,6 +1462,39 @@
           "donations": 0,
           "raids": 0,
           "loot": 0
+        },
+        "tier": null
+      },
+      "war": {
+        "total": null,
+        "status": "New",
+        "pillars": {
+          "reliability": null,
+          "performance": null
+        },
+        "available": 0,
+        "used": 0,
+        "misses": 0,
+        "tier": null
+      }
+    },
+    {
+      "tag": "#PJG2020UV",
+      "name": "bithi bivash",
+      "role": "member",
+      "th": 13,
+      "firstSeen": "2026-12-05",
+      "daysPresent": 1,
+      "inGrace": true,
+      "gracePeriodEndsIn": 13,
+      "warsJoined": 0,
+      "warsTotal": 45,
+      "clan": {
+        "total": null,
+        "pillars": {
+          "donations": 0,
+          "raids": null,
+          "loot": null
         },
         "tier": null
       },
