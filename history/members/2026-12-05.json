@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
-  "capturedAt": "2026-12-05T17:00:19.657Z",
+  "capturedAt": "2026-12-05T23:57:37.363Z",
   "clanLevel": 10,
-  "memberCount": 45,
+  "memberCount": 44,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -155,7 +155,7 @@
       "expLevel": 186,
       "trophies": 289,
       "donations": 180,
-      "donationsReceived": 83,
+      "donationsReceived": 166,
       "capitalContributions": 0
     },
     {
@@ -167,17 +167,6 @@
       "trophies": 130,
       "donations": 0,
       "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#R22GR8C08",
-      "name": "BoxFish",
-      "role": "admin",
-      "th": 15,
-      "expLevel": 123,
-      "trophies": 386,
-      "donations": 77,
-      "donationsReceived": 277,
       "capitalContributions": 0
     },
     {
@@ -232,7 +221,7 @@
       "expLevel": 137,
       "trophies": 54,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 78,
       "capitalContributions": 0
     },
     {
@@ -252,9 +241,9 @@
       "role": "member",
       "th": 13,
       "expLevel": 111,
-      "trophies": 87,
-      "donations": 0,
-      "donationsReceived": 45,
+      "trophies": 98,
+      "donations": 53,
+      "donationsReceived": 122,
       "capitalContributions": 0
     },
     {
@@ -330,8 +319,8 @@
       "th": 15,
       "expLevel": 223,
       "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 53,
+      "donations": 83,
+      "donationsReceived": 106,
       "capitalContributions": 0
     },
     {
@@ -374,7 +363,7 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 491,
+      "donations": 574,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -385,7 +374,7 @@
       "th": 16,
       "expLevel": 180,
       "trophies": 0,
-      "donations": 112,
+      "donations": 184,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
