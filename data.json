@@ -1,7 +1,7 @@
 {
   "clanTag": "#2CGG82GUJ",
   "season": "2026-12-02",
-  "fetchedAt": "2026-12-05T23:57:37.031Z",
+  "fetchedAt": "2026-12-06T07:14:39.063Z",
   "totalRounds": 7,
   "rounds": [
     {
@@ -34,10 +34,10 @@
       "teamSize": 30,
       "opponent": "✨️صراع العروش✨️",
       "opponentTag": "#2JCCQPJV8",
-      "ourStars": 14,
-      "theirStars": 20,
-      "ourDestruction": 15.933333333333334,
-      "theirDestruction": 25.1,
+      "ourStars": 41,
+      "theirStars": 30,
+      "ourDestruction": 48.8,
+      "theirDestruction": 38.53333333333333,
       "endTime": "20261206T195006.000Z"
     },
     {
@@ -878,13 +878,13 @@
       "name": "DROGBA",
       "tag": "#YCUPQPCY2",
       "ath": 16,
-      "dth": null,
+      "dth": 13,
       "amap": 10,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 10,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
@@ -943,39 +943,39 @@
       "name": "Aaron",
       "tag": "#Q8QPY2L2",
       "ath": 19,
-      "dth": null,
+      "dth": 15,
       "amap": 1,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 1,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
       "name": "lemonyakult",
       "tag": "#R0LJC8GJG",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 25,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 26,
+      "stars": 2,
+      "dest": 94,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
       "name": "lucky",
       "tag": "#GYC8Q2R20",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 23,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 23,
+      "stars": 2,
+      "dest": 93,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
@@ -995,39 +995,39 @@
       "name": "Ikena",
       "tag": "#R292L228Q",
       "ath": 14,
-      "dth": null,
+      "dth": 13,
       "amap": 17,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 17,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
       "name": "DaHairyVeer",
       "tag": "#QU0VVP8RJ",
       "ath": 11,
-      "dth": null,
+      "dth": 11,
       "amap": 29,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 29,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
       "name": "Schlitz",
       "tag": "#CVLPRGYY",
       "ath": 16,
-      "dth": null,
+      "dth": 13,
       "amap": 11,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 11,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
@@ -1164,13 +1164,13 @@
       "name": "samia",
       "tag": "#R0U9URRJQ",
       "ath": 9,
-      "dth": null,
+      "dth": 8,
       "amap": 30,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 30,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
@@ -1203,26 +1203,26 @@
       "name": "Toslim",
       "tag": "#GRGL2UUUJ",
       "ath": 13,
-      "dth": null,
+      "dth": 13,
       "amap": 20,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 20,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 3,
       "name": "jude",
       "tag": "#GGRR02GLG",
       "ath": 14,
-      "dth": null,
+      "dth": 14,
       "amap": 18,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 4,
+      "stars": 2,
+      "dest": 99,
       "missed": false,
-      "pending": true
+      "pending": false
     }
   ]
 }
