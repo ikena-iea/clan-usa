@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "capturedAt": "2026-12-06T16:57:52.343Z",
+  "capturedAt": "2026-12-06T23:13:53.785Z",
   "clanLevel": 10,
-  "memberCount": 44,
+  "memberCount": 45,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -11,7 +11,7 @@
       "th": 18,
       "expLevel": 237,
       "trophies": 597,
-      "donations": 163,
+      "donations": 249,
       "donationsReceived": 203,
       "capitalContributions": 0
     },
@@ -22,8 +22,8 @@
       "th": 18,
       "expLevel": 219,
       "trophies": 271,
-      "donations": 325,
-      "donationsReceived": 123,
+      "donations": 440,
+      "donationsReceived": 242,
       "capitalContributions": 0
     },
     {
@@ -66,7 +66,7 @@
       "th": 18,
       "expLevel": 157,
       "trophies": 0,
-      "donations": 48,
+      "donations": 56,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -89,7 +89,7 @@
       "expLevel": 143,
       "trophies": 486,
       "donations": 431,
-      "donationsReceived": 376,
+      "donationsReceived": 426,
       "capitalContributions": 0
     },
     {
@@ -109,9 +109,9 @@
       "role": "admin",
       "th": 16,
       "expLevel": 182,
-      "trophies": 259,
-      "donations": 111,
-      "donationsReceived": 156,
+      "trophies": 319,
+      "donations": 117,
+      "donationsReceived": 259,
       "capitalContributions": 0
     },
     {
@@ -120,7 +120,7 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 137,
-      "trophies": 254,
+      "trophies": 357,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -144,7 +144,7 @@
       "expLevel": 166,
       "trophies": 0,
       "donations": 106,
-      "donationsReceived": 164,
+      "donationsReceived": 214,
       "capitalContributions": 0
     },
     {
@@ -154,7 +154,7 @@
       "th": 15,
       "expLevel": 186,
       "trophies": 289,
-      "donations": 180,
+      "donations": 230,
       "donationsReceived": 166,
       "capitalContributions": 0
     },
@@ -222,6 +222,17 @@
       "trophies": 54,
       "donations": 0,
       "donationsReceived": 78,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#R9R00GGJJ",
+      "name": "king hosein",
+      "role": "member",
+      "th": 14,
+      "expLevel": 99,
+      "trophies": 10,
+      "donations": 0,
+      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -320,7 +331,7 @@
       "expLevel": 223,
       "trophies": 0,
       "donations": 183,
-      "donationsReceived": 106,
+      "donationsReceived": 159,
       "capitalContributions": 0
     },
     {
@@ -363,8 +374,8 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 574,
-      "donationsReceived": 0,
+      "donations": 682,
+      "donationsReceived": 64,
       "capitalContributions": 0
     },
     {
@@ -374,7 +385,7 @@
       "th": 16,
       "expLevel": 180,
       "trophies": 0,
-      "donations": 184,
+      "donations": 248,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -440,7 +451,7 @@
       "th": 19,
       "expLevel": 255,
       "trophies": 0,
-      "donations": 0,
+      "donations": 2,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
