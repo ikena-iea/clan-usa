@@ -1,0 +1,593 @@
+{
+  "id": "20261205195158000_2CGG82GUJ_vs_2YVLPGG8Y",
+  "source": "cwl",
+  "state": "warEnded",
+  "endTime": "20261207T195155.000Z",
+  "teamSize": 30,
+  "attacksPerMember": 1,
+  "opponent": {
+    "tag": "#2YVLPGG8Y",
+    "name": "Irmandade CL II"
+  },
+  "result": {
+    "ourStars": 54,
+    "theirStars": 55,
+    "ourDestruction": 69.56666666666666,
+    "theirDestruction": 73.16666666666667
+  },
+  "roster": [
+    {
+      "tag": "#92L2Y2JG",
+      "name": "Seth",
+      "th": 17,
+      "mapPosition": 10
+    },
+    {
+      "tag": "#RYLL90GG",
+      "name": "FHM",
+      "th": 15,
+      "mapPosition": 18
+    },
+    {
+      "tag": "#LCVCL0LU0",
+      "name": "Limeranch",
+      "th": 18,
+      "mapPosition": 14
+    },
+    {
+      "tag": "#YCUPQPCY2",
+      "name": "DROGBA",
+      "th": 16,
+      "mapPosition": 15
+    },
+    {
+      "tag": "#QLV80QQCY",
+      "name": "THE ROCK",
+      "th": 15,
+      "mapPosition": 19
+    },
+    {
+      "tag": "#LVCJPGLQC",
+      "name": "KhanSher",
+      "th": 18,
+      "mapPosition": 13
+    },
+    {
+      "tag": "#28UUJQGVC",
+      "name": "Kickass",
+      "th": 18,
+      "mapPosition": 7
+    },
+    {
+      "tag": "#PJ22QYY22",
+      "name": "thegodlynoob",
+      "th": 13,
+      "mapPosition": 35
+    },
+    {
+      "tag": "#Q8QPY2L2",
+      "name": "Aaron",
+      "th": 19,
+      "mapPosition": 1
+    },
+    {
+      "tag": "#R0LJC8GJG",
+      "name": "lemonyakult",
+      "th": 13,
+      "mapPosition": 41
+    },
+    {
+      "tag": "#GYC8Q2R20",
+      "name": "lucky",
+      "th": 13,
+      "mapPosition": 38
+    },
+    {
+      "tag": "#G2G8R9RPC",
+      "name": "gangster1000000",
+      "th": 16,
+      "mapPosition": 17
+    },
+    {
+      "tag": "#R292L228Q",
+      "name": "Ikena",
+      "th": 14,
+      "mapPosition": 24
+    },
+    {
+      "tag": "#QU0VVP8RJ",
+      "name": "DaHairyVeer",
+      "th": 11,
+      "mapPosition": 45
+    },
+    {
+      "tag": "#CVLPRGYY",
+      "name": "Schlitz",
+      "th": 16,
+      "mapPosition": 16
+    },
+    {
+      "tag": "#QUV9Q9VC",
+      "name": "L Lawliet",
+      "th": 18,
+      "mapPosition": 4
+    },
+    {
+      "tag": "#GYVCGJJG2",
+      "name": "Meitei",
+      "th": 18,
+      "mapPosition": 5
+    },
+    {
+      "tag": "#GC28UJL8L",
+      "name": "zaman777",
+      "th": 17,
+      "mapPosition": 8
+    },
+    {
+      "tag": "#R00YJ900G",
+      "name": "Lakers",
+      "th": 13,
+      "mapPosition": 40
+    },
+    {
+      "tag": "#GYVPLJRRL",
+      "name": "DaHairyVeer2",
+      "th": 15,
+      "mapPosition": 23
+    },
+    {
+      "tag": "#PVGPV2CR",
+      "name": "SayedRrules",
+      "th": 14,
+      "mapPosition": 28
+    },
+    {
+      "tag": "#2L2LGVR0Y",
+      "name": "Sekhon",
+      "th": 19,
+      "mapPosition": 2
+    },
+    {
+      "tag": "#Y9P09C9LR",
+      "name": "thenerve",
+      "th": 14,
+      "mapPosition": 43
+    },
+    {
+      "tag": "#R8GPLGRVQ",
+      "name": "LegitN00b98",
+      "th": 13,
+      "mapPosition": 37
+    },
+    {
+      "tag": "#LQV9Q00R2",
+      "name": "Electro Dragon",
+      "th": 15,
+      "mapPosition": 22
+    },
+    {
+      "tag": "#R0U9URRJQ",
+      "name": "samia",
+      "th": 9,
+      "mapPosition": 46
+    },
+    {
+      "tag": "#GCGVGG09Q",
+      "name": "ano jay",
+      "th": 13,
+      "mapPosition": 42
+    },
+    {
+      "tag": "#QLJ289CPL",
+      "name": "cjpick5",
+      "th": 12,
+      "mapPosition": 44
+    },
+    {
+      "tag": "#GRGL2UUUJ",
+      "name": "Toslim",
+      "th": 13,
+      "mapPosition": 34
+    },
+    {
+      "tag": "#GGRR02GLG",
+      "name": "jude",
+      "th": 14,
+      "mapPosition": 25
+    }
+  ],
+  "attacks": [
+    {
+      "attackerTag": "#GYVPLJRRL",
+      "attackerName": "DaHairyVeer2",
+      "attackerTH": 15,
+      "defenderTH": 14,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 1,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#LCVCL0LU0",
+      "attackerName": "Limeranch",
+      "attackerTH": 18,
+      "defenderTH": 15,
+      "stars": 2,
+      "dest": 77,
+      "starsGained": 2,
+      "destGained": 77,
+      "order": 3,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#G2G8R9RPC",
+      "attackerName": "gangster1000000",
+      "attackerTH": 16,
+      "defenderTH": 15,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 4,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#QLJ289CPL",
+      "attackerName": "cjpick5",
+      "attackerTH": 12,
+      "defenderTH": 14,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 9,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#RYLL90GG",
+      "attackerName": "FHM",
+      "attackerTH": 15,
+      "defenderTH": 14,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 10,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#R8GPLGRVQ",
+      "attackerName": "LegitN00b98",
+      "attackerTH": 13,
+      "defenderTH": 14,
+      "stars": 2,
+      "dest": 78,
+      "starsGained": 2,
+      "destGained": 78,
+      "order": 11,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#Q8QPY2L2",
+      "attackerName": "Aaron",
+      "attackerTH": 19,
+      "defenderTH": 17,
+      "stars": 1,
+      "dest": 80,
+      "starsGained": 1,
+      "destGained": 80,
+      "order": 12,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#2L2LGVR0Y",
+      "attackerName": "Sekhon",
+      "attackerTH": 19,
+      "defenderTH": 17,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 14,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#28UUJQGVC",
+      "attackerName": "Kickass",
+      "attackerTH": 18,
+      "defenderTH": 15,
+      "stars": 2,
+      "dest": 97,
+      "starsGained": 2,
+      "destGained": 97,
+      "order": 15,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#GRGL2UUUJ",
+      "attackerName": "Toslim",
+      "attackerTH": 13,
+      "defenderTH": 14,
+      "stars": 2,
+      "dest": 96,
+      "starsGained": 2,
+      "destGained": 96,
+      "order": 18,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#R0U9URRJQ",
+      "attackerName": "samia",
+      "attackerTH": 9,
+      "defenderTH": 12,
+      "stars": 0,
+      "dest": 28,
+      "starsGained": 0,
+      "destGained": 28,
+      "order": 19,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#PJ22QYY22",
+      "attackerName": "thegodlynoob",
+      "attackerTH": 13,
+      "defenderTH": 14,
+      "stars": 2,
+      "dest": 64,
+      "starsGained": 2,
+      "destGained": 64,
+      "order": 22,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#QU0VVP8RJ",
+      "attackerName": "DaHairyVeer",
+      "attackerTH": 11,
+      "defenderTH": 12,
+      "stars": 2,
+      "dest": 91,
+      "starsGained": 2,
+      "destGained": 63,
+      "order": 26,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#GGRR02GLG",
+      "attackerName": "jude",
+      "attackerTH": 14,
+      "defenderTH": 14,
+      "stars": 2,
+      "dest": 97,
+      "starsGained": 2,
+      "destGained": 97,
+      "order": 27,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#YCUPQPCY2",
+      "attackerName": "DROGBA",
+      "attackerTH": 16,
+      "defenderTH": 15,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 29,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#GYVCGJJG2",
+      "attackerName": "Meitei",
+      "attackerTH": 18,
+      "defenderTH": 15,
+      "stars": 2,
+      "dest": 86,
+      "starsGained": 2,
+      "destGained": 86,
+      "order": 32,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#Y9P09C9LR",
+      "attackerName": "thenerve",
+      "attackerTH": 14,
+      "defenderTH": 13,
+      "stars": 1,
+      "dest": 75,
+      "starsGained": 1,
+      "destGained": 75,
+      "order": 34,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#GYC8Q2R20",
+      "attackerName": "lucky",
+      "attackerTH": 13,
+      "defenderTH": 15,
+      "stars": 2,
+      "dest": 87,
+      "starsGained": 2,
+      "destGained": 87,
+      "order": 35,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#CVLPRGYY",
+      "attackerName": "Schlitz",
+      "attackerTH": 16,
+      "defenderTH": 15,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 36,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#QUV9Q9VC",
+      "attackerName": "L Lawliet",
+      "attackerTH": 18,
+      "defenderTH": 16,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 37,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#LQV9Q00R2",
+      "attackerName": "Electro Dragon",
+      "attackerTH": 15,
+      "defenderTH": 14,
+      "stars": 2,
+      "dest": 98,
+      "starsGained": 2,
+      "destGained": 98,
+      "order": 41,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#GC28UJL8L",
+      "attackerName": "zaman777",
+      "attackerTH": 17,
+      "defenderTH": 15,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 42,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#R292L228Q",
+      "attackerName": "Ikena",
+      "attackerTH": 14,
+      "defenderTH": 14,
+      "stars": 3,
+      "dest": 100,
+      "starsGained": 3,
+      "destGained": 100,
+      "order": 45,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#QLV80QQCY",
+      "attackerName": "THE ROCK",
+      "attackerTH": 15,
+      "defenderTH": 14,
+      "stars": 2,
+      "dest": 61,
+      "starsGained": 2,
+      "destGained": 61,
+      "order": 47,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#R0LJC8GJG",
+      "attackerName": "lemonyakult",
+      "attackerTH": 13,
+      "defenderTH": 13,
+      "stars": 1,
+      "dest": 72,
+      "starsGained": 0,
+      "destGained": 0,
+      "order": 48,
+      "missed": false,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#92L2Y2JG",
+      "attackerName": "Seth",
+      "attackerTH": 17,
+      "defenderTH": null,
+      "stars": 0,
+      "dest": 0,
+      "starsGained": 0,
+      "destGained": 0,
+      "order": null,
+      "missed": true,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#LVCJPGLQC",
+      "attackerName": "KhanSher",
+      "attackerTH": 18,
+      "defenderTH": null,
+      "stars": 0,
+      "dest": 0,
+      "starsGained": 0,
+      "destGained": 0,
+      "order": null,
+      "missed": true,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#R00YJ900G",
+      "attackerName": "Lakers",
+      "attackerTH": 13,
+      "defenderTH": null,
+      "stars": 0,
+      "dest": 0,
+      "starsGained": 0,
+      "destGained": 0,
+      "order": null,
+      "missed": true,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#PVGPV2CR",
+      "attackerName": "SayedRrules",
+      "attackerTH": 14,
+      "defenderTH": null,
+      "stars": 0,
+      "dest": 0,
+      "starsGained": 0,
+      "destGained": 0,
+      "order": null,
+      "missed": true,
+      "source": "cwl"
+    },
+    {
+      "attackerTag": "#GCGVGG09Q",
+      "attackerName": "ano jay",
+      "attackerTH": 13,
+      "defenderTH": null,
+      "stars": 0,
+      "dest": 0,
+      "starsGained": 0,
+      "destGained": 0,
+      "order": null,
+      "missed": true,
+      "source": "cwl"
+    }
+  ],
+  "archivedAt": "2026-12-07T21:41:37.936Z"
+}
