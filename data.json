@@ -1,7 +1,7 @@
 {
   "clanTag": "#2CGG82GUJ",
   "season": "2026-12-02",
-  "fetchedAt": "2026-12-06T23:13:53.529Z",
+  "fetchedAt": "2026-12-07T07:46:06.995Z",
   "totalRounds": 7,
   "rounds": [
     {
@@ -46,10 +46,10 @@
       "teamSize": 30,
       "opponent": "Irmandade CL II",
       "opponentTag": "#2YVLPGG8Y",
-      "ourStars": 22,
-      "theirStars": 15,
-      "ourDestruction": 27.733333333333334,
-      "theirDestruction": 20.533333333333335,
+      "ourStars": 44,
+      "theirStars": 39,
+      "ourDestruction": 57.6,
+      "theirDestruction": 51.666666666666664,
       "endTime": "20261207T195155.000Z"
     },
     {
@@ -1280,13 +1280,13 @@
       "name": "DROGBA",
       "tag": "#YCUPQPCY2",
       "ath": 16,
-      "dth": null,
+      "dth": 15,
       "amap": 10,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 10,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
@@ -1332,13 +1332,13 @@
       "name": "thegodlynoob",
       "tag": "#PJ22QYY22",
       "ath": 13,
-      "dth": null,
+      "dth": 14,
       "amap": 21,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 21,
+      "stars": 2,
+      "dest": 64,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
@@ -1371,13 +1371,13 @@
       "name": "lucky",
       "tag": "#GYC8Q2R20",
       "ath": 13,
-      "dth": null,
+      "dth": 15,
       "amap": 23,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 23,
+      "stars": 2,
+      "dest": 87,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
@@ -1410,52 +1410,52 @@
       "name": "DaHairyVeer",
       "tag": "#QU0VVP8RJ",
       "ath": 11,
-      "dth": null,
+      "dth": 12,
       "amap": 29,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 30,
+      "stars": 2,
+      "dest": 91,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
       "name": "Schlitz",
       "tag": "#CVLPRGYY",
       "ath": 16,
-      "dth": null,
+      "dth": 15,
       "amap": 11,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 11,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
       "name": "L Lawliet",
       "tag": "#QUV9Q9VC",
       "ath": 18,
-      "dth": null,
+      "dth": 16,
       "amap": 3,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 4,
+      "stars": 3,
+      "dest": 100,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
       "name": "Meitei",
       "tag": "#GYVCGJJG2",
       "ath": 18,
-      "dth": null,
+      "dth": 15,
       "amap": 4,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 3,
+      "stars": 2,
+      "dest": 86,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
@@ -1527,13 +1527,13 @@
       "name": "thenerve",
       "tag": "#Y9P09C9LR",
       "ath": 14,
-      "dth": null,
+      "dth": 13,
       "amap": 27,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 29,
+      "stars": 1,
+      "dest": 75,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
@@ -1566,13 +1566,13 @@
       "name": "samia",
       "tag": "#R0U9URRJQ",
       "ath": 9,
-      "dth": null,
+      "dth": 12,
       "amap": 30,
-      "dmap": null,
+      "dmap": 30,
       "stars": 0,
-      "dest": 0,
+      "dest": 28,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
@@ -1605,26 +1605,26 @@
       "name": "Toslim",
       "tag": "#GRGL2UUUJ",
       "ath": 13,
-      "dth": null,
+      "dth": 14,
       "amap": 20,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 20,
+      "stars": 2,
+      "dest": 96,
       "missed": false,
-      "pending": true
+      "pending": false
     },
     {
       "round": 4,
       "name": "jude",
       "tag": "#GGRR02GLG",
       "ath": 14,
-      "dth": null,
+      "dth": 14,
       "amap": 18,
-      "dmap": null,
-      "stars": 0,
-      "dest": 0,
+      "dmap": 18,
+      "stars": 2,
+      "dest": 97,
       "missed": false,
-      "pending": true
+      "pending": false
     }
   ]
 }
