@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:30:16.560Z",
+  "generatedAt": "2026-12-09T20:33:37.753Z",
   "snapshotDate": "2026-12-09",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -336,6 +336,40 @@
       }
     },
     {
+      "tag": "#R8GPLGRVQ",
+      "name": "LegitN00b98",
+      "role": "coLeader",
+      "th": 13,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 134,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 44,
+      "warsTotal": 49,
+      "clan": {
+        "total": 81.2,
+        "pillars": {
+          "donations": 77,
+          "raids": 100,
+          "loot": 61
+        },
+        "tier": "Epic"
+      },
+      "war": {
+        "total": 88.6,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 90,
+          "performance": 87
+        },
+        "available": 10,
+        "used": 9,
+        "misses": 1,
+        "tier": "Legendary"
+      }
+    },
+    {
       "tag": "#RYLL90GG",
       "name": "FHM",
       "role": "admin",
@@ -435,40 +469,6 @@
         "used": 9,
         "misses": 1,
         "tier": "Epic"
-      }
-    },
-    {
-      "tag": "#R8GPLGRVQ",
-      "name": "LegitN00b98",
-      "role": "coLeader",
-      "th": 13,
-      "firstSeen": "2026-07-28",
-      "daysPresent": 134,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 44,
-      "warsTotal": 49,
-      "clan": {
-        "total": 75.9,
-        "pillars": {
-          "donations": 64,
-          "raids": 100,
-          "loot": 61
-        },
-        "tier": "Epic"
-      },
-      "war": {
-        "total": 88.6,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 90,
-          "performance": 87
-        },
-        "available": 10,
-        "used": 9,
-        "misses": 1,
-        "tier": "Legendary"
       }
     },
     {
@@ -1058,9 +1058,9 @@
       "warsJoined": 4,
       "warsTotal": 49,
       "clan": {
-        "total": 15.2,
+        "total": 15.7,
         "pillars": {
-          "donations": 38,
+          "donations": 39,
           "raids": 0,
           "loot": 0
         },
@@ -1283,11 +1283,11 @@
       }
     },
     {
-      "tag": "#GRYP88PV",
-      "name": "Kaiquezzy",
+      "tag": "#LVQCGLPYJ",
+      "name": "UMBRELLA",
       "role": "member",
       "th": 16,
-      "firstSeen": "2026-12-08",
+      "firstSeen": "2026-12-09",
       "daysPresent": 1,
       "inGrace": true,
       "gracePeriodEndsIn": 13,
@@ -1316,11 +1316,11 @@
       }
     },
     {
-      "tag": "#QQQYY8J0R",
-      "name": "KING",
+      "tag": "#GRYP88PV",
+      "name": "Kaiquezzy",
       "role": "member",
-      "th": 15,
-      "firstSeen": "2026-12-09",
+      "th": 16,
+      "firstSeen": "2026-12-08",
       "daysPresent": 1,
       "inGrace": true,
       "gracePeriodEndsIn": 13,
@@ -1412,6 +1412,40 @@
         "available": 3,
         "used": 1,
         "misses": 2,
+        "tier": null
+      }
+    },
+    {
+      "tag": "#GCGVGG09Q",
+      "name": "ano jay",
+      "role": "member",
+      "th": 13,
+      "firstSeen": "2026-11-27",
+      "daysPresent": 12,
+      "inGrace": true,
+      "gracePeriodEndsIn": 2,
+      "warsJoined": 5,
+      "warsTotal": 49,
+      "clan": {
+        "total": null,
+        "pillars": {
+          "donations": 0,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": null
+      },
+      "war": {
+        "total": null,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 25,
+          "performance": 50
+        },
+        "available": 6,
+        "used": 1,
+        "misses": 5,
         "tier": null
       }
     },
@@ -1528,7 +1562,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 73,
+          "donations": 93,
           "raids": 55,
           "loot": 76
         },
@@ -1628,7 +1662,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 3,
+          "donations": 60,
           "raids": 100,
           "loot": 76
         },
