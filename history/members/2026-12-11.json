@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "capturedAt": "2026-12-11T03:14:35.472Z",
+  "capturedAt": "2026-12-11T20:41:18.201Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 219,
-      "trophies": 260,
+      "trophies": 308,
       "donations": 864,
       "donationsReceived": 242,
       "capitalContributions": 0
@@ -54,7 +54,7 @@
       "role": "admin",
       "th": 19,
       "expLevel": 205,
-      "trophies": 296,
+      "trophies": 326,
       "donations": 212,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -77,7 +77,7 @@
       "th": 18,
       "expLevel": 157,
       "trophies": 48,
-      "donations": 102,
+      "donations": 125,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -86,9 +86,9 @@
       "name": "Babybae",
       "role": "member",
       "th": 18,
-      "expLevel": 213,
+      "expLevel": 214,
       "trophies": 0,
-      "donations": 55,
+      "donations": 90,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -97,7 +97,7 @@
       "name": "zaman777",
       "role": "admin",
       "th": 17,
-      "expLevel": 172,
+      "expLevel": 173,
       "trophies": 0,
       "donations": 44,
       "donationsReceived": 55,
@@ -120,7 +120,7 @@
       "role": "admin",
       "th": 16,
       "expLevel": 183,
-      "trophies": 260,
+      "trophies": 281,
       "donations": 127,
       "donationsReceived": 471,
       "capitalContributions": 0
@@ -131,7 +131,7 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 137,
-      "trophies": 380,
+      "trophies": 400,
       "donations": 128,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -166,7 +166,7 @@
       "expLevel": 167,
       "trophies": 0,
       "donations": 219,
-      "donationsReceived": 370,
+      "donationsReceived": 443,
       "capitalContributions": 0
     },
     {
@@ -175,7 +175,7 @@
       "role": "member",
       "th": 16,
       "expLevel": 182,
-      "trophies": 190,
+      "trophies": 218,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -198,7 +198,7 @@
       "th": 13,
       "expLevel": 124,
       "trophies": 358,
-      "donations": 493,
+      "donations": 534,
       "donationsReceived": 312,
       "capitalContributions": 0
     },
@@ -230,7 +230,7 @@
       "role": "admin",
       "th": 13,
       "expLevel": 114,
-      "trophies": 303,
+      "trophies": 316,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -285,9 +285,9 @@
       "role": "member",
       "th": 13,
       "expLevel": 112,
-      "trophies": 100,
+      "trophies": 140,
       "donations": 53,
-      "donationsReceived": 122,
+      "donationsReceived": 167,
       "capitalContributions": 0
     },
     {
@@ -350,7 +350,7 @@
       "name": "samia",
       "role": "member",
       "th": 9,
-      "expLevel": 51,
+      "expLevel": 52,
       "trophies": 249,
       "donations": 2,
       "donationsReceived": 0,
@@ -393,7 +393,7 @@
       "tag": "#P29Y2RLYL",
       "name": "Baba Ganoush",
       "role": "member",
-      "th": 17,
+      "th": 18,
       "expLevel": 201,
       "trophies": 0,
       "donations": 3,
@@ -407,7 +407,7 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 936,
+      "donations": 976,
       "donationsReceived": 188,
       "capitalContributions": 0
     },
@@ -440,8 +440,8 @@
       "th": 18,
       "expLevel": 187,
       "trophies": 0,
-      "donations": 146,
-      "donationsReceived": 805,
+      "donations": 176,
+      "donationsReceived": 915,
       "capitalContributions": 0
     },
     {
@@ -506,7 +506,7 @@
       "th": 15,
       "expLevel": 217,
       "trophies": 0,
-      "donations": 112,
+      "donations": 116,
       "donationsReceived": 335,
       "capitalContributions": 0
     },
@@ -535,7 +535,7 @@
     {
       "tag": "#QLJ289CPL",
       "name": "cjpick5",
-      "role": "member",
+      "role": "admin",
       "th": 12,
       "expLevel": 111,
       "trophies": 0,
@@ -550,7 +550,7 @@
       "th": 19,
       "expLevel": 242,
       "trophies": 0,
-      "donations": 308,
+      "donations": 363,
       "donationsReceived": 188,
       "capitalContributions": 0
     }

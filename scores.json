@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:14:40.884Z",
+  "generatedAt": "2026-12-11T20:41:23.504Z",
   "snapshotDate": "2026-12-11",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -1058,9 +1058,9 @@
       "warsJoined": 34,
       "warsTotal": 51,
       "clan": {
-        "total": 10.2,
+        "total": 12.5,
         "pillars": {
-          "donations": 26,
+          "donations": 31,
           "raids": 0,
           "loot": 0
         },
@@ -1330,7 +1330,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 0,
+          "donations": 88,
           "raids": null,
           "loot": null
         },
@@ -1520,7 +1520,7 @@
       "tag": "#P29Y2RLYL",
       "name": "Baba Ganoush",
       "role": "member",
-      "th": 17,
+      "th": 18,
       "firstSeen": "2026-12-03",
       "daysPresent": 8,
       "inGrace": true,
@@ -1597,7 +1597,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 97,
+          "donations": 100,
           "raids": 55,
           "loot": 76
         },
@@ -1686,7 +1686,7 @@
     {
       "tag": "#QLJ289CPL",
       "name": "cjpick5",
-      "role": "member",
+      "role": "admin",
       "th": 12,
       "firstSeen": "2026-12-02",
       "daysPresent": 9,
