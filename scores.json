@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:43:59.910Z",
+  "generatedAt": "2026-12-13T17:22:17.071Z",
   "snapshotDate": "2026-12-13",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -370,6 +370,40 @@
       }
     },
     {
+      "tag": "#GYC8Q2R20",
+      "name": "lucky",
+      "role": "admin",
+      "th": 13,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 138,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 38,
+      "warsTotal": 51,
+      "clan": {
+        "total": 80.5,
+        "pillars": {
+          "donations": 66,
+          "raids": 100,
+          "loot": 76
+        },
+        "tier": "Epic"
+      },
+      "war": {
+        "total": 91.2,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 100,
+          "performance": 78
+        },
+        "available": 10,
+        "used": 10,
+        "misses": 0,
+        "tier": "Legendary"
+      }
+    },
+    {
       "tag": "#GYVPLJRRL",
       "name": "DaHairyVeer2",
       "role": "coLeader",
@@ -438,6 +472,40 @@
       }
     },
     {
+      "tag": "#GYVCGJJG2",
+      "name": "Meitei",
+      "role": "member",
+      "th": 18,
+      "firstSeen": "2026-11-28",
+      "daysPresent": 15,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 7,
+      "warsTotal": 51,
+      "clan": {
+        "total": 78.1,
+        "pillars": {
+          "donations": 100,
+          "raids": 55,
+          "loot": 76
+        },
+        "tier": "Epic"
+      },
+      "war": {
+        "total": 70.2,
+        "status": null,
+        "cap": "Rare",
+        "pillars": {
+          "reliability": 94,
+          "performance": 35
+        },
+        "available": 7,
+        "used": 7,
+        "misses": 0,
+        "tier": "Rare"
+      }
+    },
+    {
       "tag": "#2299L899V",
       "name": "Dr.B00m",
       "role": "admin",
@@ -469,74 +537,6 @@
         "used": 10,
         "misses": 0,
         "tier": "Epic"
-      }
-    },
-    {
-      "tag": "#GYVCGJJG2",
-      "name": "Meitei",
-      "role": "member",
-      "th": 18,
-      "firstSeen": "2026-11-28",
-      "daysPresent": 15,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 7,
-      "warsTotal": 51,
-      "clan": {
-        "total": 77.7,
-        "pillars": {
-          "donations": 99,
-          "raids": 55,
-          "loot": 76
-        },
-        "tier": "Epic"
-      },
-      "war": {
-        "total": 70.2,
-        "status": null,
-        "cap": "Rare",
-        "pillars": {
-          "reliability": 94,
-          "performance": 35
-        },
-        "available": 7,
-        "used": 7,
-        "misses": 0,
-        "tier": "Rare"
-      }
-    },
-    {
-      "tag": "#GYC8Q2R20",
-      "name": "lucky",
-      "role": "admin",
-      "th": 13,
-      "firstSeen": "2026-07-28",
-      "daysPresent": 138,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 38,
-      "warsTotal": 51,
-      "clan": {
-        "total": 75.2,
-        "pillars": {
-          "donations": 53,
-          "raids": 100,
-          "loot": 76
-        },
-        "tier": "Epic"
-      },
-      "war": {
-        "total": 91.2,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 78
-        },
-        "available": 10,
-        "used": 10,
-        "misses": 0,
-        "tier": "Legendary"
       }
     },
     {
@@ -1370,39 +1370,6 @@
           "loot": 0
         },
         "tier": "Common"
-      },
-      "war": {
-        "total": null,
-        "status": "New",
-        "pillars": {
-          "reliability": null,
-          "performance": null
-        },
-        "available": 0,
-        "used": 0,
-        "misses": 0,
-        "tier": null
-      }
-    },
-    {
-      "tag": "#929888Q8U",
-      "name": "Babybae",
-      "role": "member",
-      "th": 18,
-      "firstSeen": "2026-12-08",
-      "daysPresent": 5,
-      "inGrace": true,
-      "gracePeriodEndsIn": 9,
-      "warsJoined": 0,
-      "warsTotal": 51,
-      "clan": {
-        "total": null,
-        "pillars": {
-          "donations": 100,
-          "raids": null,
-          "loot": null
-        },
-        "tier": null
       },
       "war": {
         "total": null,
