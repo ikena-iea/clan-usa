@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "capturedAt": "2026-12-16T12:17:25.587Z",
+  "capturedAt": "2026-12-16T21:38:10.950Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 238,
-      "trophies": 238,
+      "trophies": 326,
       "donations": 249,
       "donationsReceived": 203,
       "capitalContributions": 0
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 219,
-      "trophies": 207,
+      "trophies": 234,
       "donations": 1025,
       "donationsReceived": 242,
       "capitalContributions": 0
@@ -32,7 +32,7 @@
       "role": "admin",
       "th": 19,
       "expLevel": 206,
-      "trophies": 25,
+      "trophies": 41,
       "donations": 212,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -64,7 +64,7 @@
       "name": "DaHairyVeer2",
       "role": "coLeader",
       "th": 15,
-      "expLevel": 145,
+      "expLevel": 146,
       "trophies": 202,
       "donations": 644,
       "donationsReceived": 634,
@@ -76,7 +76,7 @@
       "role": "admin",
       "th": 17,
       "expLevel": 154,
-      "trophies": 106,
+      "trophies": 114,
       "donations": 1168,
       "donationsReceived": 1338,
       "capitalContributions": 0
@@ -132,7 +132,7 @@
       "th": 14,
       "expLevel": 129,
       "trophies": 358,
-      "donations": 163,
+      "donations": 168,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -175,7 +175,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 187,
-      "trophies": 153,
+      "trophies": 327,
       "donations": 238,
       "donationsReceived": 166,
       "capitalContributions": 0
@@ -186,7 +186,7 @@
       "role": "admin",
       "th": 13,
       "expLevel": 125,
-      "trophies": 44,
+      "trophies": 68,
       "donations": 688,
       "donationsReceived": 357,
       "capitalContributions": 0
@@ -219,7 +219,7 @@
       "role": "admin",
       "th": 13,
       "expLevel": 115,
-      "trophies": 58,
+      "trophies": 68,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -269,25 +269,25 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#GV2LCQPYC",
-      "name": "ريتاج احمد",
-      "role": "member",
-      "th": 13,
-      "expLevel": 112,
-      "trophies": 48,
-      "donations": 53,
-      "donationsReceived": 167,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#GCGVGG09Q",
       "name": "ano jay",
       "role": "member",
       "th": 13,
       "expLevel": 105,
-      "trophies": 47,
+      "trophies": 86,
       "donations": 72,
       "donationsReceived": 47,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GV2LCQPYC",
+      "name": "ريتاج احمد",
+      "role": "member",
+      "th": 13,
+      "expLevel": 112,
+      "trophies": 74,
+      "donations": 53,
+      "donationsReceived": 167,
       "capitalContributions": 0
     },
     {
@@ -408,7 +408,7 @@
       "expLevel": 257,
       "trophies": 0,
       "donations": 1214,
-      "donationsReceived": 250,
+      "donationsReceived": 252,
       "capitalContributions": 0
     },
     {
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 187,
       "trophies": 0,
-      "donations": 554,
-      "donationsReceived": 168,
+      "donations": 645,
+      "donationsReceived": 246,
       "capitalContributions": 0
     },
     {
@@ -482,7 +482,7 @@
       "name": "asap",
       "role": "admin",
       "th": 14,
-      "expLevel": 152,
+      "expLevel": 153,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -495,7 +495,7 @@
       "th": 19,
       "expLevel": 255,
       "trophies": 0,
-      "donations": 44,
+      "donations": 46,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -506,8 +506,8 @@
       "th": 15,
       "expLevel": 217,
       "trophies": 0,
-      "donations": 194,
-      "donationsReceived": 569,
+      "donations": 272,
+      "donationsReceived": 665,
       "capitalContributions": 0
     },
     {
