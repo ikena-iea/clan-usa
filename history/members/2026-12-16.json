@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "capturedAt": "2026-12-16T00:59:59.585Z",
+  "capturedAt": "2026-12-16T12:17:25.587Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 238,
-      "trophies": 169,
+      "trophies": 238,
       "donations": 249,
       "donationsReceived": 203,
       "capitalContributions": 0
@@ -22,7 +22,7 @@
       "th": 18,
       "expLevel": 219,
       "trophies": 207,
-      "donations": 965,
+      "donations": 1025,
       "donationsReceived": 242,
       "capitalContributions": 0
     },
@@ -65,9 +65,9 @@
       "role": "coLeader",
       "th": 15,
       "expLevel": 145,
-      "trophies": 160,
-      "donations": 642,
-      "donationsReceived": 580,
+      "trophies": 202,
+      "donations": 644,
+      "donationsReceived": 634,
       "capitalContributions": 0
     },
     {
@@ -76,9 +76,9 @@
       "role": "admin",
       "th": 17,
       "expLevel": 154,
-      "trophies": 50,
+      "trophies": 106,
       "donations": 1168,
-      "donationsReceived": 1283,
+      "donationsReceived": 1338,
       "capitalContributions": 0
     },
     {
@@ -109,9 +109,9 @@
       "role": "admin",
       "th": 16,
       "expLevel": 183,
-      "trophies": 178,
+      "trophies": 193,
       "donations": 127,
-      "donationsReceived": 574,
+      "donationsReceived": 627,
       "capitalContributions": 0
     },
     {
@@ -120,8 +120,8 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 137,
-      "trophies": 17,
-      "donations": 128,
+      "trophies": 424,
+      "donations": 136,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -131,7 +131,7 @@
       "role": "admin",
       "th": 14,
       "expLevel": 129,
-      "trophies": 0,
+      "trophies": 358,
       "donations": 163,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -175,7 +175,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 187,
-      "trophies": 56,
+      "trophies": 153,
       "donations": 238,
       "donationsReceived": 166,
       "capitalContributions": 0
@@ -186,7 +186,7 @@
       "role": "admin",
       "th": 13,
       "expLevel": 125,
-      "trophies": 28,
+      "trophies": 44,
       "donations": 688,
       "donationsReceived": 357,
       "capitalContributions": 0
@@ -229,7 +229,7 @@
       "name": "LegitN00b98",
       "role": "coLeader",
       "th": 13,
-      "expLevel": 103,
+      "expLevel": 104,
       "trophies": 0,
       "donations": 157,
       "donationsReceived": 0,
@@ -318,7 +318,7 @@
       "role": "coLeader",
       "th": 11,
       "expLevel": 79,
-      "trophies": 67,
+      "trophies": 175,
       "donations": 0,
       "donationsReceived": 849,
       "capitalContributions": 0
@@ -383,9 +383,9 @@
       "name": "Bros118",
       "role": "admin",
       "th": 15,
-      "expLevel": 183,
+      "expLevel": 184,
       "trophies": 0,
-      "donations": 2,
+      "donations": 6,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -396,8 +396,8 @@
       "th": 18,
       "expLevel": 201,
       "trophies": 0,
-      "donations": 51,
-      "donationsReceived": 229,
+      "donations": 106,
+      "donationsReceived": 287,
       "capitalContributions": 0
     },
     {
@@ -407,8 +407,8 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 1119,
-      "donationsReceived": 188,
+      "donations": 1214,
+      "donationsReceived": 250,
       "capitalContributions": 0
     },
     {
@@ -418,7 +418,7 @@
       "th": 15,
       "expLevel": 187,
       "trophies": 0,
-      "donations": 461,
+      "donations": 554,
       "donationsReceived": 168,
       "capitalContributions": 0
     },
@@ -429,7 +429,7 @@
       "th": 16,
       "expLevel": 181,
       "trophies": 0,
-      "donations": 371,
+      "donations": 429,
       "donationsReceived": 249,
       "capitalContributions": 0
     },
@@ -507,7 +507,7 @@
       "expLevel": 217,
       "trophies": 0,
       "donations": 194,
-      "donationsReceived": 476,
+      "donationsReceived": 569,
       "capitalContributions": 0
     },
     {
