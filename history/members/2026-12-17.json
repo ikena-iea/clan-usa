@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "capturedAt": "2026-12-17T02:11:03.578Z",
+  "capturedAt": "2026-12-17T09:34:13.498Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -27,6 +27,17 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#8YCVGRC08",
+      "name": "Checheng.",
+      "role": "admin",
+      "th": 17,
+      "expLevel": 272,
+      "trophies": 46,
+      "donations": 357,
+      "donationsReceived": 615,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#9Y8JCVPGL",
       "name": ",,,",
       "role": "admin",
@@ -49,25 +60,14 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#8YCVGRC08",
-      "name": "Checheng.",
-      "role": "admin",
-      "th": 17,
-      "expLevel": 272,
-      "trophies": 0,
-      "donations": 347,
-      "donationsReceived": 579,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#GYVPLJRRL",
       "name": "DaHairyVeer2",
       "role": "coLeader",
       "th": 15,
       "expLevel": 146,
-      "trophies": 259,
-      "donations": 709,
-      "donationsReceived": 636,
+      "trophies": 299,
+      "donations": 779,
+      "donationsReceived": 641,
       "capitalContributions": 0
     },
     {
@@ -76,9 +76,9 @@
       "role": "admin",
       "th": 17,
       "expLevel": 154,
-      "trophies": 114,
-      "donations": 1170,
-      "donationsReceived": 1338,
+      "trophies": 136,
+      "donations": 1172,
+      "donationsReceived": 1426,
       "capitalContributions": 0
     },
     {
@@ -175,7 +175,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 187,
-      "trophies": 367,
+      "trophies": 384,
       "donations": 238,
       "donationsReceived": 166,
       "capitalContributions": 0
@@ -295,7 +295,7 @@
       "name": "lucky",
       "role": "admin",
       "th": 13,
-      "expLevel": 116,
+      "expLevel": 117,
       "trophies": 0,
       "donations": 160,
       "donationsReceived": 0,
@@ -317,9 +317,9 @@
       "name": "DaHairyVeer",
       "role": "coLeader",
       "th": 11,
-      "expLevel": 79,
+      "expLevel": 80,
       "trophies": 271,
-      "donations": 0,
+      "donations": 18,
       "donationsReceived": 914,
       "capitalContributions": 0
     },
@@ -352,7 +352,7 @@
       "th": 15,
       "expLevel": 223,
       "trophies": 0,
-      "donations": 263,
+      "donations": 322,
       "donationsReceived": 348,
       "capitalContributions": 0
     },
@@ -363,8 +363,8 @@
       "th": 18,
       "expLevel": 243,
       "trophies": 0,
-      "donations": 42,
-      "donationsReceived": 59,
+      "donations": 45,
+      "donationsReceived": 177,
       "capitalContributions": 0
     },
     {
@@ -396,7 +396,7 @@
       "th": 18,
       "expLevel": 201,
       "trophies": 0,
-      "donations": 106,
+      "donations": 159,
       "donationsReceived": 287,
       "capitalContributions": 0
     },
@@ -407,8 +407,8 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 1214,
-      "donationsReceived": 252,
+      "donations": 1275,
+      "donationsReceived": 314,
       "capitalContributions": 0
     },
     {
@@ -418,7 +418,7 @@
       "th": 15,
       "expLevel": 187,
       "trophies": 0,
-      "donations": 645,
+      "donations": 774,
       "donationsReceived": 246,
       "capitalContributions": 0
     },
@@ -507,7 +507,7 @@
       "expLevel": 217,
       "trophies": 0,
       "donations": 272,
-      "donationsReceived": 665,
+      "donationsReceived": 761,
       "capitalContributions": 0
     },
     {

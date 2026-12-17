@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:11:04.308Z",
+  "generatedAt": "2026-12-17T09:34:14.128Z",
   "snapshotDate": "2026-12-17",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -132,6 +132,40 @@
       }
     },
     {
+      "tag": "#RYLL90GG",
+      "name": "FHM",
+      "role": "admin",
+      "th": 15,
+      "firstSeen": "2026-09-30",
+      "daysPresent": 78,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 23,
+      "warsTotal": 52,
+      "clan": {
+        "total": 92.9,
+        "pillars": {
+          "donations": 100,
+          "raids": 100,
+          "loot": 72
+        },
+        "tier": "Legendary"
+      },
+      "war": {
+        "total": 61.1,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 60,
+          "performance": 63
+        },
+        "available": 10,
+        "used": 6,
+        "misses": 4,
+        "tier": "Uncommon"
+      }
+    },
+    {
       "tag": "#GRGL2UUUJ",
       "name": "Toslim",
       "role": "admin",
@@ -231,40 +265,6 @@
         "used": 10,
         "misses": 0,
         "tier": "Rare"
-      }
-    },
-    {
-      "tag": "#RYLL90GG",
-      "name": "FHM",
-      "role": "admin",
-      "th": 15,
-      "firstSeen": "2026-09-30",
-      "daysPresent": 78,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 23,
-      "warsTotal": 52,
-      "clan": {
-        "total": 89,
-        "pillars": {
-          "donations": 90,
-          "raids": 100,
-          "loot": 72
-        },
-        "tier": "Legendary"
-      },
-      "war": {
-        "total": 61.1,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 60,
-          "performance": 63
-        },
-        "available": 10,
-        "used": 6,
-        "misses": 4,
-        "tier": "Uncommon"
       }
     },
     {
@@ -845,40 +845,6 @@
       }
     },
     {
-      "tag": "#92L2Y2JG",
-      "name": "Seth",
-      "role": "admin",
-      "th": 17,
-      "firstSeen": "2026-10-06",
-      "daysPresent": 72,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 9,
-      "warsTotal": 52,
-      "clan": {
-        "total": 40,
-        "pillars": {
-          "donations": 100,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Uncommon"
-      },
-      "war": {
-        "total": 28,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 20,
-          "performance": 40
-        },
-        "available": 10,
-        "used": 2,
-        "misses": 8,
-        "tier": "Common"
-      }
-    },
-    {
       "tag": "#8YCVGRC08",
       "name": "Checheng.",
       "role": "admin",
@@ -905,6 +871,40 @@
         "pillars": {
           "reliability": 20,
           "performance": 7
+        },
+        "available": 10,
+        "used": 2,
+        "misses": 8,
+        "tier": "Common"
+      }
+    },
+    {
+      "tag": "#92L2Y2JG",
+      "name": "Seth",
+      "role": "admin",
+      "th": 17,
+      "firstSeen": "2026-10-06",
+      "daysPresent": 72,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 9,
+      "warsTotal": 52,
+      "clan": {
+        "total": 40,
+        "pillars": {
+          "donations": 100,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Uncommon"
+      },
+      "war": {
+        "total": 28,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 20,
+          "performance": 40
         },
         "available": 10,
         "used": 2,
@@ -957,9 +957,9 @@
       "warsJoined": 26,
       "warsTotal": 52,
       "clan": {
-        "total": 38.1,
+        "total": 39.9,
         "pillars": {
-          "donations": 14,
+          "donations": 18,
           "raids": 33,
           "loot": 84
         },
@@ -1011,6 +1011,40 @@
         "used": 8,
         "misses": 2,
         "tier": "Rare"
+      }
+    },
+    {
+      "tag": "#P29Y2RLYL",
+      "name": "Baba Ganoush",
+      "role": "member",
+      "th": 18,
+      "firstSeen": "2026-12-03",
+      "daysPresent": 14,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 6,
+      "warsTotal": 52,
+      "clan": {
+        "total": 34.1,
+        "pillars": {
+          "donations": 85,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": 49,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 44,
+          "performance": 57
+        },
+        "available": 7,
+        "used": 3,
+        "misses": 4,
+        "tier": "Uncommon"
       }
     },
     {
@@ -1078,40 +1112,6 @@
         "used": 0,
         "misses": 0,
         "tier": null
-      }
-    },
-    {
-      "tag": "#P29Y2RLYL",
-      "name": "Baba Ganoush",
-      "role": "member",
-      "th": 18,
-      "firstSeen": "2026-12-03",
-      "daysPresent": 14,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 6,
-      "warsTotal": 52,
-      "clan": {
-        "total": 22.7,
-        "pillars": {
-          "donations": 57,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Common"
-      },
-      "war": {
-        "total": 49,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 44,
-          "performance": 57
-        },
-        "available": 7,
-        "used": 3,
-        "misses": 4,
-        "tier": "Uncommon"
       }
     },
     {
@@ -1566,7 +1566,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 0,
+          "donations": 22,
           "raids": null,
           "loot": null
         },
