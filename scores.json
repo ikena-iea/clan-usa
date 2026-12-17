@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:34:14.128Z",
+  "generatedAt": "2026-12-17T16:25:40.356Z",
   "snapshotDate": "2026-12-17",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -129,6 +129,40 @@
         "used": 3,
         "misses": 7,
         "tier": "Common"
+      }
+    },
+    {
+      "tag": "#QUV9Q9VC",
+      "name": "L Lawliet",
+      "role": "admin",
+      "th": 18,
+      "firstSeen": "2026-10-27",
+      "daysPresent": 51,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 21,
+      "warsTotal": 52,
+      "clan": {
+        "total": 93.7,
+        "pillars": {
+          "donations": 100,
+          "raids": 100,
+          "loot": 75
+        },
+        "tier": "Legendary"
+      },
+      "war": {
+        "total": 86.6,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 100,
+          "performance": 66
+        },
+        "available": 10,
+        "used": 10,
+        "misses": 0,
+        "tier": "Legendary"
       }
     },
     {
@@ -265,40 +299,6 @@
         "used": 10,
         "misses": 0,
         "tier": "Rare"
-      }
-    },
-    {
-      "tag": "#QUV9Q9VC",
-      "name": "L Lawliet",
-      "role": "admin",
-      "th": 18,
-      "firstSeen": "2026-10-27",
-      "daysPresent": 51,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 21,
-      "warsTotal": 52,
-      "clan": {
-        "total": 88.9,
-        "pillars": {
-          "donations": 88,
-          "raids": 100,
-          "loot": 75
-        },
-        "tier": "Legendary"
-      },
-      "war": {
-        "total": 86.6,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 66
-        },
-        "available": 10,
-        "used": 10,
-        "misses": 0,
-        "tier": "Legendary"
       }
     },
     {
@@ -1566,7 +1566,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 22,
+          "donations": 100,
           "raids": null,
           "loot": null
         },
