@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "capturedAt": "2026-12-18T07:59:29.419Z",
+  "capturedAt": "2026-12-18T14:55:55.637Z",
   "clanLevel": 10,
   "memberCount": 49,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 238,
-      "trophies": 531,
+      "trophies": 551,
       "donations": 307,
       "donationsReceived": 203,
       "capitalContributions": 0
@@ -66,7 +66,7 @@
       "th": 15,
       "expLevel": 146,
       "trophies": 467,
-      "donations": 779,
+      "donations": 838,
       "donationsReceived": 798,
       "capitalContributions": 0
     },
@@ -263,7 +263,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 112,
-      "trophies": 93,
+      "trophies": 118,
       "donations": 53,
       "donationsReceived": 167,
       "capitalContributions": 0
@@ -353,7 +353,7 @@
       "expLevel": 244,
       "trophies": 0,
       "donations": 100,
-      "donationsReceived": 410,
+      "donationsReceived": 469,
       "capitalContributions": 0
     },
     {
@@ -407,8 +407,8 @@
       "th": 15,
       "expLevel": 187,
       "trophies": 0,
-      "donations": 825,
-      "donationsReceived": 380,
+      "donations": 873,
+      "donationsReceived": 430,
       "capitalContributions": 0
     },
     {
@@ -449,7 +449,7 @@
       "name": "Limerence",
       "role": "coLeader",
       "th": 15,
-      "expLevel": 128,
+      "expLevel": 129,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -495,8 +495,8 @@
       "th": 15,
       "expLevel": 217,
       "trophies": 0,
-      "donations": 415,
-      "donationsReceived": 860,
+      "donations": 465,
+      "donationsReceived": 908,
       "capitalContributions": 0
     },
     {
