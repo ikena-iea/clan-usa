@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:21:10.358Z",
+  "generatedAt": "2026-12-18T07:59:29.822Z",
   "snapshotDate": "2026-12-18",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -197,40 +197,6 @@
         "used": 6,
         "misses": 4,
         "tier": "Uncommon"
-      }
-    },
-    {
-      "tag": "#GRGL2UUUJ",
-      "name": "Toslim",
-      "role": "admin",
-      "th": 13,
-      "firstSeen": "2026-10-20",
-      "daysPresent": 59,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 22,
-      "warsTotal": 52,
-      "clan": {
-        "total": 92.6,
-        "pillars": {
-          "donations": 100,
-          "raids": 100,
-          "loot": 70
-        },
-        "tier": "Legendary"
-      },
-      "war": {
-        "total": 100,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 100
-        },
-        "available": 10,
-        "used": 10,
-        "misses": 0,
-        "tier": "Legendary"
       }
     },
     {
@@ -1500,7 +1466,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 73,
+          "donations": 100,
           "raids": 67,
           "loot": 67
         },
