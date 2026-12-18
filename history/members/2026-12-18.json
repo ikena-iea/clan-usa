@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "capturedAt": "2026-12-18T14:55:55.637Z",
+  "capturedAt": "2026-12-18T19:38:38.239Z",
   "clanLevel": 10,
-  "memberCount": 49,
+  "memberCount": 50,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 219,
-      "trophies": 260,
+      "trophies": 271,
       "donations": 1190,
       "donationsReceived": 242,
       "capitalContributions": 0
@@ -43,9 +43,9 @@
       "role": "admin",
       "th": 17,
       "expLevel": 272,
-      "trophies": 46,
+      "trophies": 160,
       "donations": 357,
-      "donationsReceived": 675,
+      "donationsReceived": 678,
       "capitalContributions": 0
     },
     {
@@ -67,7 +67,7 @@
       "expLevel": 146,
       "trophies": 467,
       "donations": 838,
-      "donationsReceived": 798,
+      "donationsReceived": 800,
       "capitalContributions": 0
     },
     {
@@ -189,6 +189,17 @@
       "trophies": 575,
       "donations": 238,
       "donationsReceived": 166,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GRGL2UUUJ",
+      "name": "Toslim",
+      "role": "member",
+      "th": 13,
+      "expLevel": 126,
+      "trophies": 195,
+      "donations": 0,
+      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -405,9 +416,9 @@
       "name": "ι ο γ α ι τ γ",
       "role": "member",
       "th": 15,
-      "expLevel": 187,
+      "expLevel": 188,
       "trophies": 0,
-      "donations": 873,
+      "donations": 921,
       "donationsReceived": 430,
       "capitalContributions": 0
     },
@@ -496,7 +507,7 @@
       "expLevel": 217,
       "trophies": 0,
       "donations": 465,
-      "donationsReceived": 908,
+      "donationsReceived": 953,
       "capitalContributions": 0
     },
     {
@@ -539,7 +550,7 @@
       "th": 19,
       "expLevel": 243,
       "trophies": 0,
-      "donations": 540,
+      "donations": 542,
       "donationsReceived": 313,
       "capitalContributions": 0
     }
