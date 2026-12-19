@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "capturedAt": "2026-12-19T04:53:00.890Z",
+  "capturedAt": "2026-12-19T10:36:41.550Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -43,9 +43,9 @@
       "role": "admin",
       "th": 17,
       "expLevel": 272,
-      "trophies": 160,
+      "trophies": 200,
       "donations": 357,
-      "donationsReceived": 678,
+      "donationsReceived": 766,
       "capitalContributions": 0
     },
     {
@@ -75,7 +75,7 @@
       "name": "DROGBA",
       "role": "admin",
       "th": 17,
-      "expLevel": 154,
+      "expLevel": 155,
       "trophies": 177,
       "donations": 1287,
       "donationsReceived": 1482,
@@ -97,9 +97,9 @@
       "name": "zaman777",
       "role": "admin",
       "th": 17,
-      "expLevel": 173,
+      "expLevel": 174,
       "trophies": 0,
-      "donations": 44,
+      "donations": 94,
       "donationsReceived": 55,
       "capitalContributions": 0
     },
@@ -198,7 +198,7 @@
       "th": 13,
       "expLevel": 126,
       "trophies": 396,
-      "donations": 0,
+      "donations": 51,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -269,6 +269,17 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#GCGVGG09Q",
+      "name": "ano jay",
+      "role": "member",
+      "th": 13,
+      "expLevel": 105,
+      "trophies": 126,
+      "donations": 72,
+      "donationsReceived": 47,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#GV2LCQPYC",
       "name": "ريتاج احمد",
       "role": "member",
@@ -277,17 +288,6 @@
       "trophies": 118,
       "donations": 53,
       "donationsReceived": 167,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GCGVGG09Q",
-      "name": "ano jay",
-      "role": "member",
-      "th": 13,
-      "expLevel": 105,
-      "trophies": 86,
-      "donations": 72,
-      "donationsReceived": 47,
       "capitalContributions": 0
     },
     {
@@ -419,7 +419,7 @@
       "expLevel": 188,
       "trophies": 0,
       "donations": 966,
-      "donationsReceived": 480,
+      "donationsReceived": 563,
       "capitalContributions": 0
     },
     {
@@ -429,7 +429,7 @@
       "th": 16,
       "expLevel": 181,
       "trophies": 0,
-      "donations": 429,
+      "donations": 459,
       "donationsReceived": 249,
       "capitalContributions": 0
     },
@@ -506,8 +506,8 @@
       "th": 15,
       "expLevel": 217,
       "trophies": 0,
-      "donations": 515,
-      "donationsReceived": 998,
+      "donations": 598,
+      "donationsReceived": 1046,
       "capitalContributions": 0
     },
     {
@@ -550,7 +550,7 @@
       "th": 19,
       "expLevel": 243,
       "trophies": 0,
-      "donations": 542,
+      "donations": 547,
       "donationsReceived": 313,
       "capitalContributions": 0
     }
