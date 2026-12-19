@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:42:13.105Z",
+  "generatedAt": "2026-12-19T22:55:24.061Z",
   "snapshotDate": "2026-12-19",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -509,7 +509,7 @@
       "tag": "#GGRR02GLG",
       "name": "jude",
       "role": "admin",
-      "th": 14,
+      "th": 15,
       "firstSeen": "2026-08-07",
       "daysPresent": 134,
       "inGrace": false,
@@ -1194,9 +1194,9 @@
       "warsJoined": 6,
       "warsTotal": 52,
       "clan": {
-        "total": 10.1,
+        "total": 10.2,
         "pillars": {
-          "donations": 25,
+          "donations": 26,
           "raids": 0,
           "loot": 0
         },
@@ -1567,6 +1567,39 @@
         "total": null,
         "pillars": {
           "donations": 100,
+          "raids": null,
+          "loot": null
+        },
+        "tier": null
+      },
+      "war": {
+        "total": null,
+        "status": "New",
+        "pillars": {
+          "reliability": null,
+          "performance": null
+        },
+        "available": 0,
+        "used": 0,
+        "misses": 0,
+        "tier": null
+      }
+    },
+    {
+      "tag": "#PQ298CLY",
+      "name": "DirtDobber",
+      "role": "member",
+      "th": 16,
+      "firstSeen": "2026-12-19",
+      "daysPresent": 1,
+      "inGrace": true,
+      "gracePeriodEndsIn": 13,
+      "warsJoined": 0,
+      "warsTotal": 52,
+      "clan": {
+        "total": null,
+        "pillars": {
+          "donations": 0,
           "raids": null,
           "loot": null
         },

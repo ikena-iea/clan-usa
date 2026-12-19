@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
-  "capturedAt": "2026-12-19T19:42:12.658Z",
+  "capturedAt": "2026-12-19T22:55:23.356Z",
   "clanLevel": 10,
-  "memberCount": 49,
+  "memberCount": 50,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -20,10 +20,10 @@
       "name": "Kickass",
       "role": "admin",
       "th": 18,
-      "expLevel": 219,
-      "trophies": 308,
-      "donations": 1292,
-      "donationsReceived": 242,
+      "expLevel": 220,
+      "trophies": 336,
+      "donations": 1328,
+      "donationsReceived": 246,
       "capitalContributions": 0
     },
     {
@@ -67,7 +67,7 @@
       "expLevel": 146,
       "trophies": 467,
       "donations": 838,
-      "donationsReceived": 850,
+      "donationsReceived": 901,
       "capitalContributions": 0
     },
     {
@@ -76,7 +76,7 @@
       "role": "admin",
       "th": 17,
       "expLevel": 155,
-      "trophies": 177,
+      "trophies": 192,
       "donations": 1370,
       "donationsReceived": 1482,
       "capitalContributions": 0
@@ -110,7 +110,7 @@
       "th": 16,
       "expLevel": 183,
       "trophies": 391,
-      "donations": 127,
+      "donations": 128,
       "donationsReceived": 740,
       "capitalContributions": 0
     },
@@ -129,7 +129,7 @@
       "tag": "#GGRR02GLG",
       "name": "jude",
       "role": "admin",
-      "th": 14,
+      "th": 15,
       "expLevel": 129,
       "trophies": 369,
       "donations": 168,
@@ -187,7 +187,7 @@
       "th": 13,
       "expLevel": 126,
       "trophies": 396,
-      "donations": 51,
+      "donations": 55,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -354,6 +354,17 @@
       "trophies": 0,
       "donations": 100,
       "donationsReceived": 528,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#PQ298CLY",
+      "name": "DirtDobber",
+      "role": "member",
+      "th": 16,
+      "expLevel": 222,
+      "trophies": 0,
+      "donations": 14,
+      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
