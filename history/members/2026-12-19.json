@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
-  "capturedAt": "2026-12-19T15:47:06.840Z",
+  "capturedAt": "2026-12-19T19:42:12.658Z",
   "clanLevel": 10,
-  "memberCount": 50,
+  "memberCount": 49,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -11,7 +11,7 @@
       "th": 18,
       "expLevel": 238,
       "trophies": 571,
-      "donations": 357,
+      "donations": 393,
       "donationsReceived": 292,
       "capitalContributions": 0
     },
@@ -43,9 +43,9 @@
       "role": "admin",
       "th": 17,
       "expLevel": 272,
-      "trophies": 200,
-      "donations": 357,
-      "donationsReceived": 766,
+      "trophies": 222,
+      "donations": 429,
+      "donationsReceived": 854,
       "capitalContributions": 0
     },
     {
@@ -77,7 +77,7 @@
       "th": 17,
       "expLevel": 155,
       "trophies": 177,
-      "donations": 1287,
+      "donations": 1370,
       "donationsReceived": 1482,
       "capitalContributions": 0
     },
@@ -145,17 +145,6 @@
       "trophies": 0,
       "donations": 220,
       "donationsReceived": 443,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#LVQCGLPYJ",
-      "name": "UMBRELLA",
-      "role": "member",
-      "th": 16,
-      "expLevel": 147,
-      "trophies": 0,
-      "donations": 174,
-      "donationsReceived": 189,
       "capitalContributions": 0
     },
     {
@@ -330,8 +319,8 @@
       "th": 13,
       "expLevel": 107,
       "trophies": 0,
-      "donations": 46,
-      "donationsReceived": 504,
+      "donations": 48,
+      "donationsReceived": 576,
       "capitalContributions": 0
     },
     {
@@ -353,7 +342,7 @@
       "expLevel": 223,
       "trophies": 0,
       "donations": 322,
-      "donationsReceived": 348,
+      "donationsReceived": 431,
       "capitalContributions": 0
     },
     {
@@ -408,7 +397,7 @@
       "expLevel": 257,
       "trophies": 0,
       "donations": 1325,
-      "donationsReceived": 528,
+      "donationsReceived": 530,
       "capitalContributions": 0
     },
     {
@@ -495,7 +484,7 @@
       "th": 19,
       "expLevel": 255,
       "trophies": 0,
-      "donations": 86,
+      "donations": 138,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
