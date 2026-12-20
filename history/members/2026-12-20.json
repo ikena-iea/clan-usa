@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "capturedAt": "2026-12-20T14:18:32.739Z",
+  "capturedAt": "2026-12-20T19:13:25.655Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -67,7 +67,7 @@
       "expLevel": 146,
       "trophies": 476,
       "donations": 896,
-      "donationsReceived": 901,
+      "donationsReceived": 953,
       "capitalContributions": 0
     },
     {
@@ -176,7 +176,7 @@
       "th": 15,
       "expLevel": 187,
       "trophies": 615,
-      "donations": 238,
+      "donations": 316,
       "donationsReceived": 166,
       "capitalContributions": 0
     },
@@ -189,6 +189,17 @@
       "trophies": 405,
       "donations": 55,
       "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#YJ8JUC8JU",
+      "name": "قهرمان صحرا",
+      "role": "member",
+      "th": 14,
+      "expLevel": 181,
+      "trophies": 295,
+      "donations": 0,
+      "donationsReceived": 78,
       "capitalContributions": 0
     },
     {
@@ -258,6 +269,17 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#GCGVGG09Q",
+      "name": "ano jay",
+      "role": "member",
+      "th": 13,
+      "expLevel": 105,
+      "trophies": 294,
+      "donations": 72,
+      "donationsReceived": 47,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#GV2LCQPYC",
       "name": "ريتاج احمد",
       "role": "member",
@@ -266,17 +288,6 @@
       "trophies": 149,
       "donations": 53,
       "donationsReceived": 244,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GCGVGG09Q",
-      "name": "ano jay",
-      "role": "member",
-      "th": 13,
-      "expLevel": 105,
-      "trophies": 126,
-      "donations": 72,
-      "donationsReceived": 47,
       "capitalContributions": 0
     },
     {
@@ -357,17 +368,6 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#PQ298CLY",
-      "name": "DirtDobber",
-      "role": "member",
-      "th": 16,
-      "expLevel": 222,
-      "trophies": 0,
-      "donations": 14,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#LVCJPGLQC",
       "name": "KhanSher",
       "role": "admin",
@@ -408,7 +408,7 @@
       "expLevel": 257,
       "trophies": 0,
       "donations": 1444,
-      "donationsReceived": 716,
+      "donationsReceived": 718,
       "capitalContributions": 0
     },
     {
@@ -495,7 +495,7 @@
       "th": 19,
       "expLevel": 255,
       "trophies": 0,
-      "donations": 140,
+      "donations": 194,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
