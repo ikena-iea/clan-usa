@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "capturedAt": "2026-12-21T05:12:08.708Z",
+  "capturedAt": "2026-12-21T14:53:12.894Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 238,
-      "trophies": 597,
+      "trophies": 0,
       "donations": 486,
       "donationsReceived": 292,
       "capitalContributions": 0
@@ -21,31 +21,9 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 412,
+      "trophies": 0,
       "donations": 1328,
       "donationsReceived": 361,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#9Y8JCVPGL",
-      "name": ",,,",
-      "role": "admin",
-      "th": 19,
-      "expLevel": 206,
-      "trophies": 322,
-      "donations": 375,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#8YCVGRC08",
-      "name": "Checheng.",
-      "role": "admin",
-      "th": 17,
-      "expLevel": 272,
-      "trophies": 290,
-      "donations": 429,
-      "donationsReceived": 909,
       "capitalContributions": 0
     },
     {
@@ -60,25 +38,36 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#8YCVGRC08",
+      "name": "Checheng.",
+      "role": "admin",
+      "th": 17,
+      "expLevel": 272,
+      "trophies": 0,
+      "donations": 429,
+      "donationsReceived": 909,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#GYVPLJRRL",
       "name": "DaHairyVeer2",
       "role": "coLeader",
       "th": 15,
-      "expLevel": 146,
-      "trophies": 476,
+      "expLevel": 147,
+      "trophies": 0,
       "donations": 955,
       "donationsReceived": 956,
       "capitalContributions": 0
     },
     {
-      "tag": "#YCUPQPCY2",
-      "name": "DROGBA",
+      "tag": "#9Y8JCVPGL",
+      "name": ",,,",
       "role": "admin",
-      "th": 17,
-      "expLevel": 155,
-      "trophies": 232,
-      "donations": 1445,
-      "donationsReceived": 1482,
+      "th": 19,
+      "expLevel": 206,
+      "trophies": 0,
+      "donations": 375,
+      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -90,6 +79,17 @@
       "trophies": 0,
       "donations": 125,
       "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#YCUPQPCY2",
+      "name": "DROGBA",
+      "role": "admin",
+      "th": 17,
+      "expLevel": 155,
+      "trophies": 0,
+      "donations": 1445,
+      "donationsReceived": 1482,
       "capitalContributions": 0
     },
     {
@@ -108,8 +108,8 @@
       "name": "gangster1000000",
       "role": "admin",
       "th": 16,
-      "expLevel": 183,
-      "trophies": 404,
+      "expLevel": 184,
+      "trophies": 0,
       "donations": 128,
       "donationsReceived": 740,
       "capitalContributions": 0
@@ -120,7 +120,7 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 138,
-      "trophies": 473,
+      "trophies": 0,
       "donations": 138,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -131,7 +131,7 @@
       "role": "admin",
       "th": 15,
       "expLevel": 129,
-      "trophies": 369,
+      "trophies": 0,
       "donations": 168,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -175,20 +175,9 @@
       "role": "member",
       "th": 15,
       "expLevel": 187,
-      "trophies": 615,
+      "trophies": 0,
       "donations": 316,
       "donationsReceived": 166,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GRGL2UUUJ",
-      "name": "Toslim",
-      "role": "member",
-      "th": 13,
-      "expLevel": 126,
-      "trophies": 405,
-      "donations": 55,
-      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -197,9 +186,20 @@
       "role": "member",
       "th": 14,
       "expLevel": 181,
-      "trophies": 295,
+      "trophies": 0,
       "donations": 0,
-      "donationsReceived": 78,
+      "donationsReceived": 123,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GRGL2UUUJ",
+      "name": "Toslim",
+      "role": "member",
+      "th": 13,
+      "expLevel": 126,
+      "trophies": 0,
+      "donations": 55,
+      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -219,7 +219,7 @@
       "role": "admin",
       "th": 13,
       "expLevel": 116,
-      "trophies": 68,
+      "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -274,7 +274,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 105,
-      "trophies": 321,
+      "trophies": 0,
       "donations": 72,
       "donationsReceived": 47,
       "capitalContributions": 0
@@ -285,7 +285,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 112,
-      "trophies": 176,
+      "trophies": 0,
       "donations": 53,
       "donationsReceived": 244,
       "capitalContributions": 0
@@ -295,10 +295,21 @@
       "name": "lucky",
       "role": "admin",
       "th": 13,
-      "expLevel": 117,
+      "expLevel": 118,
       "trophies": 0,
       "donations": 162,
       "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#QU0VVP8RJ",
+      "name": "DaHairyVeer",
+      "role": "coLeader",
+      "th": 11,
+      "expLevel": 81,
+      "trophies": 0,
+      "donations": 19,
+      "donationsReceived": 914,
       "capitalContributions": 0
     },
     {
@@ -310,17 +321,6 @@
       "trophies": 0,
       "donations": 72,
       "donationsReceived": 94,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#QU0VVP8RJ",
-      "name": "DaHairyVeer",
-      "role": "coLeader",
-      "th": 11,
-      "expLevel": 81,
-      "trophies": 297,
-      "donations": 19,
-      "donationsReceived": 914,
       "capitalContributions": 0
     },
     {
@@ -339,8 +339,8 @@
       "name": "samia",
       "role": "member",
       "th": 9,
-      "expLevel": 54,
-      "trophies": 132,
+      "expLevel": 55,
+      "trophies": 0,
       "donations": 2,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 188,
       "trophies": 0,
-      "donations": 1101,
-      "donationsReceived": 663,
+      "donations": 1381,
+      "donationsReceived": 1045,
       "capitalContributions": 0
     },
     {
@@ -506,8 +506,8 @@
       "th": 15,
       "expLevel": 217,
       "trophies": 0,
-      "donations": 748,
-      "donationsReceived": 1181,
+      "donations": 1130,
+      "donationsReceived": 1416,
       "capitalContributions": 0
     },
     {
