@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "capturedAt": "2026-12-21T14:53:12.894Z",
+  "capturedAt": "2026-12-21T22:28:46.443Z",
   "clanLevel": 10,
-  "memberCount": 50,
+  "memberCount": 49,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 238,
-      "trophies": 0,
+      "trophies": 195,
       "donations": 486,
       "donationsReceived": 292,
       "capitalContributions": 0
@@ -24,6 +24,17 @@
       "trophies": 0,
       "donations": 1328,
       "donationsReceived": 361,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GYVPLJRRL",
+      "name": "DaHairyVeer2",
+      "role": "coLeader",
+      "th": 15,
+      "expLevel": 147,
+      "trophies": 253,
+      "donations": 955,
+      "donationsReceived": 1038,
       "capitalContributions": 0
     },
     {
@@ -46,17 +57,6 @@
       "trophies": 0,
       "donations": 429,
       "donationsReceived": 909,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GYVPLJRRL",
-      "name": "DaHairyVeer2",
-      "role": "coLeader",
-      "th": 15,
-      "expLevel": 147,
-      "trophies": 0,
-      "donations": 955,
-      "donationsReceived": 956,
       "capitalContributions": 0
     },
     {
@@ -109,9 +109,9 @@
       "role": "admin",
       "th": 16,
       "expLevel": 184,
-      "trophies": 0,
-      "donations": 128,
-      "donationsReceived": 740,
+      "trophies": 95,
+      "donations": 158,
+      "donationsReceived": 793,
       "capitalContributions": 0
     },
     {
@@ -120,7 +120,7 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 138,
-      "trophies": 0,
+      "trophies": 10,
       "donations": 138,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -148,6 +148,17 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#LQV9Q00R2",
+      "name": "Electro Dragon",
+      "role": "member",
+      "th": 15,
+      "expLevel": 187,
+      "trophies": 123,
+      "donations": 316,
+      "donationsReceived": 166,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#QV9LVYCUR",
       "name": "Oso",
       "role": "member",
@@ -167,28 +178,6 @@
       "trophies": 0,
       "donations": 5,
       "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#LQV9Q00R2",
-      "name": "Electro Dragon",
-      "role": "member",
-      "th": 15,
-      "expLevel": 187,
-      "trophies": 0,
-      "donations": 316,
-      "donationsReceived": 166,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#YJ8JUC8JU",
-      "name": "قهرمان صحرا",
-      "role": "member",
-      "th": 14,
-      "expLevel": 181,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 123,
       "capitalContributions": 0
     },
     {
@@ -274,9 +263,20 @@
       "role": "member",
       "th": 13,
       "expLevel": 105,
-      "trophies": 0,
+      "trophies": 17,
       "donations": 72,
       "donationsReceived": 47,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GYC8Q2R20",
+      "name": "lucky",
+      "role": "admin",
+      "th": 13,
+      "expLevel": 118,
+      "trophies": 27,
+      "donations": 162,
+      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -288,17 +288,6 @@
       "trophies": 0,
       "donations": 53,
       "donationsReceived": 244,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GYC8Q2R20",
-      "name": "lucky",
-      "role": "admin",
-      "th": 13,
-      "expLevel": 118,
-      "trophies": 0,
-      "donations": 162,
-      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -321,6 +310,17 @@
       "trophies": 0,
       "donations": 72,
       "donationsReceived": 94,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#QVPQ8G2VQ",
+      "name": "your mom",
+      "role": "member",
+      "th": 13,
+      "expLevel": 85,
+      "trophies": 11,
+      "donations": 0,
+      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -363,7 +363,7 @@
       "th": 18,
       "expLevel": 244,
       "trophies": 0,
-      "donations": 352,
+      "donations": 389,
       "donationsReceived": 646,
       "capitalContributions": 0
     },
@@ -385,7 +385,7 @@
       "th": 15,
       "expLevel": 184,
       "trophies": 0,
-      "donations": 6,
+      "donations": 18,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -438,9 +438,9 @@
       "name": "Meitei",
       "role": "member",
       "th": 18,
-      "expLevel": 188,
+      "expLevel": 189,
       "trophies": 0,
-      "donations": 399,
+      "donations": 402,
       "donationsReceived": 1199,
       "capitalContributions": 0
     },
@@ -529,17 +529,6 @@
       "expLevel": 109,
       "trophies": 0,
       "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#QLJ289CPL",
-      "name": "cjpick5",
-      "role": "admin",
-      "th": 12,
-      "expLevel": 112,
-      "trophies": 0,
-      "donations": 103,
       "donationsReceived": 0,
       "capitalContributions": 0
     },

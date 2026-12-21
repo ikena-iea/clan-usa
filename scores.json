@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:53:13.619Z",
+  "generatedAt": "2026-12-21T22:28:46.978Z",
   "snapshotDate": "2026-12-21",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -642,40 +642,6 @@
       }
     },
     {
-      "tag": "#QLJ289CPL",
-      "name": "cjpick5",
-      "role": "admin",
-      "th": 12,
-      "firstSeen": "2026-12-02",
-      "daysPresent": 19,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 8,
-      "warsTotal": 53,
-      "clan": {
-        "total": 52.2,
-        "pillars": {
-          "donations": 22,
-          "raids": 71,
-          "loot": 75
-        },
-        "tier": "Uncommon"
-      },
-      "war": {
-        "total": 100,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 100
-        },
-        "available": 9,
-        "used": 9,
-        "misses": 0,
-        "tier": "Legendary"
-      }
-    },
-    {
       "tag": "#QU0VVP8RJ",
       "name": "DaHairyVeer",
       "role": "coLeader",
@@ -1025,9 +991,9 @@
       "warsJoined": 0,
       "warsTotal": 53,
       "clan": {
-        "total": 27.9,
+        "total": 30.2,
         "pillars": {
-          "donations": 2,
+          "donations": 8,
           "raids": 6,
           "loot": 100
         },
@@ -1182,6 +1148,40 @@
       }
     },
     {
+      "tag": "#G2G8R9RPC",
+      "name": "gangster1000000",
+      "role": "admin",
+      "th": 16,
+      "firstSeen": "2026-08-07",
+      "daysPresent": 136,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 6,
+      "warsTotal": 53,
+      "clan": {
+        "total": 13.2,
+        "pillars": {
+          "donations": 33,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": 70.6,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 81,
+          "performance": 55
+        },
+        "available": 7,
+        "used": 6,
+        "misses": 1,
+        "tier": "Epic"
+      }
+    },
+    {
       "tag": "#LCVCL0LU0",
       "name": "Limeranch",
       "role": "coLeader",
@@ -1213,40 +1213,6 @@
         "used": 6,
         "misses": 4,
         "tier": "Uncommon"
-      }
-    },
-    {
-      "tag": "#G2G8R9RPC",
-      "name": "gangster1000000",
-      "role": "admin",
-      "th": 16,
-      "firstSeen": "2026-08-07",
-      "daysPresent": 136,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 6,
-      "warsTotal": 53,
-      "clan": {
-        "total": 10.2,
-        "pillars": {
-          "donations": 26,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Common"
-      },
-      "war": {
-        "total": 70.6,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 81,
-          "performance": 55
-        },
-        "available": 7,
-        "used": 6,
-        "misses": 1,
-        "tier": "Epic"
       }
     },
     {
@@ -1382,6 +1348,40 @@
         "available": 6,
         "used": 0,
         "misses": 6,
+        "tier": "Common"
+      }
+    },
+    {
+      "tag": "#QVPQ8G2VQ",
+      "name": "your mom",
+      "role": "member",
+      "th": 13,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 146,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 19,
+      "warsTotal": 53,
+      "clan": {
+        "total": 0,
+        "pillars": {
+          "donations": 0,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": 28,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 20,
+          "performance": 40
+        },
+        "available": 10,
+        "used": 2,
+        "misses": 8,
         "tier": "Common"
       }
     },
@@ -1549,39 +1549,6 @@
         "available": 2,
         "used": 0,
         "misses": 2,
-        "tier": null
-      }
-    },
-    {
-      "tag": "#YJ8JUC8JU",
-      "name": "قهرمان صحرا",
-      "role": "member",
-      "th": 14,
-      "firstSeen": "2026-12-20",
-      "daysPresent": 1,
-      "inGrace": true,
-      "gracePeriodEndsIn": 13,
-      "warsJoined": 0,
-      "warsTotal": 53,
-      "clan": {
-        "total": null,
-        "pillars": {
-          "donations": 0,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": null
-      },
-      "war": {
-        "total": null,
-        "status": "New",
-        "pillars": {
-          "reliability": null,
-          "performance": null
-        },
-        "available": 0,
-        "used": 0,
-        "misses": 0,
         "tier": null
       }
     },
