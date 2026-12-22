@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:46:30.337Z",
+  "generatedAt": "2026-12-22T11:17:52.571Z",
   "snapshotDate": "2026-12-22",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -777,40 +777,6 @@
       }
     },
     {
-      "tag": "#92L2Y2JG",
-      "name": "Seth",
-      "role": "admin",
-      "th": 17,
-      "firstSeen": "2026-10-06",
-      "daysPresent": 77,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 9,
-      "warsTotal": 53,
-      "clan": {
-        "total": 40,
-        "pillars": {
-          "donations": 100,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Uncommon"
-      },
-      "war": {
-        "total": 28,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 20,
-          "performance": 40
-        },
-        "available": 10,
-        "used": 2,
-        "misses": 8,
-        "tier": "Common"
-      }
-    },
-    {
       "tag": "#8YCVGRC08",
       "name": "Checheng.",
       "role": "admin",
@@ -837,6 +803,40 @@
         "pillars": {
           "reliability": 20,
           "performance": 56
+        },
+        "available": 10,
+        "used": 2,
+        "misses": 8,
+        "tier": "Common"
+      }
+    },
+    {
+      "tag": "#92L2Y2JG",
+      "name": "Seth",
+      "role": "admin",
+      "th": 17,
+      "firstSeen": "2026-10-06",
+      "daysPresent": 77,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 9,
+      "warsTotal": 53,
+      "clan": {
+        "total": 40,
+        "pillars": {
+          "donations": 100,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Uncommon"
+      },
+      "war": {
+        "total": 28,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 20,
+          "performance": 40
         },
         "available": 10,
         "used": 2,

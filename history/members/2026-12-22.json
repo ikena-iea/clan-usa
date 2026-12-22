@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "capturedAt": "2026-12-22T03:46:29.810Z",
+  "capturedAt": "2026-12-22T11:17:51.992Z",
   "clanLevel": 10,
   "memberCount": 49,
   "members": [
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 0,
+      "trophies": 11,
       "donations": 1328,
       "donationsReceived": 361,
       "capitalContributions": 0
@@ -35,6 +35,17 @@
       "trophies": 253,
       "donations": 955,
       "donationsReceived": 1038,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#8YCVGRC08",
+      "name": "Checheng.",
+      "role": "admin",
+      "th": 17,
+      "expLevel": 272,
+      "trophies": 86,
+      "donations": 429,
+      "donationsReceived": 909,
       "capitalContributions": 0
     },
     {
@@ -60,14 +71,14 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#8YCVGRC08",
-      "name": "Checheng.",
+      "tag": "#YCUPQPCY2",
+      "name": "DROGBA",
       "role": "admin",
       "th": 17,
-      "expLevel": 272,
-      "trophies": 0,
-      "donations": 429,
-      "donationsReceived": 909,
+      "expLevel": 155,
+      "trophies": 21,
+      "donations": 1500,
+      "donationsReceived": 1482,
       "capitalContributions": 0
     },
     {
@@ -79,17 +90,6 @@
       "trophies": 0,
       "donations": 125,
       "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#YCUPQPCY2",
-      "name": "DROGBA",
-      "role": "admin",
-      "th": 17,
-      "expLevel": 155,
-      "trophies": 0,
-      "donations": 1445,
-      "donationsReceived": 1482,
       "capitalContributions": 0
     },
     {
@@ -153,7 +153,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 187,
-      "trophies": 262,
+      "trophies": 408,
       "donations": 316,
       "donationsReceived": 166,
       "capitalContributions": 0
@@ -269,6 +269,17 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#GV2LCQPYC",
+      "name": "ريتاج احمد",
+      "role": "member",
+      "th": 13,
+      "expLevel": 112,
+      "trophies": 27,
+      "donations": 53,
+      "donationsReceived": 244,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#GYC8Q2R20",
       "name": "lucky",
       "role": "admin",
@@ -277,17 +288,6 @@
       "trophies": 27,
       "donations": 162,
       "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GV2LCQPYC",
-      "name": "ريتاج احمد",
-      "role": "member",
-      "th": 13,
-      "expLevel": 112,
-      "trophies": 0,
-      "donations": 53,
-      "donationsReceived": 244,
       "capitalContributions": 0
     },
     {
@@ -339,7 +339,7 @@
       "name": "samia",
       "role": "member",
       "th": 9,
-      "expLevel": 55,
+      "expLevel": 56,
       "trophies": 0,
       "donations": 2,
       "donationsReceived": 0,
@@ -397,7 +397,7 @@
       "expLevel": 201,
       "trophies": 0,
       "donations": 159,
-      "donationsReceived": 400,
+      "donationsReceived": 455,
       "capitalContributions": 0
     },
     {
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 188,
       "trophies": 0,
-      "donations": 1381,
-      "donationsReceived": 1045,
+      "donations": 1426,
+      "donationsReceived": 1095,
       "capitalContributions": 0
     },
     {
@@ -506,8 +506,8 @@
       "th": 15,
       "expLevel": 217,
       "trophies": 0,
-      "donations": 1130,
-      "donationsReceived": 1416,
+      "donations": 1180,
+      "donationsReceived": 1461,
       "capitalContributions": 0
     },
     {
