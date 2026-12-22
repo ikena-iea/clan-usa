@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:17:52.571Z",
+  "generatedAt": "2026-12-22T19:06:24.733Z",
   "snapshotDate": "2026-12-22",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -336,6 +336,40 @@
       }
     },
     {
+      "tag": "#GYC8Q2R20",
+      "name": "lucky",
+      "role": "admin",
+      "th": 13,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 147,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 40,
+      "warsTotal": 53,
+      "clan": {
+        "total": 82.6,
+        "pillars": {
+          "donations": 67,
+          "raids": 100,
+          "loot": 83
+        },
+        "tier": "Epic"
+      },
+      "war": {
+        "total": 100,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 100,
+          "performance": 100
+        },
+        "available": 10,
+        "used": 10,
+        "misses": 0,
+        "tier": "Legendary"
+      }
+    },
+    {
       "tag": "#LQV9Q00R2",
       "name": "Electro Dragon",
       "role": "member",
@@ -469,40 +503,6 @@
         "used": 7,
         "misses": 3,
         "tier": "Uncommon"
-      }
-    },
-    {
-      "tag": "#GYC8Q2R20",
-      "name": "lucky",
-      "role": "admin",
-      "th": 13,
-      "firstSeen": "2026-07-28",
-      "daysPresent": 147,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 40,
-      "warsTotal": 53,
-      "clan": {
-        "total": 77.3,
-        "pillars": {
-          "donations": 54,
-          "raids": 100,
-          "loot": 83
-        },
-        "tier": "Epic"
-      },
-      "war": {
-        "total": 100,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 100
-        },
-        "available": 10,
-        "used": 10,
-        "misses": 0,
-        "tier": "Legendary"
       }
     },
     {
@@ -1538,6 +1538,39 @@
           "loot": 0
         },
         "tier": "Common"
+      },
+      "war": {
+        "total": null,
+        "status": "New",
+        "pillars": {
+          "reliability": null,
+          "performance": null
+        },
+        "available": 0,
+        "used": 0,
+        "misses": 0,
+        "tier": null
+      }
+    },
+    {
+      "tag": "#QU2P02CQC",
+      "name": "REVANTH",
+      "role": "member",
+      "th": 18,
+      "firstSeen": "2026-12-22",
+      "daysPresent": 1,
+      "inGrace": true,
+      "gracePeriodEndsIn": 13,
+      "warsJoined": 0,
+      "warsTotal": 53,
+      "clan": {
+        "total": null,
+        "pillars": {
+          "donations": 0,
+          "raids": null,
+          "loot": null
+        },
+        "tier": null
       },
       "war": {
         "total": null,

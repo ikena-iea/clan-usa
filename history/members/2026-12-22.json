@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "capturedAt": "2026-12-22T11:17:51.992Z",
+  "capturedAt": "2026-12-22T19:06:24.104Z",
   "clanLevel": 10,
-  "memberCount": 49,
+  "memberCount": 50,
   "members": [
     {
       "tag": "#QUV9Q9VC",
@@ -10,9 +10,9 @@
       "role": "admin",
       "th": 18,
       "expLevel": 238,
-      "trophies": 244,
+      "trophies": 555,
       "donations": 486,
-      "donationsReceived": 292,
+      "donationsReceived": 367,
       "capitalContributions": 0
     },
     {
@@ -33,7 +33,7 @@
       "th": 15,
       "expLevel": 147,
       "trophies": 253,
-      "donations": 955,
+      "donations": 1068,
       "donationsReceived": 1038,
       "capitalContributions": 0
     },
@@ -76,9 +76,20 @@
       "role": "admin",
       "th": 17,
       "expLevel": 155,
-      "trophies": 21,
+      "trophies": 97,
       "donations": 1500,
       "donationsReceived": 1482,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#QU2P02CQC",
+      "name": "REVANTH",
+      "role": "member",
+      "th": 18,
+      "expLevel": 169,
+      "trophies": 11,
+      "donations": 0,
+      "donationsReceived": 166,
       "capitalContributions": 0
     },
     {
@@ -109,7 +120,7 @@
       "role": "admin",
       "th": 16,
       "expLevel": 184,
-      "trophies": 95,
+      "trophies": 109,
       "donations": 158,
       "donationsReceived": 793,
       "capitalContributions": 0
@@ -152,8 +163,8 @@
       "name": "Electro Dragon",
       "role": "member",
       "th": 15,
-      "expLevel": 187,
-      "trophies": 408,
+      "expLevel": 188,
+      "trophies": 439,
       "donations": 316,
       "donationsReceived": 166,
       "capitalContributions": 0
@@ -208,7 +219,7 @@
       "role": "admin",
       "th": 13,
       "expLevel": 116,
-      "trophies": 0,
+      "trophies": 58,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -269,25 +280,25 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#GV2LCQPYC",
-      "name": "ريتاج احمد",
-      "role": "member",
-      "th": 13,
-      "expLevel": 112,
-      "trophies": 27,
-      "donations": 53,
-      "donationsReceived": 244,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#GYC8Q2R20",
       "name": "lucky",
       "role": "admin",
       "th": 13,
       "expLevel": 118,
-      "trophies": 27,
-      "donations": 162,
+      "trophies": 53,
+      "donations": 215,
       "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GV2LCQPYC",
+      "name": "ريتاج احمد",
+      "role": "member",
+      "th": 13,
+      "expLevel": 113,
+      "trophies": 38,
+      "donations": 53,
+      "donationsReceived": 244,
       "capitalContributions": 0
     },
     {
@@ -295,7 +306,7 @@
       "name": "DaHairyVeer",
       "role": "coLeader",
       "th": 11,
-      "expLevel": 82,
+      "expLevel": 83,
       "trophies": 0,
       "donations": 19,
       "donationsReceived": 914,
@@ -418,8 +429,8 @@
       "th": 15,
       "expLevel": 188,
       "trophies": 0,
-      "donations": 1426,
-      "donationsReceived": 1095,
+      "donations": 1428,
+      "donationsReceived": 1195,
       "capitalContributions": 0
     },
     {
@@ -440,7 +451,7 @@
       "th": 18,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 402,
+      "donations": 448,
       "donationsReceived": 1199,
       "capitalContributions": 0
     },
@@ -506,8 +517,8 @@
       "th": 15,
       "expLevel": 217,
       "trophies": 0,
-      "donations": 1180,
-      "donationsReceived": 1461,
+      "donations": 1355,
+      "donationsReceived": 1509,
       "capitalContributions": 0
     },
     {
@@ -515,7 +526,7 @@
       "name": "Progame04",
       "role": "member",
       "th": 15,
-      "expLevel": 165,
+      "expLevel": 166,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
