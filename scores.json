@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:01:24.587Z",
+  "generatedAt": "2026-12-23T15:40:51.437Z",
   "snapshotDate": "2026-12-23",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -166,6 +166,40 @@
       }
     },
     {
+      "tag": "#GYC8Q2R20",
+      "name": "lucky",
+      "role": "admin",
+      "th": 13,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 148,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 40,
+      "warsTotal": 53,
+      "clan": {
+        "total": 87.9,
+        "pillars": {
+          "donations": 80,
+          "raids": 100,
+          "loot": 83
+        },
+        "tier": "Legendary"
+      },
+      "war": {
+        "total": 100,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 100,
+          "performance": 100
+        },
+        "available": 10,
+        "used": 10,
+        "misses": 0,
+        "tier": "Legendary"
+      }
+    },
+    {
       "tag": "#28UUJQGVC",
       "name": "Kickass",
       "role": "admin",
@@ -318,40 +352,6 @@
           "donations": 100,
           "raids": 78,
           "loot": 69
-        },
-        "tier": "Epic"
-      },
-      "war": {
-        "total": 100,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 100
-        },
-        "available": 10,
-        "used": 10,
-        "misses": 0,
-        "tier": "Legendary"
-      }
-    },
-    {
-      "tag": "#GYC8Q2R20",
-      "name": "lucky",
-      "role": "admin",
-      "th": 13,
-      "firstSeen": "2026-07-28",
-      "daysPresent": 148,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 40,
-      "warsTotal": 53,
-      "clan": {
-        "total": 82.6,
-        "pillars": {
-          "donations": 67,
-          "raids": 100,
-          "loot": 83
         },
         "tier": "Epic"
       },
@@ -686,9 +686,9 @@
       "warsJoined": 27,
       "warsTotal": 53,
       "clan": {
-        "total": 48.7,
+        "total": 54.6,
         "pillars": {
-          "donations": 19,
+          "donations": 33,
           "raids": 59,
           "loot": 83
         },
