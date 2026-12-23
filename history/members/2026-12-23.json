@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "capturedAt": "2026-12-23T15:40:50.750Z",
+  "capturedAt": "2026-12-23T21:12:34.988Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 238,
-      "trophies": 659,
+      "trophies": 677,
       "donations": 604,
       "donationsReceived": 543,
       "capitalContributions": 0
@@ -76,7 +76,7 @@
       "role": "admin",
       "th": 17,
       "expLevel": 155,
-      "trophies": 298,
+      "trophies": 338,
       "donations": 1500,
       "donationsReceived": 1570,
       "capitalContributions": 0
@@ -197,7 +197,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 126,
-      "trophies": 11,
+      "trophies": 51,
       "donations": 110,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -262,7 +262,7 @@
       "name": "thenerve",
       "role": "admin",
       "th": 14,
-      "expLevel": 121,
+      "expLevel": 122,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -317,8 +317,8 @@
       "name": "your mom",
       "role": "member",
       "th": 13,
-      "expLevel": 85,
-      "trophies": 11,
+      "expLevel": 86,
+      "trophies": 49,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
