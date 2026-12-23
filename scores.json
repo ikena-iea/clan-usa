@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:18:55.227Z",
+  "generatedAt": "2026-12-23T07:01:24.587Z",
   "snapshotDate": "2026-12-23",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -777,6 +777,39 @@
       }
     },
     {
+      "tag": "#9Q08VPPQ",
+      "name": "Bros118",
+      "role": "admin",
+      "th": 15,
+      "firstSeen": "2026-12-05",
+      "daysPresent": 18,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 0,
+      "warsTotal": 53,
+      "clan": {
+        "total": 44.5,
+        "pillars": {
+          "donations": 43,
+          "raids": 6,
+          "loot": 100
+        },
+        "tier": "Uncommon"
+      },
+      "war": {
+        "total": null,
+        "status": "New",
+        "pillars": {
+          "reliability": null,
+          "performance": null
+        },
+        "available": 0,
+        "used": 0,
+        "misses": 0,
+        "tier": null
+      }
+    },
+    {
       "tag": "#P9JRU9GY2",
       "name": "yuwen",
       "role": "member",
@@ -1043,39 +1076,6 @@
         "used": 0,
         "misses": 10,
         "tier": "Common"
-      }
-    },
-    {
-      "tag": "#9Q08VPPQ",
-      "name": "Bros118",
-      "role": "admin",
-      "th": 15,
-      "firstSeen": "2026-12-05",
-      "daysPresent": 18,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 0,
-      "warsTotal": 53,
-      "clan": {
-        "total": 29.9,
-        "pillars": {
-          "donations": 7,
-          "raids": 6,
-          "loot": 100
-        },
-        "tier": "Common"
-      },
-      "war": {
-        "total": null,
-        "status": "New",
-        "pillars": {
-          "reliability": null,
-          "performance": null
-        },
-        "available": 0,
-        "used": 0,
-        "misses": 0,
-        "tier": null
       }
     },
     {
