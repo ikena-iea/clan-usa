@@ -1,20 +1,9 @@
 {
   "date": "2026-12-24",
-  "capturedAt": "2026-12-24T10:03:17.791Z",
+  "capturedAt": "2026-12-24T17:37:40.703Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
-    {
-      "tag": "#QUV9Q9VC",
-      "name": "L Lawliet",
-      "role": "admin",
-      "th": 18,
-      "expLevel": 238,
-      "trophies": 677,
-      "donations": 701,
-      "donationsReceived": 543,
-      "capitalContributions": 0
-    },
     {
       "tag": "#28UUJQGVC",
       "name": "Kickass",
@@ -32,7 +21,7 @@
       "role": "coLeader",
       "th": 15,
       "expLevel": 147,
-      "trophies": 438,
+      "trophies": 450,
       "donations": 1186,
       "donationsReceived": 1038,
       "capitalContributions": 0
@@ -43,9 +32,9 @@
       "role": "admin",
       "th": 17,
       "expLevel": 272,
-      "trophies": 132,
+      "trophies": 157,
       "donations": 429,
-      "donationsReceived": 909,
+      "donationsReceived": 942,
       "capitalContributions": 0
     },
     {
@@ -54,7 +43,7 @@
       "role": "admin",
       "th": 19,
       "expLevel": 206,
-      "trophies": 26,
+      "trophies": 39,
       "donations": 428,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -77,7 +66,7 @@
       "th": 17,
       "expLevel": 155,
       "trophies": 338,
-      "donations": 1577,
+      "donations": 1636,
       "donationsReceived": 1570,
       "capitalContributions": 0
     },
@@ -131,8 +120,19 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 138,
-      "trophies": 61,
+      "trophies": 76,
       "donations": 138,
+      "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#Q09L0QV8L",
+      "name": "dashampion",
+      "role": "member",
+      "th": 17,
+      "expLevel": 178,
+      "trophies": 0,
+      "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -164,7 +164,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 188,
-      "trophies": 468,
+      "trophies": 497,
       "donations": 316,
       "donationsReceived": 166,
       "capitalContributions": 0
@@ -263,7 +263,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 105,
-      "trophies": 62,
+      "trophies": 88,
       "donations": 72,
       "donationsReceived": 47,
       "capitalContributions": 0
@@ -274,7 +274,7 @@
       "role": "admin",
       "th": 13,
       "expLevel": 118,
-      "trophies": 305,
+      "trophies": 334,
       "donations": 268,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -330,7 +330,7 @@
       "th": 13,
       "expLevel": 191,
       "trophies": 0,
-      "donations": 72,
+      "donations": 122,
       "donationsReceived": 141,
       "capitalContributions": 0
     },
@@ -339,7 +339,7 @@
       "name": "samia",
       "role": "member",
       "th": 9,
-      "expLevel": 57,
+      "expLevel": 58,
       "trophies": 0,
       "donations": 2,
       "donationsReceived": 0,
@@ -364,7 +364,7 @@
       "expLevel": 244,
       "trophies": 0,
       "donations": 442,
-      "donationsReceived": 820,
+      "donationsReceived": 879,
       "capitalContributions": 0
     },
     {
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 188,
       "trophies": 0,
-      "donations": 1473,
-      "donationsReceived": 1246,
+      "donations": 1518,
+      "donationsReceived": 1346,
       "capitalContributions": 0
     },
     {
@@ -517,8 +517,8 @@
       "th": 15,
       "expLevel": 218,
       "trophies": 0,
-      "donations": 1355,
-      "donationsReceived": 1599,
+      "donations": 1438,
+      "donationsReceived": 1644,
       "capitalContributions": 0
     },
     {
