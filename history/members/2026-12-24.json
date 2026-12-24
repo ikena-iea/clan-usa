@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "capturedAt": "2026-12-24T17:37:40.703Z",
+  "capturedAt": "2026-12-24T22:42:46.015Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 69,
+      "trophies": 94,
       "donations": 1328,
       "donationsReceived": 361,
       "capitalContributions": 0
@@ -20,7 +20,7 @@
       "name": "DaHairyVeer2",
       "role": "coLeader",
       "th": 15,
-      "expLevel": 147,
+      "expLevel": 148,
       "trophies": 450,
       "donations": 1186,
       "donationsReceived": 1038,
@@ -34,7 +34,7 @@
       "expLevel": 272,
       "trophies": 157,
       "donations": 429,
-      "donationsReceived": 942,
+      "donationsReceived": 997,
       "capitalContributions": 0
     },
     {
@@ -263,7 +263,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 105,
-      "trophies": 88,
+      "trophies": 115,
       "donations": 72,
       "donationsReceived": 47,
       "capitalContributions": 0
@@ -363,7 +363,7 @@
       "th": 18,
       "expLevel": 244,
       "trophies": 0,
-      "donations": 442,
+      "donations": 497,
       "donationsReceived": 879,
       "capitalContributions": 0
     },
