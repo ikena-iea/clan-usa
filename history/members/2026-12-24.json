@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "capturedAt": "2026-12-24T02:21:49.613Z",
+  "capturedAt": "2026-12-24T10:03:17.791Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -11,7 +11,7 @@
       "th": 18,
       "expLevel": 238,
       "trophies": 677,
-      "donations": 654,
+      "donations": 701,
       "donationsReceived": 543,
       "capitalContributions": 0
     },
@@ -33,7 +33,7 @@
       "th": 15,
       "expLevel": 147,
       "trophies": 438,
-      "donations": 1121,
+      "donations": 1186,
       "donationsReceived": 1038,
       "capitalContributions": 0
     },
@@ -77,7 +77,7 @@
       "th": 17,
       "expLevel": 155,
       "trophies": 338,
-      "donations": 1500,
+      "donations": 1577,
       "donationsReceived": 1570,
       "capitalContributions": 0
     },
@@ -280,25 +280,25 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#GV2LCQPYC",
-      "name": "ريتاج احمد",
-      "role": "member",
-      "th": 13,
-      "expLevel": 113,
-      "trophies": 64,
-      "donations": 53,
-      "donationsReceived": 244,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#QU0VVP8RJ",
       "name": "DaHairyVeer",
       "role": "coLeader",
       "th": 11,
       "expLevel": 83,
-      "trophies": 40,
+      "trophies": 103,
       "donations": 78,
-      "donationsReceived": 914,
+      "donationsReceived": 981,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GV2LCQPYC",
+      "name": "ريتاج احمد",
+      "role": "member",
+      "th": 13,
+      "expLevel": 113,
+      "trophies": 91,
+      "donations": 53,
+      "donationsReceived": 244,
       "capitalContributions": 0
     },
     {
@@ -320,7 +320,7 @@
       "expLevel": 107,
       "trophies": 0,
       "donations": 48,
-      "donationsReceived": 648,
+      "donationsReceived": 725,
       "capitalContributions": 0
     },
     {
@@ -331,7 +331,7 @@
       "expLevel": 191,
       "trophies": 0,
       "donations": 72,
-      "donationsReceived": 94,
+      "donationsReceived": 141,
       "capitalContributions": 0
     },
     {
@@ -339,7 +339,7 @@
       "name": "samia",
       "role": "member",
       "th": 9,
-      "expLevel": 56,
+      "expLevel": 57,
       "trophies": 0,
       "donations": 2,
       "donationsReceived": 0,
@@ -407,7 +407,7 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 1532,
+      "donations": 1579,
       "donationsReceived": 718,
       "capitalContributions": 0
     },
@@ -515,10 +515,10 @@
       "name": "THE GODFATHER",
       "role": "member",
       "th": 15,
-      "expLevel": 217,
+      "expLevel": 218,
       "trophies": 0,
       "donations": 1355,
-      "donationsReceived": 1554,
+      "donationsReceived": 1599,
       "capitalContributions": 0
     },
     {
