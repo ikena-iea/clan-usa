@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "capturedAt": "2026-12-25T17:35:59.534Z",
+  "capturedAt": "2026-12-25T22:42:36.701Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -43,7 +43,7 @@
       "role": "admin",
       "th": 19,
       "expLevel": 206,
-      "trophies": 39,
+      "trophies": 63,
       "donations": 428,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -53,7 +53,7 @@
       "name": "Seth",
       "role": "admin",
       "th": 17,
-      "expLevel": 220,
+      "expLevel": 221,
       "trophies": 0,
       "donations": 583,
       "donationsReceived": 118,
@@ -198,7 +198,7 @@
       "th": 13,
       "expLevel": 127,
       "trophies": 51,
-      "donations": 158,
+      "donations": 217,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -364,7 +364,7 @@
       "expLevel": 244,
       "trophies": 0,
       "donations": 497,
-      "donationsReceived": 1056,
+      "donationsReceived": 1115,
       "capitalContributions": 0
     },
     {
@@ -418,7 +418,7 @@
       "th": 15,
       "expLevel": 188,
       "trophies": 0,
-      "donations": 1896,
+      "donations": 1944,
       "donationsReceived": 2077,
       "capitalContributions": 0
     },
@@ -518,7 +518,7 @@
       "expLevel": 218,
       "trophies": 0,
       "donations": 1787,
-      "donationsReceived": 2025,
+      "donationsReceived": 2073,
       "capitalContributions": 0
     },
     {
