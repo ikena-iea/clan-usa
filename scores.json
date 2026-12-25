@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:15:13.379Z",
+  "generatedAt": "2026-12-25T17:36:00.076Z",
   "snapshotDate": "2026-12-25",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -686,9 +686,9 @@
       "warsJoined": 0,
       "warsTotal": 54,
       "clan": {
-        "total": 46.1,
+        "total": 52,
         "pillars": {
-          "donations": 56,
+          "donations": 70,
           "raids": 14,
           "loot": 75
         },
@@ -1633,7 +1633,7 @@
       "clan": {
         "total": null,
         "pillars": {
-          "donations": 0,
+          "donations": 5,
           "raids": null,
           "loot": null
         },
