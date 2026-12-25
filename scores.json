@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T22:42:46.457Z",
-  "snapshotDate": "2026-12-24",
+  "generatedAt": "2026-12-25T02:58:05.293Z",
+  "snapshotDate": "2026-12-25",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
   "warsArchived": 54,
@@ -35,7 +35,7 @@
       "role": "admin",
       "th": 19,
       "firstSeen": "2026-09-18",
-      "daysPresent": 97,
+      "daysPresent": 98,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 15,
@@ -69,7 +69,7 @@
       "role": "admin",
       "th": 19,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 48,
@@ -103,7 +103,7 @@
       "role": "admin",
       "th": 16,
       "firstSeen": "2026-09-06",
-      "daysPresent": 109,
+      "daysPresent": 110,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 28,
@@ -137,7 +137,7 @@
       "role": "admin",
       "th": 13,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 41,
@@ -171,7 +171,7 @@
       "role": "admin",
       "th": 18,
       "firstSeen": "2026-10-10",
-      "daysPresent": 75,
+      "daysPresent": 76,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 27,
@@ -205,7 +205,7 @@
       "role": "admin",
       "th": 15,
       "firstSeen": "2026-09-30",
-      "daysPresent": 85,
+      "daysPresent": 86,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 25,
@@ -234,46 +234,12 @@
       }
     },
     {
-      "tag": "#QLV80QQCY",
-      "name": "THE ROCK",
-      "role": "admin",
-      "th": 15,
-      "firstSeen": "2026-08-04",
-      "daysPresent": 142,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 39,
-      "warsTotal": 54,
-      "clan": {
-        "total": 85.7,
-        "pillars": {
-          "donations": 93,
-          "raids": 100,
-          "loot": 55
-        },
-        "tier": "Legendary"
-      },
-      "war": {
-        "total": 46.6,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 60,
-          "performance": 26
-        },
-        "available": 10,
-        "used": 6,
-        "misses": 4,
-        "tier": "Uncommon"
-      }
-    },
-    {
       "tag": "#GYVCGJJG2",
       "name": "Meitei",
       "role": "member",
       "th": 18,
       "firstSeen": "2026-11-28",
-      "daysPresent": 26,
+      "daysPresent": 27,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 10,
@@ -307,7 +273,7 @@
       "role": "member",
       "th": 13,
       "firstSeen": "2026-10-20",
-      "daysPresent": 65,
+      "daysPresent": 66,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 23,
@@ -336,12 +302,80 @@
       }
     },
     {
+      "tag": "#R8GPLGRVQ",
+      "name": "LegitN00b98",
+      "role": "coLeader",
+      "th": 13,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 150,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 49,
+      "warsTotal": 54,
+      "clan": {
+        "total": 83.3,
+        "pillars": {
+          "donations": 81,
+          "raids": 100,
+          "loot": 63
+        },
+        "tier": "Epic"
+      },
+      "war": {
+        "total": 73.5,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 70,
+          "performance": 79
+        },
+        "available": 10,
+        "used": 7,
+        "misses": 3,
+        "tier": "Uncommon"
+      }
+    },
+    {
+      "tag": "#QLV80QQCY",
+      "name": "THE ROCK",
+      "role": "admin",
+      "th": 15,
+      "firstSeen": "2026-08-04",
+      "daysPresent": 143,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 39,
+      "warsTotal": 54,
+      "clan": {
+        "total": 80.6,
+        "pillars": {
+          "donations": 80,
+          "raids": 100,
+          "loot": 55
+        },
+        "tier": "Epic"
+      },
+      "war": {
+        "total": 46.6,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 60,
+          "performance": 26
+        },
+        "available": 10,
+        "used": 6,
+        "misses": 4,
+        "tier": "Uncommon"
+      }
+    },
+    {
       "tag": "#LQV9Q00R2",
       "name": "Electro Dragon",
       "role": "member",
       "th": 15,
       "firstSeen": "2026-11-10",
-      "daysPresent": 44,
+      "daysPresent": 45,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 14,
@@ -375,7 +409,7 @@
       "role": "coLeader",
       "th": 15,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 47,
@@ -409,7 +443,7 @@
       "role": "admin",
       "th": 19,
       "firstSeen": "2026-10-05",
-      "daysPresent": 80,
+      "daysPresent": 81,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 27,
@@ -438,80 +472,12 @@
       }
     },
     {
-      "tag": "#R8GPLGRVQ",
-      "name": "LegitN00b98",
-      "role": "coLeader",
-      "th": 13,
-      "firstSeen": "2026-07-28",
-      "daysPresent": 149,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 49,
-      "warsTotal": 54,
-      "clan": {
-        "total": 77.4,
-        "pillars": {
-          "donations": 67,
-          "raids": 100,
-          "loot": 63
-        },
-        "tier": "Epic"
-      },
-      "war": {
-        "total": 73.5,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 70,
-          "performance": 79
-        },
-        "available": 10,
-        "used": 7,
-        "misses": 3,
-        "tier": "Uncommon"
-      }
-    },
-    {
-      "tag": "#R292L228Q",
-      "name": "Ikena",
-      "role": "coLeader",
-      "th": 14,
-      "firstSeen": "2026-07-28",
-      "daysPresent": 149,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 43,
-      "warsTotal": 54,
-      "clan": {
-        "total": 71.3,
-        "pillars": {
-          "donations": 54,
-          "raids": 77,
-          "loot": 91
-        },
-        "tier": "Epic"
-      },
-      "war": {
-        "total": 94.3,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 86
-        },
-        "available": 10,
-        "used": 10,
-        "misses": 0,
-        "tier": "Legendary"
-      }
-    },
-    {
       "tag": "#9RQRQQRCQ",
       "name": "ι ο γ α ι τ γ",
       "role": "member",
       "th": 15,
       "firstSeen": "2026-12-09",
-      "daysPresent": 15,
+      "daysPresent": 16,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 0,
@@ -544,7 +510,7 @@
       "role": "admin",
       "th": 15,
       "firstSeen": "2026-08-07",
-      "daysPresent": 139,
+      "daysPresent": 140,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 39,
@@ -573,12 +539,46 @@
       }
     },
     {
+      "tag": "#R292L228Q",
+      "name": "Ikena",
+      "role": "coLeader",
+      "th": 14,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 150,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 43,
+      "warsTotal": 54,
+      "clan": {
+        "total": 63.6,
+        "pillars": {
+          "donations": 35,
+          "raids": 77,
+          "loot": 91
+        },
+        "tier": "Rare"
+      },
+      "war": {
+        "total": 94.3,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 100,
+          "performance": 86
+        },
+        "available": 10,
+        "used": 10,
+        "misses": 0,
+        "tier": "Legendary"
+      }
+    },
+    {
       "tag": "#GC28UJL8L",
       "name": "zaman777",
       "role": "admin",
       "th": 17,
       "firstSeen": "2026-10-13",
-      "daysPresent": 72,
+      "daysPresent": 73,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 25,
@@ -612,7 +612,7 @@
       "role": "admin",
       "th": 17,
       "firstSeen": "2026-10-14",
-      "daysPresent": 71,
+      "daysPresent": 72,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 26,
@@ -646,15 +646,15 @@
       "role": "coLeader",
       "th": 11,
       "firstSeen": "2026-09-30",
-      "daysPresent": 85,
+      "daysPresent": 86,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 28,
       "warsTotal": 54,
       "clan": {
-        "total": 54.6,
+        "total": 53.6,
         "pillars": {
-          "donations": 33,
+          "donations": 31,
           "raids": 59,
           "loot": 83
         },
@@ -680,7 +680,7 @@
       "role": "member",
       "th": 13,
       "firstSeen": "2026-11-11",
-      "daysPresent": 43,
+      "daysPresent": 44,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 0,
@@ -713,7 +713,7 @@
       "role": "admin",
       "th": 13,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 40,
@@ -747,7 +747,7 @@
       "role": "member",
       "th": 9,
       "firstSeen": "2026-11-22",
-      "daysPresent": 32,
+      "daysPresent": 33,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 12,
@@ -781,15 +781,15 @@
       "role": "admin",
       "th": 15,
       "firstSeen": "2026-12-05",
-      "daysPresent": 19,
+      "daysPresent": 20,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 0,
       "warsTotal": 54,
       "clan": {
-        "total": 43.6,
+        "total": 42.8,
         "pillars": {
-          "donations": 41,
+          "donations": 39,
           "raids": 6,
           "loot": 100
         },
@@ -814,7 +814,7 @@
       "role": "admin",
       "th": 17,
       "firstSeen": "2026-09-23",
-      "daysPresent": 92,
+      "daysPresent": 93,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 25,
@@ -848,7 +848,7 @@
       "role": "admin",
       "th": 17,
       "firstSeen": "2026-10-06",
-      "daysPresent": 79,
+      "daysPresent": 80,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 9,
@@ -882,7 +882,7 @@
       "role": "member",
       "th": 15,
       "firstSeen": "2026-12-09",
-      "daysPresent": 15,
+      "daysPresent": 16,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 0,
@@ -915,7 +915,7 @@
       "role": "admin",
       "th": 19,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 0,
@@ -948,7 +948,7 @@
       "role": "admin",
       "th": 14,
       "firstSeen": "2026-10-12",
-      "daysPresent": 73,
+      "daysPresent": 74,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 15,
@@ -982,7 +982,7 @@
       "role": "admin",
       "th": 14,
       "firstSeen": "2026-11-04",
-      "daysPresent": 50,
+      "daysPresent": 51,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 13,
@@ -1016,7 +1016,7 @@
       "role": "member",
       "th": 15,
       "firstSeen": "2026-11-16",
-      "daysPresent": 38,
+      "daysPresent": 39,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 6,
@@ -1050,13 +1050,13 @@
       "role": "member",
       "th": 13,
       "firstSeen": "2026-11-28",
-      "daysPresent": 26,
+      "daysPresent": 27,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 8,
       "warsTotal": 54,
       "clan": {
-        "total": 24.6,
+        "total": 24.3,
         "pillars": {
           "donations": 15,
           "raids": 24,
@@ -1079,46 +1079,12 @@
       }
     },
     {
-      "tag": "#P29Y2RLYL",
-      "name": "Baba Ganoush",
-      "role": "member",
-      "th": 18,
-      "firstSeen": "2026-12-03",
-      "daysPresent": 21,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 8,
-      "warsTotal": 54,
-      "clan": {
-        "total": 22.7,
-        "pillars": {
-          "donations": 57,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Common"
-      },
-      "war": {
-        "total": 53,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 50,
-          "performance": 57
-        },
-        "available": 10,
-        "used": 5,
-        "misses": 5,
-        "tier": "Uncommon"
-      }
-    },
-    {
       "tag": "#R8PJY0U0J",
       "name": "Didetz",
       "role": "leader",
       "th": 14,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 18,
@@ -1152,7 +1118,7 @@
       "role": "admin",
       "th": 14,
       "firstSeen": "2026-08-14",
-      "daysPresent": 132,
+      "daysPresent": 133,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 0,
@@ -1180,12 +1146,46 @@
       }
     },
     {
+      "tag": "#P29Y2RLYL",
+      "name": "Baba Ganoush",
+      "role": "member",
+      "th": 18,
+      "firstSeen": "2026-12-03",
+      "daysPresent": 22,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 8,
+      "warsTotal": 54,
+      "clan": {
+        "total": 21.7,
+        "pillars": {
+          "donations": 54,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": 53,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 50,
+          "performance": 57
+        },
+        "available": 10,
+        "used": 5,
+        "misses": 5,
+        "tier": "Uncommon"
+      }
+    },
+    {
       "tag": "#LCVCL0LU0",
       "name": "Limeranch",
       "role": "coLeader",
       "th": 18,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 35,
@@ -1214,46 +1214,12 @@
       }
     },
     {
-      "tag": "#GCGVGG09Q",
-      "name": "ano jay",
-      "role": "member",
-      "th": 13,
-      "firstSeen": "2026-11-27",
-      "daysPresent": 27,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 8,
-      "warsTotal": 54,
-      "clan": {
-        "total": 8,
-        "pillars": {
-          "donations": 20,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Common"
-      },
-      "war": {
-        "total": 12,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 20,
-          "performance": 0
-        },
-        "available": 10,
-        "used": 2,
-        "misses": 8,
-        "tier": "Common"
-      }
-    },
-    {
       "tag": "#G2G8R9RPC",
       "name": "gangster1000000",
       "role": "admin",
       "th": 16,
       "firstSeen": "2026-08-07",
-      "daysPresent": 139,
+      "daysPresent": 140,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 6,
@@ -1282,12 +1248,46 @@
       }
     },
     {
+      "tag": "#GCGVGG09Q",
+      "name": "ano jay",
+      "role": "member",
+      "th": 13,
+      "firstSeen": "2026-11-27",
+      "daysPresent": 28,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 8,
+      "warsTotal": 54,
+      "clan": {
+        "total": 7.7,
+        "pillars": {
+          "donations": 19,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": 12,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 20,
+          "performance": 0
+        },
+        "available": 10,
+        "used": 2,
+        "misses": 8,
+        "tier": "Common"
+      }
+    },
+    {
       "tag": "#R0LJC8GJG",
       "name": "lemonyakult",
       "role": "member",
       "th": 13,
       "firstSeen": "2026-11-12",
-      "daysPresent": 42,
+      "daysPresent": 43,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 13,
@@ -1321,7 +1321,7 @@
       "role": "member",
       "th": 16,
       "firstSeen": "2026-12-08",
-      "daysPresent": 16,
+      "daysPresent": 17,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 2,
@@ -1355,7 +1355,7 @@
       "role": "member",
       "th": 16,
       "firstSeen": "2026-11-25",
-      "daysPresent": 29,
+      "daysPresent": 30,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 9,
@@ -1389,7 +1389,7 @@
       "role": "member",
       "th": 14,
       "firstSeen": "2026-12-01",
-      "daysPresent": 23,
+      "daysPresent": 24,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 5,
@@ -1423,7 +1423,7 @@
       "role": "member",
       "th": 13,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 20,
@@ -1457,7 +1457,7 @@
       "role": "admin",
       "th": 18,
       "firstSeen": "2026-10-23",
-      "daysPresent": 62,
+      "daysPresent": 63,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 14,
@@ -1491,7 +1491,7 @@
       "role": "coLeader",
       "th": 13,
       "firstSeen": "2026-07-28",
-      "daysPresent": 149,
+      "daysPresent": 150,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 34,
@@ -1525,7 +1525,7 @@
       "role": "coLeader",
       "th": 15,
       "firstSeen": "2026-08-24",
-      "daysPresent": 122,
+      "daysPresent": 123,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 0,
@@ -1558,7 +1558,7 @@
       "role": "member",
       "th": 14,
       "firstSeen": "2026-11-27",
-      "daysPresent": 27,
+      "daysPresent": 28,
       "inGrace": false,
       "gracePeriodEndsIn": 0,
       "warsJoined": 0,
@@ -1586,14 +1586,48 @@
       }
     },
     {
+      "tag": "#QQ88UP9C2",
+      "name": "Progame04",
+      "role": "member",
+      "th": 15,
+      "firstSeen": "2026-12-11",
+      "daysPresent": 14,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 3,
+      "warsTotal": 54,
+      "clan": {
+        "total": 0,
+        "pillars": {
+          "donations": 0,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": 12.5,
+        "status": null,
+        "cap": "Uncommon",
+        "pillars": {
+          "reliability": 13,
+          "performance": null
+        },
+        "available": 6,
+        "used": 0,
+        "misses": 6,
+        "tier": "Common"
+      }
+    },
+    {
       "tag": "#QU2P02CQC",
       "name": "REVANTH",
       "role": "member",
       "th": 18,
       "firstSeen": "2026-12-22",
-      "daysPresent": 2,
+      "daysPresent": 3,
       "inGrace": true,
-      "gracePeriodEndsIn": 12,
+      "gracePeriodEndsIn": 11,
       "warsJoined": 0,
       "warsTotal": 54,
       "clan": {
@@ -1657,9 +1691,9 @@
       "role": "member",
       "th": 18,
       "firstSeen": "2026-12-16",
-      "daysPresent": 8,
+      "daysPresent": 9,
       "inGrace": true,
-      "gracePeriodEndsIn": 6,
+      "gracePeriodEndsIn": 5,
       "warsJoined": 2,
       "warsTotal": 54,
       "clan": {
@@ -1682,40 +1716,6 @@
         "available": 4,
         "used": 2,
         "misses": 2,
-        "tier": null
-      }
-    },
-    {
-      "tag": "#QQ88UP9C2",
-      "name": "Progame04",
-      "role": "member",
-      "th": 15,
-      "firstSeen": "2026-12-11",
-      "daysPresent": 13,
-      "inGrace": true,
-      "gracePeriodEndsIn": 1,
-      "warsJoined": 3,
-      "warsTotal": 54,
-      "clan": {
-        "total": null,
-        "pillars": {
-          "donations": 0,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": null
-      },
-      "war": {
-        "total": null,
-        "status": null,
-        "cap": "Uncommon",
-        "pillars": {
-          "reliability": 13,
-          "performance": null
-        },
-        "available": 6,
-        "used": 0,
-        "misses": 6,
         "tier": null
       }
     }
