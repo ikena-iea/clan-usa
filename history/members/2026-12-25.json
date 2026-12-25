@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "capturedAt": "2026-12-25T02:58:04.794Z",
+  "capturedAt": "2026-12-25T10:15:12.800Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 129,
+      "trophies": 139,
       "donations": 1328,
       "donationsReceived": 361,
       "capitalContributions": 0
@@ -32,7 +32,7 @@
       "role": "admin",
       "th": 17,
       "expLevel": 272,
-      "trophies": 181,
+      "trophies": 201,
       "donations": 429,
       "donationsReceived": 997,
       "capitalContributions": 0
@@ -66,7 +66,7 @@
       "th": 17,
       "expLevel": 155,
       "trophies": 338,
-      "donations": 1636,
+      "donations": 1769,
       "donationsReceived": 1570,
       "capitalContributions": 0
     },
@@ -99,7 +99,7 @@
       "th": 17,
       "expLevel": 174,
       "trophies": 0,
-      "donations": 208,
+      "donations": 267,
       "donationsReceived": 55,
       "capitalContributions": 0
     },
@@ -142,7 +142,7 @@
       "role": "admin",
       "th": 15,
       "expLevel": 130,
-      "trophies": 354,
+      "trophies": 368,
       "donations": 168,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -196,9 +196,9 @@
       "name": "Toslim",
       "role": "member",
       "th": 13,
-      "expLevel": 126,
+      "expLevel": 127,
       "trophies": 51,
-      "donations": 110,
+      "donations": 158,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -364,7 +364,7 @@
       "expLevel": 244,
       "trophies": 0,
       "donations": 497,
-      "donationsReceived": 938,
+      "donationsReceived": 997,
       "capitalContributions": 0
     },
     {
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 188,
       "trophies": 0,
-      "donations": 1518,
-      "donationsReceived": 1346,
+      "donations": 1710,
+      "donationsReceived": 1612,
       "capitalContributions": 0
     },
     {
@@ -517,8 +517,8 @@
       "th": 15,
       "expLevel": 218,
       "trophies": 0,
-      "donations": 1438,
-      "donationsReceived": 1644,
+      "donations": 1571,
+      "donationsReceived": 1884,
       "capitalContributions": 0
     },
     {
