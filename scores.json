@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:52:17.603Z",
+  "generatedAt": "2026-12-26T09:41:02.740Z",
   "snapshotDate": "2026-12-26",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -61,6 +61,40 @@
         "used": 2,
         "misses": 8,
         "tier": "Common"
+      }
+    },
+    {
+      "tag": "#GYC8Q2R20",
+      "name": "lucky",
+      "role": "admin",
+      "th": 13,
+      "firstSeen": "2026-07-28",
+      "daysPresent": 151,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 41,
+      "warsTotal": 54,
+      "clan": {
+        "total": 92.6,
+        "pillars": {
+          "donations": 92,
+          "raids": 100,
+          "loot": 83
+        },
+        "tier": "Legendary"
+      },
+      "war": {
+        "total": 100,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 100,
+          "performance": 100
+        },
+        "available": 10,
+        "used": 10,
+        "misses": 0,
+        "tier": "Legendary"
       }
     },
     {
@@ -163,40 +197,6 @@
         "used": 9,
         "misses": 1,
         "tier": "Epic"
-      }
-    },
-    {
-      "tag": "#GYC8Q2R20",
-      "name": "lucky",
-      "role": "admin",
-      "th": 13,
-      "firstSeen": "2026-07-28",
-      "daysPresent": 151,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 41,
-      "warsTotal": 54,
-      "clan": {
-        "total": 87.9,
-        "pillars": {
-          "donations": 80,
-          "raids": 100,
-          "loot": 83
-        },
-        "tier": "Legendary"
-      },
-      "war": {
-        "total": 100,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 100,
-          "performance": 100
-        },
-        "available": 10,
-        "used": 10,
-        "misses": 0,
-        "tier": "Legendary"
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "capturedAt": "2026-12-26T02:52:17.159Z",
+  "capturedAt": "2026-12-26T09:41:02.110Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 157,
+      "trophies": 183,
       "donations": 1328,
       "donationsReceived": 361,
       "capitalContributions": 0
@@ -66,7 +66,7 @@
       "th": 17,
       "expLevel": 155,
       "trophies": 359,
-      "donations": 1799,
+      "donations": 1854,
       "donationsReceived": 1570,
       "capitalContributions": 0
     },
@@ -273,9 +273,9 @@
       "name": "lucky",
       "role": "admin",
       "th": 13,
-      "expLevel": 118,
+      "expLevel": 119,
       "trophies": 347,
-      "donations": 268,
+      "donations": 315,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -331,7 +331,7 @@
       "expLevel": 191,
       "trophies": 0,
       "donations": 181,
-      "donationsReceived": 233,
+      "donationsReceived": 280,
       "capitalContributions": 0
     },
     {
@@ -353,7 +353,7 @@
       "expLevel": 223,
       "trophies": 0,
       "donations": 322,
-      "donationsReceived": 484,
+      "donationsReceived": 537,
       "capitalContributions": 0
     },
     {
@@ -394,10 +394,10 @@
       "name": "Baba Ganoush",
       "role": "member",
       "th": 18,
-      "expLevel": 201,
+      "expLevel": 202,
       "trophies": 0,
       "donations": 159,
-      "donationsReceived": 510,
+      "donationsReceived": 565,
       "capitalContributions": 0
     },
     {
@@ -407,7 +407,7 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 1662,
+      "donations": 1715,
       "donationsReceived": 718,
       "capitalContributions": 0
     },
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 188,
       "trophies": 0,
-      "donations": 1944,
-      "donationsReceived": 2077,
+      "donations": 2100,
+      "donationsReceived": 2127,
       "capitalContributions": 0
     },
     {
@@ -517,8 +517,8 @@
       "th": 15,
       "expLevel": 218,
       "trophies": 0,
-      "donations": 1787,
-      "donationsReceived": 2073,
+      "donations": 1837,
+      "donationsReceived": 2229,
       "capitalContributions": 0
     },
     {
