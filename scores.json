@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:12:11.309Z",
+  "generatedAt": "2026-12-26T20:44:30.340Z",
   "snapshotDate": "2026-12-26",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -1248,6 +1248,39 @@
       }
     },
     {
+      "tag": "#L9P9CY20G",
+      "name": "Limerence",
+      "role": "coLeader",
+      "th": 15,
+      "firstSeen": "2026-08-24",
+      "daysPresent": 124,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 0,
+      "warsTotal": 54,
+      "clan": {
+        "total": 7.5,
+        "pillars": {
+          "donations": 19,
+          "raids": 0,
+          "loot": 0
+        },
+        "tier": "Common"
+      },
+      "war": {
+        "total": null,
+        "status": "New",
+        "pillars": {
+          "reliability": null,
+          "performance": null
+        },
+        "available": 0,
+        "used": 0,
+        "misses": 0,
+        "tier": null
+      }
+    },
+    {
       "tag": "#GCGVGG09Q",
       "name": "ano jay",
       "role": "member",
@@ -1517,39 +1550,6 @@
         "used": 0,
         "misses": 10,
         "tier": "Common"
-      }
-    },
-    {
-      "tag": "#L9P9CY20G",
-      "name": "Limerence",
-      "role": "coLeader",
-      "th": 15,
-      "firstSeen": "2026-08-24",
-      "daysPresent": 124,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 0,
-      "warsTotal": 54,
-      "clan": {
-        "total": 0,
-        "pillars": {
-          "donations": 0,
-          "raids": 0,
-          "loot": 0
-        },
-        "tier": "Common"
-      },
-      "war": {
-        "total": null,
-        "status": "New",
-        "pillars": {
-          "reliability": null,
-          "performance": null
-        },
-        "available": 0,
-        "used": 0,
-        "misses": 0,
-        "tier": null
       }
     },
     {
