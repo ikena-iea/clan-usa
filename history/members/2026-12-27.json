@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "capturedAt": "2026-12-27T06:59:25.992Z",
+  "capturedAt": "2026-12-27T14:26:35.704Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -43,7 +43,7 @@
       "role": "admin",
       "th": 19,
       "expLevel": 206,
-      "trophies": 63,
+      "trophies": 174,
       "donations": 428,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -197,7 +197,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 127,
-      "trophies": 330,
+      "trophies": 343,
       "donations": 217,
       "donationsReceived": 77,
       "capitalContributions": 0
@@ -275,7 +275,7 @@
       "th": 13,
       "expLevel": 119,
       "trophies": 347,
-      "donations": 315,
+      "donations": 360,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -297,7 +297,7 @@
       "th": 11,
       "expLevel": 83,
       "trophies": 197,
-      "donations": 78,
+      "donations": 80,
       "donationsReceived": 1113,
       "capitalContributions": 0
     },
@@ -331,7 +331,7 @@
       "expLevel": 191,
       "trophies": 0,
       "donations": 181,
-      "donationsReceived": 280,
+      "donationsReceived": 327,
       "capitalContributions": 0
     },
     {
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 2213,
-      "donationsReceived": 2261,
+      "donations": 2263,
+      "donationsReceived": 2311,
       "capitalContributions": 0
     },
     {
@@ -462,7 +462,7 @@
       "th": 14,
       "expLevel": 150,
       "trophies": 0,
-      "donations": 0,
+      "donations": 92,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -517,8 +517,8 @@
       "th": 15,
       "expLevel": 218,
       "trophies": 0,
-      "donations": 1971,
-      "donationsReceived": 2342,
+      "donations": 2021,
+      "donationsReceived": 2392,
       "capitalContributions": 0
     },
     {
@@ -551,7 +551,7 @@
       "expLevel": 243,
       "trophies": 0,
       "donations": 547,
-      "donationsReceived": 313,
+      "donationsReceived": 405,
       "capitalContributions": 0
     }
   ]
