@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "capturedAt": "2026-12-27T19:34:24.641Z",
+  "capturedAt": "2026-12-27T23:39:41.493Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 344,
+      "trophies": 380,
       "donations": 1330,
       "donationsReceived": 361,
       "capitalContributions": 0
@@ -27,6 +27,17 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#9Y8JCVPGL",
+      "name": ",,,",
+      "role": "admin",
+      "th": 19,
+      "expLevel": 207,
+      "trophies": 264,
+      "donations": 428,
+      "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#8YCVGRC08",
       "name": "Checheng.",
       "role": "admin",
@@ -35,17 +46,6 @@
       "trophies": 201,
       "donations": 429,
       "donationsReceived": 997,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#9Y8JCVPGL",
-      "name": ",,,",
-      "role": "admin",
-      "th": 19,
-      "expLevel": 206,
-      "trophies": 174,
-      "donations": 428,
-      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -111,7 +111,7 @@
       "expLevel": 184,
       "trophies": 396,
       "donations": 158,
-      "donationsReceived": 1085,
+      "donationsReceived": 1135,
       "capitalContributions": 0
     },
     {
@@ -263,7 +263,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 105,
-      "trophies": 144,
+      "trophies": 162,
       "donations": 72,
       "donationsReceived": 47,
       "capitalContributions": 0
@@ -295,7 +295,7 @@
       "name": "DaHairyVeer",
       "role": "coLeader",
       "th": 11,
-      "expLevel": 83,
+      "expLevel": 84,
       "trophies": 197,
       "donations": 80,
       "donationsReceived": 1113,
@@ -352,7 +352,7 @@
       "th": 15,
       "expLevel": 223,
       "trophies": 0,
-      "donations": 322,
+      "donations": 372,
       "donationsReceived": 537,
       "capitalContributions": 0
     },
