@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "capturedAt": "2026-12-27T14:26:35.704Z",
+  "capturedAt": "2026-12-27T19:34:24.641Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -10,7 +10,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 257,
+      "trophies": 344,
       "donations": 1330,
       "donationsReceived": 361,
       "capitalContributions": 0
@@ -109,7 +109,7 @@
       "role": "admin",
       "th": 16,
       "expLevel": 184,
-      "trophies": 378,
+      "trophies": 396,
       "donations": 158,
       "donationsReceived": 1085,
       "capitalContributions": 0
@@ -163,7 +163,7 @@
       "name": "Electro Dragon",
       "role": "member",
       "th": 15,
-      "expLevel": 188,
+      "expLevel": 189,
       "trophies": 506,
       "donations": 469,
       "donationsReceived": 166,
