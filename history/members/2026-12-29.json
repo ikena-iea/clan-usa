@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "capturedAt": "2026-12-29T08:03:16.605Z",
+  "capturedAt": "2026-12-29T17:04:59.274Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 0,
+      "trophies": 24,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -32,8 +32,8 @@
       "role": "admin",
       "th": 17,
       "expLevel": 156,
-      "trophies": 61,
-      "donations": 0,
+      "trophies": 109,
+      "donations": 53,
       "donationsReceived": 143,
       "capitalContributions": 0
     },
@@ -109,7 +109,7 @@
       "role": "admin",
       "th": 16,
       "expLevel": 184,
-      "trophies": 77,
+      "trophies": 88,
       "donations": 0,
       "donationsReceived": 53,
       "capitalContributions": 0
@@ -142,7 +142,7 @@
       "role": "admin",
       "th": 15,
       "expLevel": 130,
-      "trophies": 52,
+      "trophies": 60,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -153,8 +153,8 @@
       "role": "member",
       "th": 15,
       "expLevel": 189,
-      "trophies": 316,
-      "donations": 53,
+      "trophies": 423,
+      "donations": 108,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -163,10 +163,10 @@
       "name": "THE ROCK",
       "role": "admin",
       "th": 15,
-      "expLevel": 168,
+      "expLevel": 169,
       "trophies": 0,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 53,
       "capitalContributions": 0
     },
     {
@@ -197,7 +197,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 128,
-      "trophies": 20,
+      "trophies": 117,
       "donations": 40,
       "donationsReceived": 75,
       "capitalContributions": 0
@@ -280,23 +280,23 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#GV2LCQPYC",
-      "name": "ريتاج احمد",
-      "role": "member",
-      "th": 13,
-      "expLevel": 113,
-      "trophies": 20,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#QU0VVP8RJ",
       "name": "DaHairyVeer",
       "role": "coLeader",
       "th": 11,
       "expLevel": 84,
-      "trophies": 0,
+      "trophies": 177,
+      "donations": 0,
+      "donationsReceived": 0,
+      "capitalContributions": 0
+    },
+    {
+      "tag": "#GV2LCQPYC",
+      "name": "ريتاج احمد",
+      "role": "member",
+      "th": 13,
+      "expLevel": 113,
+      "trophies": 31,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -307,7 +307,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 192,
-      "trophies": 12,
+      "trophies": 43,
       "donations": 0,
       "donationsReceived": 42,
       "capitalContributions": 0
@@ -364,7 +364,7 @@
       "expLevel": 244,
       "trophies": 0,
       "donations": 21,
-      "donationsReceived": 0,
+      "donationsReceived": 114,
       "capitalContributions": 0
     },
     {
@@ -418,7 +418,7 @@
       "th": 15,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 50,
+      "donations": 100,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -517,8 +517,8 @@
       "th": 15,
       "expLevel": 218,
       "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 50,
+      "donations": 59,
+      "donationsReceived": 100,
       "capitalContributions": 0
     },
     {
