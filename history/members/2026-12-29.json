@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "capturedAt": "2026-12-29T00:55:38.370Z",
+  "capturedAt": "2026-12-29T08:03:16.605Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -32,7 +32,7 @@
       "role": "admin",
       "th": 17,
       "expLevel": 156,
-      "trophies": 0,
+      "trophies": 61,
       "donations": 0,
       "donationsReceived": 143,
       "capitalContributions": 0
@@ -109,7 +109,7 @@
       "role": "admin",
       "th": 16,
       "expLevel": 184,
-      "trophies": 68,
+      "trophies": 77,
       "donations": 0,
       "donationsReceived": 53,
       "capitalContributions": 0
@@ -142,7 +142,7 @@
       "role": "admin",
       "th": 15,
       "expLevel": 130,
-      "trophies": 26,
+      "trophies": 52,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -153,7 +153,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 189,
-      "trophies": 157,
+      "trophies": 316,
       "donations": 53,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -240,7 +240,7 @@
       "name": "lucky",
       "role": "admin",
       "th": 14,
-      "expLevel": 119,
+      "expLevel": 120,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -262,7 +262,7 @@
       "name": "thenerve",
       "role": "admin",
       "th": 14,
-      "expLevel": 122,
+      "expLevel": 123,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -302,6 +302,17 @@
       "capitalContributions": 0
     },
     {
+      "tag": "#P9JRU9GY2",
+      "name": "yuwen",
+      "role": "member",
+      "th": 13,
+      "expLevel": 192,
+      "trophies": 12,
+      "donations": 0,
+      "donationsReceived": 42,
+      "capitalContributions": 0
+    },
+    {
       "tag": "#QVPQ8G2VQ",
       "name": "your mom",
       "role": "member",
@@ -321,17 +332,6 @@
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#P9JRU9GY2",
-      "name": "yuwen",
-      "role": "member",
-      "th": 13,
-      "expLevel": 192,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 42,
       "capitalContributions": 0
     },
     {
@@ -418,7 +418,7 @@
       "th": 15,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 0,
+      "donations": 50,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -518,7 +518,7 @@
       "expLevel": 218,
       "trophies": 0,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 50,
       "capitalContributions": 0
     },
     {
