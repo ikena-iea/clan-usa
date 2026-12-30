@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "capturedAt": "2026-12-30T14:02:30.318Z",
+  "capturedAt": "2026-12-30T23:33:32.116Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -9,7 +9,7 @@
       "name": "DaHairyVeer2",
       "role": "coLeader",
       "th": 15,
-      "expLevel": 148,
+      "expLevel": 149,
       "trophies": 413,
       "donations": 157,
       "donationsReceived": 0,
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 36,
+      "trophies": 151,
       "donations": 47,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -153,7 +153,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 189,
-      "trophies": 432,
+      "trophies": 445,
       "donations": 185,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -164,7 +164,7 @@
       "role": "admin",
       "th": 15,
       "expLevel": 169,
-      "trophies": 45,
+      "trophies": 103,
       "donations": 0,
       "donationsReceived": 53,
       "capitalContributions": 0
@@ -198,7 +198,7 @@
       "th": 13,
       "expLevel": 128,
       "trophies": 338,
-      "donations": 40,
+      "donations": 162,
       "donationsReceived": 199,
       "capitalContributions": 0
     },
@@ -265,7 +265,7 @@
       "expLevel": 123,
       "trophies": 0,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 77,
       "capitalContributions": 0
     },
     {
@@ -309,7 +309,7 @@
       "expLevel": 192,
       "trophies": 43,
       "donations": 0,
-      "donationsReceived": 42,
+      "donationsReceived": 134,
       "capitalContributions": 0
     },
     {
@@ -341,7 +341,7 @@
       "th": 9,
       "expLevel": 59,
       "trophies": 0,
-      "donations": 0,
+      "donations": 47,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 216,
-      "donationsReceived": 166,
+      "donations": 266,
+      "donationsReceived": 216,
       "capitalContributions": 0
     },
     {
@@ -517,8 +517,8 @@
       "th": 15,
       "expLevel": 218,
       "trophies": 0,
-      "donations": 222,
-      "donationsReceived": 216,
+      "donations": 272,
+      "donationsReceived": 266,
       "capitalContributions": 0
     },
     {

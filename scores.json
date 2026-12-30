@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:02:30.834Z",
+  "generatedAt": "2026-12-30T23:33:35.192Z",
   "snapshotDate": "2026-12-30",
   "snapshotsAvailable": 31,
   "raidWeekendsAvailable": 4,
@@ -675,6 +675,40 @@
       }
     },
     {
+      "tag": "#R0U9URRJQ",
+      "name": "samia",
+      "role": "member",
+      "th": 9,
+      "firstSeen": "2026-11-22",
+      "daysPresent": 38,
+      "inGrace": false,
+      "gracePeriodEndsIn": 0,
+      "warsJoined": 13,
+      "warsTotal": 55,
+      "clan": {
+        "total": 51.1,
+        "pillars": {
+          "donations": 12,
+          "raids": 78,
+          "loot": 75
+        },
+        "tier": "Uncommon"
+      },
+      "war": {
+        "total": 78.7,
+        "status": null,
+        "cap": null,
+        "pillars": {
+          "reliability": 90,
+          "performance": 62
+        },
+        "available": 10,
+        "used": 9,
+        "misses": 1,
+        "tier": "Epic"
+      }
+    },
+    {
       "tag": "#QU0VVP8RJ",
       "name": "DaHairyVeer",
       "role": "coLeader",
@@ -706,40 +740,6 @@
         "used": 8,
         "misses": 2,
         "tier": "Rare"
-      }
-    },
-    {
-      "tag": "#R0U9URRJQ",
-      "name": "samia",
-      "role": "member",
-      "th": 9,
-      "firstSeen": "2026-11-22",
-      "daysPresent": 38,
-      "inGrace": false,
-      "gracePeriodEndsIn": 0,
-      "warsJoined": 13,
-      "warsTotal": 55,
-      "clan": {
-        "total": 46.4,
-        "pillars": {
-          "donations": 1,
-          "raids": 78,
-          "loot": 75
-        },
-        "tier": "Uncommon"
-      },
-      "war": {
-        "total": 78.7,
-        "status": null,
-        "cap": null,
-        "pillars": {
-          "reliability": 90,
-          "performance": 62
-        },
-        "available": 10,
-        "used": 9,
-        "misses": 1,
-        "tier": "Epic"
       }
     },
     {
