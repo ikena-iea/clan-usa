@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "capturedAt": "2026-12-30T05:57:26.321Z",
+  "capturedAt": "2026-12-30T14:02:30.318Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -33,7 +33,7 @@
       "th": 17,
       "expLevel": 156,
       "trophies": 127,
-      "donations": 53,
+      "donations": 103,
       "donationsReceived": 143,
       "capitalContributions": 0
     },
@@ -109,9 +109,9 @@
       "role": "admin",
       "th": 16,
       "expLevel": 184,
-      "trophies": 88,
+      "trophies": 150,
       "donations": 0,
-      "donationsReceived": 53,
+      "donationsReceived": 103,
       "capitalContributions": 0
     },
     {
@@ -131,7 +131,7 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 138,
-      "trophies": 0,
+      "trophies": 24,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -154,7 +154,7 @@
       "th": 15,
       "expLevel": 189,
       "trophies": 432,
-      "donations": 108,
+      "donations": 185,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -197,9 +197,9 @@
       "role": "member",
       "th": 13,
       "expLevel": 128,
-      "trophies": 228,
+      "trophies": 338,
       "donations": 40,
-      "donationsReceived": 122,
+      "donationsReceived": 199,
       "capitalContributions": 0
     },
     {
@@ -407,7 +407,7 @@
       "th": 19,
       "expLevel": 257,
       "trophies": 0,
-      "donations": 0,
+      "donations": 3,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 110,
-      "donationsReceived": 83,
+      "donations": 216,
+      "donationsReceived": 166,
       "capitalContributions": 0
     },
     {
@@ -449,7 +449,7 @@
       "name": "Lakers",
       "role": "coLeader",
       "th": 13,
-      "expLevel": 100,
+      "expLevel": 101,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -517,8 +517,8 @@
       "th": 15,
       "expLevel": 218,
       "trophies": 0,
-      "donations": 142,
-      "donationsReceived": 110,
+      "donations": 222,
+      "donationsReceived": 216,
       "capitalContributions": 0
     },
     {
