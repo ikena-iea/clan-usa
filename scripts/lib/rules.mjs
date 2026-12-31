@@ -8,6 +8,7 @@ export const CONFIG = {
   IDLE_DAYS: 7,          // days without any sign of activity before the idle flag
   IDLE_DAYS_HIGH: 14,    // ...before it turns serious
   HIGH_RATE: 0.5,        // missing, or hitting down with, this share of attacks is serious
+  MIN_WARS_TO_JUDGE: 3,  // wars of one size needed before calling it a good or bad one
   NEW_DAYS: 14,          // tagged "New" for this long after first being seen
   MIN_WARS_FOR_BENCH: 3, // wars someone must have been around for before "no recent wars"
 };
@@ -29,6 +30,12 @@ export function shiftDays(iso, n) {
 // Clash timestamps look like 20261226T212100.000Z
 export function apiDate(t) {
   return t && t.length >= 8 ? `${t.slice(0, 4)}-${t.slice(4, 6)}-${t.slice(6, 8)}` : null;
+}
+
+// Stars decide a war; destruction breaks a tie.
+export function warOutcome({ ourStars, theirStars, ourDestruction, theirDestruction }) {
+  const lead = ourStars - theirStars || ourDestruction - theirDestruction;
+  return lead > 0 ? 'won' : lead < 0 ? 'lost' : 'draw';
 }
 
 // League wars run back to back, so the latest season is everything at the end of

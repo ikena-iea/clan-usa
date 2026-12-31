@@ -15,6 +15,7 @@ import {
   mirrorIndex,
   shiftDays,
   showsActivity,
+  warOutcome,
 } from './lib/rules.mjs';
 
 function loadDir(name) {
@@ -168,6 +169,7 @@ function buildView(wars) {
       endDate: w.endDate,
       opponent: w.opponent.name,
       teamSize: w.teamSize,
+      outcome: warOutcome(w.result),
       ourStars: w.result.ourStars,
       theirStars: w.result.theirStars,
       ourDestruction: round(w.result.ourDestruction, 1),
@@ -188,9 +190,27 @@ function buildView(wars) {
   };
 }
 
+const regular = allWars.filter(w => w.source === 'regular');
+const league = allWars.filter(w => w.source === 'cwl');
+
+// Every war on record, oldest first: by size for regular wars, by season for
+// league wars, which are all one size.
+const outcomes = wars => wars.map(w => warOutcome(w.result));
+
+const bySize = [...new Set(regular.map(w => w.teamSize))]
+  .sort((a, b) => a - b)
+  .map(teamSize => ({ teamSize, outcomes: outcomes(regular.filter(w => w.teamSize === teamSize)) }));
+
+const bySeason = [];
+for (let rest = league; rest.length; ) {
+  const season = latestSeason(rest);
+  bySeason.push({ season: season[0].endDate, outcomes: outcomes(season) });
+  rest = rest.slice(0, -season.length);
+}
+
 const views = {
-  regular: buildView(allWars.filter(w => w.source === 'regular').slice(-CONFIG.WAR_WINDOW)),
-  cwl: buildView(latestSeason(allWars.filter(w => w.source === 'cwl'))),
+  regular: { ...buildView(regular.slice(-CONFIG.WAR_WINDOW)), record: bySize },
+  cwl: { ...buildView(latestSeason(league)), record: bySeason },
 };
 
 fs.writeFileSync(

@@ -1,7 +1,7 @@
 // node scripts/test-rules.mjs   (no token or network needed)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { gapFor, latestSeason, mapPositions, mirrorIndex, thGap, isHitDown, attackQuality, showsActivity, flagsFor, apiDate, daysBetween } from './lib/rules.mjs';
+import { gapFor, latestSeason, mapPositions, mirrorIndex, thGap, warOutcome, isHitDown, attackQuality, showsActivity, flagsFor, apiDate, daysBetween } from './lib/rules.mjs';
 
 const triple = { stars: 3, dest: 100, starsGained: 3 };
 const types = o =>
@@ -78,6 +78,14 @@ test('flags', () => {
   assert.deepEqual(types({ hitDowns: 5 }), ['hitdown:high']);
   assert.deepEqual(types({ warsJoined: 0, owed: 0 }), ['nowars:info']);
   assert.deepEqual(types({ warsJoined: 0, warsEligible: 2, owed: 0 }), []);
+});
+
+test('stars decide a war and destruction breaks ties', () => {
+  const r = (ourStars, theirStars, ourDestruction, theirDestruction) =>
+    warOutcome({ ourStars, theirStars, ourDestruction, theirDestruction });
+  assert.equal(r(80, 79, 50, 99), 'won');
+  assert.equal(r(80, 80, 90, 95), 'lost');
+  assert.equal(r(0, 0, 0, 0), 'draw');
 });
 
 test('latest league season stops at the gap before it', () => {

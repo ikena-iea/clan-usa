@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:36:56.790Z",
+ "generatedAt": "2026-12-31T17:38:34.843Z",
  "config": {
   "WAR_WINDOW": 10,
   "SEASON_GAP_DAYS": 5,
@@ -7,6 +7,7 @@
   "IDLE_DAYS": 7,
   "IDLE_DAYS_HIGH": 14,
   "HIGH_RATE": 0.5,
+  "MIN_WARS_TO_JUDGE": 3,
   "NEW_DAYS": 14,
   "MIN_WARS_FOR_BENCH": 3
  },
@@ -17,6 +18,7 @@
      "endDate": "2026-11-01",
      "opponent": "LAQAYISTAN",
      "teamSize": 30,
+     "outcome": "lost",
      "ourStars": 84,
      "theirStars": 90,
      "ourDestruction": 95,
@@ -66,6 +68,7 @@
      "endDate": "2026-11-12",
      "opponent": "ملوك اضلام",
      "teamSize": 5,
+     "outcome": "won",
      "ourStars": 10,
      "theirStars": 3,
      "ourDestruction": 88.2,
@@ -87,6 +90,7 @@
      "endDate": "2026-11-20",
      "opponent": "Attack active",
      "teamSize": 30,
+     "outcome": "won",
      "ourStars": 84,
      "theirStars": 34,
      "ourDestruction": 96.3,
@@ -156,6 +160,7 @@
      "endDate": "2026-11-25",
      "opponent": "Eɴᴅ Gᴀϻᴇ",
      "teamSize": 30,
+     "outcome": "lost",
      "ourStars": 81,
      "theirStars": 90,
      "ourDestruction": 95.7,
@@ -213,6 +218,7 @@
      "endDate": "2026-11-27",
      "opponent": "COOLDUDZ",
      "teamSize": 30,
+     "outcome": "lost",
      "ourStars": 81,
      "theirStars": 89,
      "ourDestruction": 94.3,
@@ -266,6 +272,7 @@
      "endDate": "2026-11-30",
      "opponent": "AMT",
      "teamSize": 30,
+     "outcome": "lost",
      "ourStars": 80,
      "theirStars": 90,
      "ourDestruction": 93,
@@ -323,6 +330,7 @@
      "endDate": "2026-12-16",
      "opponent": "HYPER ARMY",
      "teamSize": 35,
+     "outcome": "won",
      "ourStars": 95,
      "theirStars": 58,
      "ourDestruction": 94.2,
@@ -396,6 +404,7 @@
      "endDate": "2026-12-20",
      "opponent": "* DMA CLASH *",
      "teamSize": 30,
+     "outcome": "lost",
      "ourStars": 81,
      "theirStars": 89,
      "ourDestruction": 93.1,
@@ -457,6 +466,7 @@
      "endDate": "2026-12-24",
      "opponent": "BD Maxx Wizards",
      "teamSize": 35,
+     "outcome": "lost",
      "ourStars": 83,
      "theirStars": 103,
      "ourDestruction": 81.9,
@@ -550,6 +560,7 @@
      "endDate": "2026-12-26",
      "opponent": "Palembang Ura!!",
      "teamSize": 35,
+     "outcome": "lost",
      "ourStars": 77,
      "theirStars": 105,
      "ourDestruction": 77.1,
@@ -5765,6 +5776,80 @@
       []
      ]
     }
+   ],
+   "record": [
+    {
+     "teamSize": 2,
+     "outcomes": [
+      "draw"
+     ]
+    },
+    {
+     "teamSize": 5,
+     "outcomes": [
+      "lost",
+      "won"
+     ]
+    },
+    {
+     "teamSize": 10,
+     "outcomes": [
+      "lost"
+     ]
+    },
+    {
+     "teamSize": 15,
+     "outcomes": [
+      "lost"
+     ]
+    },
+    {
+     "teamSize": 20,
+     "outcomes": [
+      "won",
+      "won",
+      "lost",
+      "lost",
+      "won"
+     ]
+    },
+    {
+     "teamSize": 30,
+     "outcomes": [
+      "won",
+      "won",
+      "lost",
+      "lost",
+      "won",
+      "lost",
+      "won",
+      "lost",
+      "lost",
+      "lost",
+      "lost"
+     ]
+    },
+    {
+     "teamSize": 35,
+     "outcomes": [
+      "lost",
+      "won",
+      "lost",
+      "lost"
+     ]
+    },
+    {
+     "teamSize": 40,
+     "outcomes": [
+      "won"
+     ]
+    },
+    {
+     "teamSize": 45,
+     "outcomes": [
+      "lost"
+     ]
+    }
    ]
   },
   "cwl": {
@@ -5773,6 +5858,7 @@
      "endDate": "2026-12-04",
      "opponent": "GAME OVER",
      "teamSize": 30,
+     "outcome": "lost",
      "ourStars": 54,
      "theirStars": 66,
      "ourDestruction": 65.6,
@@ -5814,6 +5900,7 @@
      "endDate": "2026-12-05",
      "opponent": "black coc",
      "teamSize": 30,
+     "outcome": "won",
      "ourStars": 58,
      "theirStars": 44,
      "ourDestruction": 67.7,
@@ -5859,6 +5946,7 @@
      "endDate": "2026-12-06",
      "opponent": "✨️صراع العروش✨️",
      "teamSize": 30,
+     "outcome": "won",
      "ourStars": 60,
      "theirStars": 43,
      "ourDestruction": 71.9,
@@ -5904,6 +5992,7 @@
      "endDate": "2026-12-07",
      "opponent": "Irmandade CL II",
      "teamSize": 30,
+     "outcome": "lost",
      "ourStars": 54,
      "theirStars": 55,
      "ourDestruction": 69.6,
@@ -5937,6 +6026,7 @@
      "endDate": "2026-12-08",
      "opponent": "OBITO",
      "teamSize": 30,
+     "outcome": "won",
      "ourStars": 69,
      "theirStars": 13,
      "ourDestruction": 76.7,
@@ -5978,6 +6068,7 @@
      "endDate": "2026-12-09",
      "opponent": "ایران",
      "teamSize": 30,
+     "outcome": "won",
      "ourStars": 55,
      "theirStars": 41,
      "ourDestruction": 67.8,
@@ -6019,6 +6110,7 @@
      "endDate": "2026-12-10",
      "opponent": "corn gang",
      "teamSize": 30,
+     "outcome": "won",
      "ourStars": 50,
      "theirStars": 28,
      "ourDestruction": 63.2,
@@ -9285,6 +9377,56 @@
       [],
       [],
       []
+     ]
+    }
+   ],
+   "record": [
+    {
+     "season": "2026-12-04",
+     "outcomes": [
+      "lost",
+      "won",
+      "won",
+      "lost",
+      "won",
+      "won",
+      "won"
+     ]
+    },
+    {
+     "season": "2026-11-03",
+     "outcomes": [
+      "won",
+      "won",
+      "won",
+      "won",
+      "won",
+      "won",
+      "lost"
+     ]
+    },
+    {
+     "season": "2026-09-04",
+     "outcomes": [
+      "lost",
+      "won",
+      "won",
+      "won",
+      "won",
+      "won",
+      "won"
+     ]
+    },
+    {
+     "season": "2026-08-05",
+     "outcomes": [
+      "won",
+      "won",
+      "won",
+      "won",
+      "won",
+      "lost",
+      "won"
      ]
     }
    ]

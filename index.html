@@ -16,7 +16,7 @@
     --down: #f0b13c; --down-ink: #3a2600; --down-text: #855200; --down-wash: #fbeccb;
     --miss: #c0342b; --miss-wash: #f8dedb;
     --idle: #4a5d8f; --idle-wash: #dfe4f2;
-    --mute-wash: #e2e7dd;
+    --mute-wash: #e2e7dd; --hit-wash: #d5eade; --hit-text: #1f6545;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -26,7 +26,7 @@
       --down: #e8a834; --down-ink: #2b1c00; --down-text: #f0bd5e; --down-wash: #3d3118;
       --miss: #ff8177; --miss-wash: #48231f;
       --idle: #a9b9e6; --idle-wash: #29324a;
-      --mute-wash: #2a3630;
+      --mute-wash: #2a3630; --hit-wash: #1c4232; --hit-text: #7fd3ab;
     }
   }
   * { box-sizing: border-box; }
@@ -104,6 +104,22 @@
 
   .wars { margin-top: 14px; }
   .wars .player summary { grid-template-columns: minmax(0, 1fr) 110px 120px; }
+  .result { display: inline-block; font-size: 13px; font-weight: 600; line-height: 1.3; padding: 2px 8px; border-radius: 4px; background: var(--mute-wash); }
+  .war .num b { display: block; margin-bottom: 2px; }
+  #record-lead { max-width: 66ch; }
+  .result.won { background: var(--hit-wash); color: var(--hit-text); }
+  .result.lost { background: var(--miss-wash); color: var(--miss); }
+  .war.won summary { background: color-mix(in srgb, var(--hit-wash) 45%, transparent); }
+  .war.lost summary { background: color-mix(in srgb, var(--miss-wash) 38%, transparent); }
+
+  .record { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; margin: 14px 0 0; padding: 4px 14px; }
+  .record li { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+  .record li:first-child { border-top: 0; }
+  .record .name { font-weight: 600; }
+  .record .blocks { display: flex; flex-wrap: wrap; gap: 4px; }
+  .pip.lost { background: var(--miss-wash); color: var(--miss); }
+  .pip.draw { background: var(--mute-wash); color: var(--soft); }
+
   .rules { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 36px; margin-top: 14px; }
   .rules h3 { font-size: 17px; font-weight: 600; margin: 0 0 2px; }
   .rules p { max-width: 58ch; }
@@ -120,6 +136,8 @@
     #players .strip { grid-column: 1 / -1; grid-row: 2; }
     .wars .player summary { grid-template-columns: minmax(0, 1fr) 70px 76px; gap: 10px; }
     .rules { grid-template-columns: 1fr; }
+    .record li { grid-template-columns: minmax(0, 1fr) auto; }
+    .record .blocks { grid-column: 1 / -1; grid-row: 2; }
     .target small { display: block; margin: 0; }
     th, td { padding-right: 10px; }
     .tools input { flex-basis: 100%; }
@@ -158,6 +176,10 @@
       <span>Newest war on the right</span>
     </div>
     <div id="players"></div>
+
+    <h2>Win record</h2>
+    <p id="record-lead"></p>
+    <ul class="record" id="record" style="list-style:none"></ul>
 
     <h2 id="wars-title">Recent wars</h2>
     <p class="soft">Open a war to see who missed.</p>
@@ -296,14 +318,50 @@ function renderFilters() {
   }).join('');
 }
 
+const OUTCOMES = { won: 'Won', lost: 'Lost', draw: 'Draw' };
+const tally = list => {
+  const n = o => list.filter(x => x === o).length;
+  return { won: n('won'), lost: n('lost'), draw: n('draw'), total: list.length, rate: n('won') / list.length };
+};
+const pct = t => `${Math.round(t.rate * 100)}%`;
+
+function renderRecord() {
+  const rows = DATA.record.map(r => ({
+    ...r,
+    name: r.teamSize
+      ? `${r.teamSize} v ${r.teamSize}`
+      : new Date(r.season + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', year: 'numeric' }),
+    t: tally(r.outcomes),
+  }));
+  const all = tally(rows.flatMap(r => r.outcomes));
+  const score = t => `${plural(t.won, 'win')}, ${plural(t.lost, 'loss', 'losses')}${t.draw ? `, ${plural(t.draw, 'draw')}` : ''}`;
+
+  let text = all.total ? `${score(all)} in the ${plural(all.total, isCwl() ? 'league war' : 'regular war')} on record (${pct(all)} won).` : 'No finished wars yet.';
+  if (!isCwl()) {
+    // Only sizes with enough wars behind them are worth comparing.
+    const judged = rows.filter(r => r.t.total >= DATA.config.MIN_WARS_TO_JUDGE).sort((a, b) => b.t.rate - a.t.rate);
+    if (judged.length > 1 && judged[0].t.rate > judged[1].t.rate) {
+      const [best] = judged;
+      const worst = judged.at(-1);
+      text += ` Best size so far is ${best.name}, with ${best.t.won} of ${best.t.total} won. The worst is ${worst.name}, with ${worst.t.won} of ${worst.t.total}.`;
+    }
+  }
+  $('record-lead').textContent = text;
+  $('record').hidden = !rows.length;
+  $('record').innerHTML = rows.map(({ name, outcomes, t }) => {
+    const few = !isCwl() && t.total < DATA.config.MIN_WARS_TO_JUDGE;
+    const blocks = outcomes.map(o => `<i class="pip ${o}">${OUTCOMES[o][0]}</i>`).join('');
+    return `<li><span class="name">${name}</span><div class="blocks" role="img" aria-label="${score(t)}">${blocks}</div>
+      <div class="num">${few ? '<small>too few to judge</small>' : `<b>${pct(t)}</b><small>${t.won} of ${t.total} won</small>`}</div></li>`;
+  }).join('');
+}
+
 function renderWars() {
   $('wars').innerHTML = DATA.wars.slice().reverse().map(w => {
-    const won = w.ourStars - w.theirStars || w.ourDestruction - w.theirDestruction;
-    const result = won > 0 ? 'Won' : won < 0 ? 'Lost' : 'Draw';
     const missed = w.missedBy.map(m => `<bdi>${esc(m.name)}</bdi>${m.count > 1 ? ` (${m.count})` : ''}`).join(', ');
-    return `<details class="player"><summary>
+    return `<details class="player war ${w.outcome}"><summary>
         <div><div class="who"><bdi>${esc(w.opponent)}</bdi></div><span class="soft">${day(w.endDate)}, ${w.teamSize} v ${w.teamSize}</span></div>
-        <div class="num"><b>${w.ourStars}–${w.theirStars}</b><small>${result}</small></div>
+        <div class="num"><b>${w.ourStars}–${w.theirStars}</b><span class="result ${w.outcome}">${OUTCOMES[w.outcome]}</span></div>
         <div class="num"><b>${w.used}/${w.owed}</b><small>attacks</small></div>
       </summary><div class="detail"><p>${missed ? `<strong>Missed by ${w.missedBy.length}:</strong> ${missed}` : 'Everyone used their attacks.'}</p></div></details>`;
   }).join('');
@@ -341,6 +399,7 @@ function showView(view) {
   $('wars-title').textContent = isCwl() ? 'League wars' : 'Recent wars';
   renderFilters();
   renderPlayers();
+  renderRecord();
   renderWars();
   renderRules();
 }

@@ -53,6 +53,11 @@ the average over attacks used; misses are counted separately.
 Every threshold is in `CONFIG` at the top of `scripts/lib/rules.mjs`, and the
 page's explanations read from it.
 
+## Win record
+
+Covers every war on record, not just the last 10: by war size for regular wars
+and by season for CWL. Sizes with fewer than 3 wars are shown but not compared.
+
 ## How it works
 
 ```
