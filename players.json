@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:38:34.843Z",
+ "generatedAt": "2026-12-31T17:42:02.943Z",
  "config": {
   "WAR_WINDOW": 10,
   "SEASON_GAP_DAYS": 5,
@@ -14,56 +14,6 @@
  "views": {
   "regular": {
    "wars": [
-    {
-     "endDate": "2026-11-01",
-     "opponent": "LAQAYISTAN",
-     "teamSize": 30,
-     "outcome": "lost",
-     "ourStars": 84,
-     "theirStars": 90,
-     "ourDestruction": 95,
-     "theirDestruction": 100,
-     "owed": 60,
-     "used": 44,
-     "missedBy": [
-      {
-       "name": "thegodlynoob",
-       "count": 2
-      },
-      {
-       "name": "cnt",
-       "count": 2
-      },
-      {
-       "name": "NES",
-       "count": 2
-      },
-      {
-       "name": "mobina",
-       "count": 2
-      },
-      {
-       "name": "Lakers",
-       "count": 2
-      },
-      {
-       "name": "IRAQ",
-       "count": 2
-      },
-      {
-       "name": "TbSeikChan",
-       "count": 2
-      },
-      {
-       "name": "HongSar",
-       "count": 1
-      },
-      {
-       "name": "Aaron",
-       "count": 1
-      }
-     ]
-    },
     {
      "endDate": "2026-11-12",
      "opponent": "ملوك اضلام",
@@ -657,6 +607,68 @@
        "count": 1
       }
      ]
+    },
+    {
+     "endDate": "2026-12-31",
+     "opponent": "req and go",
+     "teamSize": 25,
+     "outcome": "lost",
+     "ourStars": 60,
+     "theirStars": 74,
+     "ourDestruction": 85.3,
+     "theirDestruction": 99.6,
+     "owed": 50,
+     "used": 27,
+     "missedBy": [
+      {
+       "name": "FHM",
+       "count": 2
+      },
+      {
+       "name": "THE ROCK",
+       "count": 2
+      },
+      {
+       "name": "KhanSher",
+       "count": 2
+      },
+      {
+       "name": "Kickass",
+       "count": 2
+      },
+      {
+       "name": "thegodlynoob",
+       "count": 2
+      },
+      {
+       "name": "Baba Ganoush",
+       "count": 2
+      },
+      {
+       "name": "Kaiquezzy",
+       "count": 2
+      },
+      {
+       "name": "LegitN00b98",
+       "count": 2
+      },
+      {
+       "name": "Progame04",
+       "count": 2
+      },
+      {
+       "name": ",,,",
+       "count": 2
+      },
+      {
+       "name": "samia",
+       "count": 2
+      },
+      {
+       "name": "Oso",
+       "count": 1
+      }
+     ]
     }
    ],
    "players": [
@@ -677,26 +689,10 @@
      "used": 18,
      "missed": 0,
      "hitDowns": 0,
-     "avgStars": 2.6,
+     "avgStars": 2.7,
      "quality": 92,
      "flags": [],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 14,
-        "targetTH": 17,
-        "quality": 100
-       },
-       {
-        "stars": 2,
-        "dest": 91,
-        "th": 14,
-        "targetTH": 18,
-        "quality": 95
-       }
-      ],
       [],
       [
        {
@@ -833,6 +829,23 @@
         "targetTH": 16,
         "quality": 75
        }
+      ],
+      [
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 15,
+        "targetTH": 15,
+        "quality": 100,
+        "mirror": "exact"
+       },
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 15,
+        "targetTH": 16,
+        "quality": 100
+       }
       ]
      ]
     },
@@ -850,9 +863,9 @@
      "warsJoined": 10,
      "warsEligible": 10,
      "owed": 20,
-     "used": 16,
-     "missed": 4,
-     "hitDowns": 6,
+     "used": 14,
+     "missed": 6,
+     "hitDowns": 5,
      "avgStars": 2.1,
      "quality": 54,
      "flags": [
@@ -866,24 +879,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 2,
-        "dest": 68,
-        "th": 17,
-        "targetTH": 15,
-        "quality": 34,
-        "hitDown": true
-       },
-       {
-        "stars": 2,
-        "dest": 50,
-        "th": 17,
-        "targetTH": 18,
-        "quality": 69,
-        "mirror": "likely"
-       }
-      ],
       [
        {
         "stars": 2,
@@ -1023,6 +1018,14 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -1052,24 +1055,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 16,
-        "targetTH": 16,
-        "quality": 100,
-        "mirror": "likely"
-       },
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 16,
-        "targetTH": 14,
-        "quality": 50,
-        "hitDown": true
-       }
-      ],
       [],
       [
        {
@@ -1208,6 +1193,24 @@
         "targetTH": 19,
         "quality": 85
        }
+      ],
+      [
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 17,
+        "targetTH": 16,
+        "quality": 100,
+        "mirror": "exact"
+       },
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 17,
+        "targetTH": 15,
+        "quality": 50,
+        "hitDown": true
+       }
       ]
      ]
     },
@@ -1222,11 +1225,11 @@
       "via": "raid weekend"
      },
      "idleDays": 3,
-     "warsJoined": 8,
+     "warsJoined": 9,
      "warsEligible": 10,
-     "owed": 16,
+     "owed": 18,
      "used": 5,
-     "missed": 11,
+     "missed": 13,
      "hitDowns": 1,
      "avgStars": 1.8,
      "quality": 59,
@@ -1241,7 +1244,6 @@
       }
      ],
      "history": [
-      [],
       [
        {
         "stars": 2,
@@ -1330,6 +1332,14 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -1340,26 +1350,22 @@
      "th": 17,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "via": "donations or levelling"
      },
-     "idleDays": 7,
-     "warsJoined": 10,
+     "idleDays": 0,
+     "warsJoined": 9,
      "warsEligible": 10,
-     "owed": 20,
-     "used": 9,
+     "owed": 18,
+     "used": 7,
      "missed": 11,
      "hitDowns": 2,
      "avgStars": 2.4,
-     "quality": 70,
+     "quality": 66,
      "flags": [
       {
        "type": "missed",
        "level": "high"
-      },
-      {
-       "type": "idle",
-       "level": "warn"
       },
       {
        "type": "hitdown",
@@ -1367,23 +1373,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 17,
-        "targetTH": 17,
-        "quality": 100,
-        "mirror": "likely"
-       },
-       {
-        "stars": 2,
-        "dest": 78,
-        "th": 17,
-        "targetTH": 16,
-        "quality": 63
-       }
-      ],
       [
        {
         "stars": 3,
@@ -1488,7 +1477,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -1560,7 +1550,6 @@
      ],
      "history": [
       [],
-      [],
       [
        {
         "missed": true
@@ -1582,6 +1571,7 @@
         "missed": true
        }
       ],
+      [],
       []
      ]
     },
@@ -1592,42 +1582,29 @@
      "th": 17,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
-      "via": "donations or levelling"
+      "date": "2026-12-31",
+      "via": "war attack"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 8,
      "warsEligible": 10,
      "owed": 16,
      "used": 12,
      "missed": 4,
-     "hitDowns": 0,
-     "avgStars": 2.4,
-     "quality": 84,
+     "hitDowns": 1,
+     "avgStars": 2.5,
+     "quality": 83,
      "flags": [
       {
        "type": "missed",
        "level": "warn"
+      },
+      {
+       "type": "hitdown",
+       "level": "warn"
       }
      ],
      "history": [
-      [
-       {
-        "stars": 2,
-        "dest": 90,
-        "th": 17,
-        "targetTH": 16,
-        "quality": 73,
-        "mirror": "likely"
-       },
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 17,
-        "targetTH": 16,
-        "quality": 90
-       }
-      ],
       [],
       [
        {
@@ -1730,6 +1707,23 @@
         "quality": 100,
         "mirror": "likely"
        }
+      ],
+      [
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 17,
+        "targetTH": 16,
+        "quality": 90
+       },
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 17,
+        "targetTH": 15,
+        "quality": 50,
+        "hitDown": true
+       }
       ]
      ]
     },
@@ -1745,7 +1739,7 @@
      },
      "idleDays": 6,
      "warsJoined": 1,
-     "warsEligible": 2,
+     "warsEligible": 3,
      "owed": 2,
      "used": 0,
      "missed": 2,
@@ -1766,7 +1760,6 @@
       null,
       null,
       null,
-      null,
       [],
       [
        {
@@ -1775,7 +1768,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -1828,7 +1822,7 @@
      },
      "idleDays": 7,
      "warsJoined": 1,
-     "warsEligible": 1,
+     "warsEligible": 2,
      "owed": 2,
      "used": 0,
      "missed": 2,
@@ -1854,7 +1848,6 @@
       null,
       null,
       null,
-      null,
       [
        {
         "missed": true
@@ -1862,7 +1855,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -1876,33 +1870,16 @@
       "via": "donations or levelling"
      },
      "idleDays": 5,
-     "warsJoined": 3,
+     "warsJoined": 2,
      "warsEligible": 10,
-     "owed": 6,
-     "used": 6,
+     "owed": 4,
+     "used": 4,
      "missed": 0,
      "hitDowns": 0,
-     "avgStars": 2.8,
-     "quality": 98,
+     "avgStars": 3,
+     "quality": 100,
      "flags": [],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 14,
-        "targetTH": 18,
-        "quality": 100
-       },
-       {
-        "stars": 2,
-        "dest": 92,
-        "th": 14,
-        "targetTH": 16,
-        "quality": 88,
-        "mirror": "likely"
-       }
-      ],
       [],
       [],
       [],
@@ -1943,6 +1920,7 @@
        }
       ],
       [],
+      [],
       []
      ]
     },
@@ -1964,26 +1942,9 @@
      "missed": 0,
      "hitDowns": 0,
      "avgStars": 2.7,
-     "quality": 91,
+     "quality": 89,
      "flags": [],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 14,
-        "targetTH": 14,
-        "quality": 100,
-        "mirror": "likely"
-       },
-       {
-        "stars": 2,
-        "dest": 99,
-        "th": 14,
-        "targetTH": 14,
-        "quality": 75
-       }
-      ],
       [],
       [
        {
@@ -2119,6 +2080,23 @@
         "targetTH": 16,
         "quality": 100
        }
+      ],
+      [
+       {
+        "stars": 2,
+        "dest": 82,
+        "th": 15,
+        "targetTH": 15,
+        "quality": 71,
+        "mirror": "exact"
+       },
+       {
+        "stars": 2,
+        "dest": 95,
+        "th": 15,
+        "targetTH": 15,
+        "quality": 74
+       }
       ]
      ]
     },
@@ -2129,18 +2107,18 @@
      "th": 15,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
-      "via": "donations or levelling"
+      "date": "2026-12-31",
+      "via": "war attack"
      },
-     "idleDays": 1,
-     "warsJoined": 8,
-     "warsEligible": 9,
-     "owed": 16,
-     "used": 14,
+     "idleDays": 0,
+     "warsJoined": 9,
+     "warsEligible": 10,
+     "owed": 18,
+     "used": 16,
      "missed": 2,
      "hitDowns": 2,
      "avgStars": 2.4,
-     "quality": 74,
+     "quality": 75,
      "flags": [
       {
        "type": "missed",
@@ -2152,7 +2130,6 @@
       }
      ],
      "history": [
-      null,
       [],
       [
        {
@@ -2283,6 +2260,23 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "stars": 2,
+        "dest": 78,
+        "th": 15,
+        "targetTH": 15,
+        "quality": 70,
+        "mirror": "exact"
+       },
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 15,
+        "targetTH": 14,
+        "quality": 90
+       }
       ]
      ]
     },
@@ -2300,11 +2294,11 @@
      "warsJoined": 9,
      "warsEligible": 10,
      "owed": 18,
-     "used": 14,
-     "missed": 4,
-     "hitDowns": 3,
-     "avgStars": 2.2,
-     "quality": 65,
+     "used": 12,
+     "missed": 6,
+     "hitDowns": 1,
+     "avgStars": 2.1,
+     "quality": 68,
      "flags": [
       {
        "type": "missed",
@@ -2316,24 +2310,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 15,
-        "targetTH": 13,
-        "quality": 50,
-        "hitDown": true
-       },
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 15,
-        "targetTH": 13,
-        "quality": 50,
-        "hitDown": true
-       }
-      ],
       [],
       [
        {
@@ -2452,6 +2428,14 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -2462,16 +2446,16 @@
      "th": 16,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "via": "war attack"
      },
-     "idleDays": 5,
-     "warsJoined": 5,
-     "warsEligible": 6,
-     "owed": 10,
-     "used": 8,
-     "missed": 2,
-     "hitDowns": 8,
+     "idleDays": 0,
+     "warsJoined": 6,
+     "warsEligible": 7,
+     "owed": 12,
+     "used": 9,
+     "missed": 3,
+     "hitDowns": 9,
      "avgStars": 2.3,
      "quality": 24,
      "flags": [
@@ -2485,7 +2469,6 @@
       }
      ],
      "history": [
-      null,
       null,
       null,
       null,
@@ -2569,6 +2552,19 @@
         "quality": 25,
         "hitDown": true
        }
+      ],
+      [
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 16,
+        "targetTH": 13,
+        "quality": 25,
+        "hitDown": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -2583,11 +2579,11 @@
       "via": "donations or levelling"
      },
      "idleDays": 9,
-     "warsJoined": 3,
-     "warsEligible": 4,
-     "owed": 6,
+     "warsJoined": 4,
+     "warsEligible": 5,
+     "owed": 8,
      "used": 0,
-     "missed": 6,
+     "missed": 8,
      "hitDowns": 0,
      "avgStars": null,
      "quality": null,
@@ -2607,7 +2603,6 @@
       null,
       null,
       null,
-      null,
       [
        {
         "missed": true
@@ -2617,6 +2612,14 @@
        }
       ],
       [],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
+      ],
       [
        {
         "missed": true
@@ -2652,8 +2655,8 @@
      "used": 16,
      "missed": 0,
      "hitDowns": 1,
-     "avgStars": 2.9,
-     "quality": 91,
+     "avgStars": 2.8,
+     "quality": 88,
      "flags": [
       {
        "type": "hitdown",
@@ -2661,23 +2664,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 13,
-        "targetTH": 13,
-        "quality": 100,
-        "mirror": "likely"
-       },
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 13,
-        "targetTH": 15,
-        "quality": 100
-       }
-      ],
       [],
       [
        {
@@ -2799,6 +2785,23 @@
         "targetTH": 13,
         "quality": 100
        }
+      ],
+      [
+       {
+        "stars": 2,
+        "dest": 60,
+        "th": 13,
+        "targetTH": 15,
+        "quality": 78,
+        "mirror": "exact"
+       },
+       {
+        "stars": 2,
+        "dest": 69,
+        "th": 13,
+        "targetTH": 14,
+        "quality": 74
+       }
       ]
      ]
     },
@@ -2814,7 +2817,7 @@
      },
      "idleDays": 24,
      "warsJoined": 7,
-     "warsEligible": 8,
+     "warsEligible": 9,
      "owed": 14,
      "used": 0,
      "missed": 14,
@@ -2832,7 +2835,6 @@
       }
      ],
      "history": [
-      null,
       null,
       [
        {
@@ -2890,7 +2892,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -2907,11 +2910,11 @@
      "warsJoined": 9,
      "warsEligible": 10,
      "owed": 18,
-     "used": 14,
-     "missed": 4,
+     "used": 12,
+     "missed": 6,
      "hitDowns": 0,
-     "avgStars": 2.6,
-     "quality": 90,
+     "avgStars": 2.5,
+     "quality": 89,
      "flags": [
       {
        "type": "missed",
@@ -2919,23 +2922,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 12,
-        "targetTH": 13,
-        "quality": 100,
-        "mirror": "likely"
-       },
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 12,
-        "targetTH": 12,
-        "quality": 100
-       }
-      ],
       [],
       [
        {
@@ -3053,6 +3039,14 @@
         "quality": 100,
         "mirror": "likely"
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -3082,14 +3076,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "missed": true
-       },
-       {
-        "missed": true
-       }
-      ],
       [],
       [
        {
@@ -3178,6 +3164,14 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -3188,18 +3182,18 @@
      "th": 14,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 9,
      "warsEligible": 10,
      "owed": 18,
      "used": 17,
      "missed": 1,
      "hitDowns": 2,
-     "avgStars": 2.5,
-     "quality": 78,
+     "avgStars": 2.6,
+     "quality": 79,
      "flags": [
       {
        "type": "missed",
@@ -3211,23 +3205,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 13,
-        "targetTH": 15,
-        "quality": 100,
-        "mirror": "likely"
-       },
-       {
-        "stars": 2,
-        "dest": 78,
-        "th": 13,
-        "targetTH": 13,
-        "quality": 70
-       }
-      ],
       [],
       [
        {
@@ -3362,6 +3339,22 @@
         "targetTH": 13,
         "quality": 40
        }
+      ],
+      [
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 14,
+        "targetTH": 13,
+        "quality": 90
+       },
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 14,
+        "targetTH": 14,
+        "quality": 100
+       }
       ]
      ]
     },
@@ -3377,7 +3370,7 @@
      },
      "idleDays": 26,
      "warsJoined": 1,
-     "warsEligible": 4,
+     "warsEligible": 5,
      "owed": 2,
      "used": 0,
      "missed": 2,
@@ -3400,7 +3393,6 @@
       null,
       null,
       null,
-      null,
       [
        {
         "missed": true
@@ -3409,6 +3401,7 @@
         "missed": true
        }
       ],
+      [],
       [],
       [],
       []
@@ -3421,22 +3414,22 @@
      "th": 14,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
-      "via": "donations or levelling"
+      "date": "2026-12-31",
+      "via": "war attack"
      },
-     "idleDays": 1,
-     "warsJoined": 7,
-     "warsEligible": 9,
-     "owed": 14,
-     "used": 7,
+     "idleDays": 0,
+     "warsJoined": 8,
+     "warsEligible": 10,
+     "owed": 16,
+     "used": 9,
      "missed": 7,
-     "hitDowns": 2,
-     "avgStars": 2,
-     "quality": 53,
+     "hitDowns": 3,
+     "avgStars": 2.1,
+     "quality": 54,
      "flags": [
       {
        "type": "missed",
-       "level": "high"
+       "level": "warn"
       },
       {
        "type": "hitdown",
@@ -3444,7 +3437,6 @@
       }
      ],
      "history": [
-      null,
       [],
       [],
       [
@@ -3536,6 +3528,23 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 14,
+        "targetTH": 12,
+        "quality": 50,
+        "hitDown": true
+       },
+       {
+        "stars": 2,
+        "dest": 96,
+        "th": 14,
+        "targetTH": 13,
+        "quality": 67
+       }
       ]
      ]
     },
@@ -3551,7 +3560,7 @@
      },
      "idleDays": 1,
      "warsJoined": 5,
-     "warsEligible": 5,
+     "warsEligible": 6,
      "owed": 10,
      "used": 3,
      "missed": 7,
@@ -3569,7 +3578,6 @@
       }
      ],
      "history": [
-      null,
       null,
       null,
       null,
@@ -3630,7 +3638,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -3644,14 +3653,14 @@
       "via": "donations or levelling"
      },
      "idleDays": 0,
-     "warsJoined": 9,
+     "warsJoined": 8,
      "warsEligible": 10,
-     "owed": 18,
-     "used": 14,
+     "owed": 16,
+     "used": 12,
      "missed": 4,
      "hitDowns": 1,
      "avgStars": 2.6,
-     "quality": 84,
+     "quality": 82,
      "flags": [
       {
        "type": "missed",
@@ -3663,23 +3672,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 10,
-        "targetTH": 10,
-        "quality": 100,
-        "mirror": "likely"
-       },
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 10,
-        "targetTH": 13,
-        "quality": 100
-       }
-      ],
       [],
       [
        {
@@ -3800,7 +3792,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -3815,7 +3808,7 @@
      },
      "idleDays": 9,
      "warsJoined": 4,
-     "warsEligible": 5,
+     "warsEligible": 6,
      "owed": 8,
      "used": 0,
      "missed": 8,
@@ -3837,7 +3830,6 @@
       null,
       null,
       null,
-      null,
       [],
       [
        {
@@ -3870,7 +3862,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -3885,7 +3878,7 @@
      },
      "idleDays": 1,
      "warsJoined": 0,
-     "warsEligible": 8,
+     "warsEligible": 9,
      "owed": 0,
      "used": 0,
      "missed": 0,
@@ -3900,7 +3893,7 @@
      ],
      "history": [
       null,
-      null,
+      [],
       [],
       [],
       [],
@@ -3922,14 +3915,14 @@
       "via": "donations or levelling"
      },
      "idleDays": 0,
-     "warsJoined": 2,
-     "warsEligible": 2,
-     "owed": 4,
-     "used": 1,
+     "warsJoined": 3,
+     "warsEligible": 3,
+     "owed": 6,
+     "used": 3,
      "missed": 3,
      "hitDowns": 0,
-     "avgStars": 2,
-     "quality": 67,
+     "avgStars": 0.7,
+     "quality": 31,
      "flags": [
       {
        "type": "missed",
@@ -3937,7 +3930,6 @@
       }
      ],
      "history": [
-      null,
       null,
       null,
       null,
@@ -3964,6 +3956,22 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "stars": 0,
+        "dest": 46,
+        "th": 13,
+        "targetTH": 14,
+        "quality": 13
+       },
+       {
+        "stars": 0,
+        "dest": 49,
+        "th": 13,
+        "targetTH": 15,
+        "quality": 15
+       }
       ]
      ]
     },
@@ -3979,7 +3987,7 @@
      },
      "idleDays": 3,
      "warsJoined": 7,
-     "warsEligible": 8,
+     "warsEligible": 9,
      "owed": 14,
      "used": 7,
      "missed": 7,
@@ -3997,7 +4005,6 @@
       }
      ],
      "history": [
-      null,
       null,
       [],
       [
@@ -4088,7 +4095,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -4102,11 +4110,11 @@
       "via": "donations or levelling"
      },
      "idleDays": 1,
-     "warsJoined": 6,
-     "warsEligible": 7,
-     "owed": 12,
+     "warsJoined": 7,
+     "warsEligible": 8,
+     "owed": 14,
      "used": 8,
-     "missed": 4,
+     "missed": 6,
      "hitDowns": 1,
      "avgStars": 2.3,
      "quality": 71,
@@ -4121,7 +4129,6 @@
       }
      ],
      "history": [
-      null,
       null,
       null,
       [],
@@ -4210,6 +4217,14 @@
         "targetTH": 10,
         "quality": 100
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -4227,11 +4242,11 @@
      "warsJoined": 7,
      "warsEligible": 10,
      "owed": 14,
-     "used": 7,
-     "missed": 7,
+     "used": 5,
+     "missed": 9,
      "hitDowns": 0,
-     "avgStars": 1.9,
-     "quality": 65,
+     "avgStars": 1.8,
+     "quality": 64,
      "flags": [
       {
        "type": "missed",
@@ -4239,23 +4254,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 2,
-        "dest": 69,
-        "th": 15,
-        "targetTH": 15,
-        "quality": 67,
-        "mirror": "likely"
-       },
-       {
-        "stars": 2,
-        "dest": 84,
-        "th": 15,
-        "targetTH": 15,
-        "quality": 71
-       }
-      ],
       [],
       [],
       [
@@ -4329,6 +4327,14 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -4343,22 +4349,25 @@
       "via": "donations or levelling"
      },
      "idleDays": 0,
-     "warsJoined": 3,
-     "warsEligible": 3,
-     "owed": 6,
-     "used": 4,
+     "warsJoined": 4,
+     "warsEligible": 4,
+     "owed": 8,
+     "used": 6,
      "missed": 2,
-     "hitDowns": 0,
-     "avgStars": 1.8,
-     "quality": 63,
+     "hitDowns": 1,
+     "avgStars": 2,
+     "quality": 58,
      "flags": [
       {
        "type": "missed",
        "level": "warn"
+      },
+      {
+       "type": "hitdown",
+       "level": "warn"
       }
      ],
      "history": [
-      null,
       null,
       null,
       null,
@@ -4407,6 +4416,24 @@
         "quality": 47,
         "mirror": "likely"
        }
+      ],
+      [
+       {
+        "stars": 2,
+        "dest": 76,
+        "th": 18,
+        "targetTH": 18,
+        "quality": 69,
+        "mirror": "exact"
+       },
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 18,
+        "targetTH": 15,
+        "quality": 25,
+        "hitDown": true
+       }
       ]
      ]
     },
@@ -4421,11 +4448,11 @@
       "via": "donations or levelling"
      },
      "idleDays": 12,
-     "warsJoined": 6,
+     "warsJoined": 7,
      "warsEligible": 10,
-     "owed": 12,
+     "owed": 14,
      "used": 3,
-     "missed": 9,
+     "missed": 11,
      "hitDowns": 1,
      "avgStars": 1.3,
      "quality": 43,
@@ -4444,7 +4471,6 @@
       }
      ],
      "history": [
-      [],
       [],
       [],
       [
@@ -4510,6 +4536,14 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -4525,7 +4559,7 @@
      },
      "idleDays": 8,
      "warsJoined": 0,
-     "warsEligible": 4,
+     "warsEligible": 5,
      "owed": 0,
      "used": 0,
      "missed": 0,
@@ -4548,7 +4582,7 @@
       null,
       null,
       null,
-      null,
+      [],
       [],
       [],
       [],
@@ -4566,11 +4600,11 @@
       "via": "donations or levelling"
      },
      "idleDays": 4,
-     "warsJoined": 4,
-     "warsEligible": 4,
-     "owed": 8,
+     "warsJoined": 5,
+     "warsEligible": 5,
+     "owed": 10,
      "used": 4,
-     "missed": 4,
+     "missed": 6,
      "hitDowns": 0,
      "avgStars": 1.8,
      "quality": 62,
@@ -4581,7 +4615,6 @@
       }
      ],
      "history": [
-      null,
       null,
       null,
       null,
@@ -4636,6 +4669,14 @@
        {
         "missed": true
        }
+      ],
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
       ]
      ]
     },
@@ -4646,42 +4687,25 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
-      "via": "donations or levelling"
+      "date": "2026-12-31",
+      "via": "war attack"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 9,
      "warsEligible": 10,
      "owed": 18,
-     "used": 17,
-     "missed": 1,
+     "used": 18,
+     "missed": 0,
      "hitDowns": 6,
      "avgStars": 2.2,
-     "quality": 53,
+     "quality": 54,
      "flags": [
-      {
-       "type": "missed",
-       "level": "warn"
-      },
       {
        "type": "hitdown",
        "level": "warn"
       }
      ],
      "history": [
-      [
-       {
-        "stars": 2,
-        "dest": 58,
-        "th": 18,
-        "targetTH": 18,
-        "quality": 65,
-        "mirror": "likely"
-       },
-       {
-        "missed": true
-       }
-      ],
       [],
       [
        {
@@ -4823,6 +4847,22 @@
         "targetTH": 19,
         "quality": 64
        }
+      ],
+      [
+       {
+        "stars": 2,
+        "dest": 63,
+        "th": 19,
+        "targetTH": 19,
+        "quality": 66
+       },
+       {
+        "stars": 2,
+        "dest": 95,
+        "th": 19,
+        "targetTH": 18,
+        "quality": 66
+       }
       ]
      ]
     },
@@ -4838,7 +4878,7 @@
      },
      "idleDays": 0,
      "warsJoined": 0,
-     "warsEligible": 4,
+     "warsEligible": 5,
      "owed": 0,
      "used": 0,
      "missed": 0,
@@ -4857,7 +4897,7 @@
       null,
       null,
       null,
-      null,
+      [],
       [],
       [],
       [],
@@ -4894,7 +4934,6 @@
       }
      ],
      "history": [
-      [],
       [],
       [
        {
@@ -4990,7 +5029,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -5000,18 +5040,18 @@
      "th": 18,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "via": "donations or levelling"
      },
-     "idleDays": 3,
-     "warsJoined": 4,
-     "warsEligible": 5,
-     "owed": 8,
-     "used": 6,
+     "idleDays": 0,
+     "warsJoined": 5,
+     "warsEligible": 6,
+     "owed": 10,
+     "used": 8,
      "missed": 2,
      "hitDowns": 3,
-     "avgStars": 2,
-     "quality": 45,
+     "avgStars": 2.1,
+     "quality": 54,
      "flags": [
       {
        "type": "missed",
@@ -5019,11 +5059,10 @@
       },
       {
        "type": "hitdown",
-       "level": "high"
+       "level": "warn"
       }
      ],
      "history": [
-      null,
       null,
       null,
       null,
@@ -5088,6 +5127,22 @@
         "quality": 25,
         "hitDown": true
        }
+      ],
+      [
+       {
+        "stars": 2,
+        "dest": 85,
+        "th": 18,
+        "targetTH": 17,
+        "quality": 64
+       },
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 18,
+        "targetTH": 18,
+        "quality": 100
+       }
       ]
      ]
     },
@@ -5102,11 +5157,11 @@
       "via": "donations or levelling"
      },
      "idleDays": 1,
-     "warsJoined": 5,
+     "warsJoined": 4,
      "warsEligible": 10,
-     "owed": 10,
+     "owed": 8,
      "used": 0,
-     "missed": 10,
+     "missed": 8,
      "hitDowns": 0,
      "avgStars": null,
      "quality": null,
@@ -5117,14 +5172,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "missed": true
-       },
-       {
-        "missed": true
-       }
-      ],
       [],
       [],
       [],
@@ -5161,7 +5208,8 @@
        {
         "missed": true
        }
-      ]
+      ],
+      []
      ]
     },
     {
@@ -5175,33 +5223,16 @@
       "via": "donations or levelling"
      },
      "idleDays": 0,
-     "warsJoined": 5,
+     "warsJoined": 4,
      "warsEligible": 10,
-     "owed": 10,
-     "used": 10,
+     "owed": 8,
+     "used": 8,
      "missed": 0,
      "hitDowns": 0,
-     "avgStars": 2.4,
-     "quality": 81,
+     "avgStars": 2.3,
+     "quality": 76,
      "flags": [],
      "history": [
-      [
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 13,
-        "targetTH": 15,
-        "quality": 100
-       },
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 13,
-        "targetTH": 14,
-        "quality": 100,
-        "mirror": "likely"
-       }
-      ],
       [],
       [
        {
@@ -5274,6 +5305,7 @@
       [],
       [],
       [],
+      [],
       []
      ]
     },
@@ -5327,7 +5359,7 @@
      },
      "idleDays": 34,
      "warsJoined": 0,
-     "warsEligible": 5,
+     "warsEligible": 6,
      "owed": 0,
      "used": 0,
      "missed": 0,
@@ -5349,7 +5381,7 @@
       null,
       null,
       null,
-      null,
+      [],
       [],
       [],
       [],
@@ -5406,10 +5438,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-28",
-      "via": "raid weekend"
+      "date": "2026-12-31",
+      "via": "donations or levelling"
      },
-     "idleDays": 3,
+     "idleDays": 0,
      "warsJoined": 10,
      "warsEligible": 10,
      "owed": 20,
@@ -5425,23 +5457,6 @@
       }
      ],
      "history": [
-      [
-       {
-        "stars": 2,
-        "dest": 78,
-        "th": 18,
-        "targetTH": 18,
-        "quality": 70,
-        "mirror": "likely"
-       },
-       {
-        "stars": 3,
-        "dest": 100,
-        "th": 18,
-        "targetTH": 18,
-        "quality": 100
-       }
-      ],
       [
        {
         "missed": true
@@ -5585,6 +5600,23 @@
         "targetTH": 19,
         "quality": 100
        }
+      ],
+      [
+       {
+        "stars": 3,
+        "dest": 100,
+        "th": 19,
+        "targetTH": 18,
+        "quality": 100,
+        "mirror": "exact"
+       },
+       {
+        "stars": 2,
+        "dest": 99,
+        "th": 19,
+        "targetTH": 19,
+        "quality": 75
+       }
       ]
      ]
     },
@@ -5600,7 +5632,7 @@
      },
      "idleDays": 0,
      "warsJoined": 0,
-     "warsEligible": 4,
+     "warsEligible": 5,
      "owed": 0,
      "used": 0,
      "missed": 0,
@@ -5619,7 +5651,7 @@
       null,
       null,
       null,
-      null,
+      [],
       [],
       [],
       [],
@@ -5637,11 +5669,11 @@
       "via": "donations or levelling"
      },
      "idleDays": 9,
-     "warsJoined": 4,
-     "warsEligible": 4,
-     "owed": 8,
+     "warsJoined": 5,
+     "warsEligible": 5,
+     "owed": 10,
      "used": 0,
-     "missed": 8,
+     "missed": 10,
      "hitDowns": 0,
      "avgStars": null,
      "quality": null,
@@ -5661,7 +5693,14 @@
       null,
       null,
       null,
-      null,
+      [
+       {
+        "missed": true
+       },
+       {
+        "missed": true
+       }
+      ],
       [
        {
         "missed": true
@@ -5811,6 +5850,12 @@
       "lost",
       "lost",
       "won"
+     ]
+    },
+    {
+     "teamSize": 25,
+     "outcomes": [
+      "lost"
      ]
     },
     {
@@ -6488,10 +6533,10 @@
      "th": 17,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "via": "donations or levelling"
      },
-     "idleDays": 7,
+     "idleDays": 0,
      "warsJoined": 2,
      "warsEligible": 7,
      "owed": 2,
@@ -6504,10 +6549,6 @@
       {
        "type": "missed",
        "level": "high"
-      },
-      {
-       "type": "idle",
-       "level": "warn"
       }
      ],
      "history": [
@@ -6682,10 +6723,10 @@
      "th": 17,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
-      "via": "donations or levelling"
+      "date": "2026-12-31",
+      "via": "war attack"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7073,10 +7114,10 @@
      "th": 15,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
-      "via": "donations or levelling"
+      "date": "2026-12-31",
+      "via": "war attack"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7254,10 +7295,10 @@
      "th": 16,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "via": "war attack"
      },
-     "idleDays": 5,
+     "idleDays": 0,
      "warsJoined": 5,
      "warsEligible": 7,
      "owed": 5,
@@ -7670,10 +7711,10 @@
      "th": 14,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7818,10 +7859,10 @@
      "th": 14,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
-      "via": "donations or levelling"
+      "date": "2026-12-31",
+      "via": "war attack"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -8649,10 +8690,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
-      "via": "donations or levelling"
+      "date": "2026-12-31",
+      "via": "war attack"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -8860,10 +8901,10 @@
      "th": 18,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "via": "donations or levelling"
      },
-     "idleDays": 3,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -9149,10 +9190,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-28",
-      "via": "raid weekend"
+      "date": "2026-12-31",
+      "via": "donations or levelling"
      },
-     "idleDays": 3,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
