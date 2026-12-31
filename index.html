@@ -247,9 +247,10 @@ function strip(p) {
 }
 
 function note(a) {
+  const low = a.th - a.targetTH >= DATA.config.HIT_DOWN_LEVELS;
   const text = a.hitDown ? 'way down'
     : a.mirror === 'exact' ? 'mirror'
-    : a.mirror && a.th - a.targetTH >= DATA.config.HIT_DOWN_LEVELS ? 'likely mirror' : '';
+    : low && a.mirror ? `${a.mirror} mirror` : '';
   const all = [text, a.repeat && 'already tripled'].filter(Boolean).join(', ');
   return all ? `<small>${all}</small>` : '';
 }
@@ -371,7 +372,7 @@ function renderRules() {
   const c = DATA.config;
   $('rules').innerHTML = [
     ['Missed attacks', `Any unused attack ${isCwl() ? 'this season. Each league war gives one attack' : `in the last ${c.WAR_WINDOW} wars`}. Outlined when it is half of their attacks or more.`],
-    ['Hit way down', `Attacking a base ${c.HIT_DOWN_LEVELS} or more Town Halls below their own. Two exceptions: attacking your mirror (same map position) is always fine, and so is hitting low when the enemy clan had nobody closer. Outlined when it is half of their attacks or more.`],
+    ['Hit way down', `Attacking a base ${c.HIT_DOWN_LEVELS} or more Town Halls below their own. Two exceptions: attacking your mirror (same map position, or up to two spots either side) is always fine, and so is hitting low when the enemy clan had nobody closer. Outlined when it is half of their attacks or more.`],
     ['Idle', `${c.IDLE_DAYS} days with no donations, war or raid attacks, or levelling. Outlined from ${c.IDLE_DAYS_HIGH} days. The game does not share last-online times, so someone who only farms can look idle.`],
     isCwl()
       ? ['Not in lineup', 'In the clan but not in any league war this season. Sitting out a round is never counted as a miss.']

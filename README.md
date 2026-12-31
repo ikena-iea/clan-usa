@@ -17,10 +17,11 @@ season: up to seven wars with one attack each. Link to it with `#cwl`.
 | No recent wars / Not in lineup | In the clan for 3+ of those wars but in none of them. |
 
 **Mirror attacks never count as hitting down.** Attacking the same map position
-as your own is fine however low the Town Hall, and keeps full quality. New wars
+as your own, or up to two spots either side, is fine however low the Town Hall
+and keeps full quality. New wars
 record exact positions. Older ones did not, so the enemy lineup is rebuilt from
 the bases the clan attacked, and one attack per war that could plausibly have
-been the mirror gets the benefit of the doubt.
+been the mirror or next to it gets the benefit of the doubt.
 
 **Hitting down is judged against what was available.** If the enemy's highest
 Town Hall is below the attacker's, the attacker is compared with that instead.

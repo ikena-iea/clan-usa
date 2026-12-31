@@ -12,7 +12,7 @@ import {
   isHitDown,
   latestSeason,
   mapPositions,
-  mirrorIndex,
+  mirrorMatches,
   shiftDays,
   showsActivity,
   warOutcome,
@@ -112,12 +112,12 @@ function buildView(wars) {
       warsEligible++;
       warsJoined++;
       const attacks = w.attacks.filter(a => a.attackerTag === m.tag);
-      const mirrorAt = mirrorIndex(attacks, w.positions[m.tag], w.enemyTHs, w.teamSize);
+      const mirrors = mirrorMatches(attacks, w.positions[m.tag], w.enemyTHs, w.teamSize);
       return attacks
         .map((a, i) => {
           owed++;
           if (a.missed) return { missed: true };
-          const mirror = i === mirrorAt;
+          const mirror = mirrors[i];
           const gap = gapFor({ ...a, enemyTopTH: w.enemyTopTH, mirror });
           const q = attackQuality(a, gap);
           const hitDown = isHitDown(gap);
@@ -132,7 +132,7 @@ function buildView(wars) {
             targetTH: a.defenderTH,
             quality: round(q),
             ...(hitDown && { hitDown }),
-            ...(mirror && { mirror: a.defenderPosition ? 'exact' : 'likely' }),
+            ...(mirror && { mirror }),
             ...(a.stars === 3 && a.starsGained === 0 && { repeat: true }),
           };
         });

@@ -1,7 +1,7 @@
 // node scripts/test-rules.mjs   (no token or network needed)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { gapFor, latestSeason, mapPositions, mirrorIndex, thGap, warOutcome, isHitDown, attackQuality, showsActivity, flagsFor, apiDate, daysBetween } from './lib/rules.mjs';
+import { gapFor, latestSeason, mapPositions, mirrorMatches, thGap, warOutcome, isHitDown, attackQuality, showsActivity, flagsFor, apiDate, daysBetween } from './lib/rules.mjs';
 
 const triple = { stars: 3, dest: 100, starsGained: 3 };
 const types = o =>
@@ -27,18 +27,20 @@ test('a mirror attack is never hitting down and keeps full value', () => {
   assert.equal(gapFor({ ...a, defenderTH: 18, mirror: true }), 2);
 });
 
-test('recorded positions decide the mirror exactly', () => {
-  const hits = [{ defenderTH: 12, defenderPosition: 4 }, { defenderTH: 12, defenderPosition: 7 }];
-  assert.equal(mirrorIndex(hits, 7, [], 10), 1);
-  assert.equal(mirrorIndex(hits, 5, [12, 12, 12, 12, 12], 5), -1);
+test('recorded positions decide the mirror, give or take two spots', () => {
+  const hit = p => ({ defenderTH: 12, defenderPosition: p });
+  assert.deepEqual(mirrorMatches([hit(7), hit(9)], 7, [], 10), ['exact', 'near']);
+  assert.deepEqual(mirrorMatches([hit(5), hit(4)], 7, [], 10), ['near', null]);
+  assert.deepEqual(mirrorMatches([hit(1), { missed: true }], 5, [12, 12, 12, 12, 12], 5), [null, null]);
   assert.deepEqual(mapPositions([{ tag: 'b', mapPosition: 9 }, { tag: 'a', mapPosition: 2 }]), { a: 1, b: 2 });
 });
 
 test('older wars give one plausible mirror the benefit of the doubt', () => {
-  const lineup = [18, 17, 16, 13, 12];
-  assert.equal(mirrorIndex([{ defenderTH: 12 }, { defenderTH: 13 }], 4, lineup, 5), 1);
-  assert.equal(mirrorIndex([{ defenderTH: 12 }, { defenderTH: 13 }], 1, lineup, 5), -1);
-  assert.equal(mirrorIndex([{ missed: true }, { missed: true }], 4, lineup, 5), -1);
+  const lineup = [18, 18, 17, 16, 16, 15, 13, 12, 11];
+  const match = (a, pos) => mirrorMatches(a, pos, lineup, 9);
+  assert.deepEqual(match([{ defenderTH: 11 }, { defenderTH: 13 }], 7), [null, 'likely']);
+  assert.deepEqual(match([{ defenderTH: 11 }, { defenderTH: 13 }], 1), [null, null]);
+  assert.deepEqual(match([{ missed: true }, { missed: true }], 7), [null, null]);
 });
 
 test('quality rewards good results on respectable targets', () => {
