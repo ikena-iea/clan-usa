@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "capturedAt": "2026-12-31T02:23:33.264Z",
+  "capturedAt": "2026-12-31T10:30:31.764Z",
   "clanLevel": 10,
   "memberCount": 50,
   "members": [
@@ -11,7 +11,7 @@
       "th": 15,
       "expLevel": 149,
       "trophies": 413,
-      "donations": 157,
+      "donations": 224,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -21,7 +21,7 @@
       "role": "admin",
       "th": 18,
       "expLevel": 220,
-      "trophies": 151,
+      "trophies": 179,
       "donations": 47,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -31,7 +31,7 @@
       "name": "DROGBA",
       "role": "admin",
       "th": 17,
-      "expLevel": 156,
+      "expLevel": 157,
       "trophies": 177,
       "donations": 103,
       "donationsReceived": 143,
@@ -164,7 +164,7 @@
       "role": "admin",
       "th": 15,
       "expLevel": 169,
-      "trophies": 103,
+      "trophies": 168,
       "donations": 0,
       "donationsReceived": 53,
       "capitalContributions": 0
@@ -197,9 +197,9 @@
       "role": "member",
       "th": 13,
       "expLevel": 128,
-      "trophies": 338,
-      "donations": 162,
-      "donationsReceived": 199,
+      "trophies": 364,
+      "donations": 212,
+      "donationsReceived": 276,
       "capitalContributions": 0
     },
     {
@@ -287,7 +287,7 @@
       "expLevel": 84,
       "trophies": 177,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 67,
       "capitalContributions": 0
     },
     {
@@ -307,7 +307,7 @@
       "role": "member",
       "th": 13,
       "expLevel": 192,
-      "trophies": 43,
+      "trophies": 71,
       "donations": 0,
       "donationsReceived": 134,
       "capitalContributions": 0
@@ -317,7 +317,7 @@
       "name": "your mom",
       "role": "member",
       "th": 13,
-      "expLevel": 86,
+      "expLevel": 87,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -418,8 +418,8 @@
       "th": 15,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 266,
-      "donationsReceived": 216,
+      "donations": 396,
+      "donationsReceived": 349,
       "capitalContributions": 0
     },
     {
@@ -460,7 +460,7 @@
       "name": "Dr.B00m",
       "role": "admin",
       "th": 14,
-      "expLevel": 150,
+      "expLevel": 151,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -517,8 +517,8 @@
       "th": 15,
       "expLevel": 218,
       "trophies": 0,
-      "donations": 272,
-      "donationsReceived": 266,
+      "donations": 405,
+      "donationsReceived": 369,
       "capitalContributions": 0
     },
     {
