@@ -5,6 +5,7 @@ export const CONFIG = {
   WAR_WINDOW: 10,        // how many recent regular wars count
   SEASON_GAP_DAYS: 5,    // a longer gap between league wars means a new season
   HIT_DOWN_LEVELS: 2,    // this many Town Halls below you (or more) is "hitting down"
+  MIRROR_REACH: 2,       // map spots either side of the mirror that are still fair game
   IDLE_DAYS: 7,          // days without any sign of activity before the idle flag
   IDLE_DAYS_HIGH: 14,    // ...before it turns serious
   HIGH_RATE: 0.5,        // missing, or hitting down with, this share of attacks is serious
@@ -61,8 +62,8 @@ export function isHitDown(gap) {
   return gap <= -CONFIG.HIT_DOWN_LEVELS;
 }
 
-// A mirror attack (your map position against the same position on their side) is
-// always a fair target, however low its Town Hall.
+// A mirror attack (your map position against the same position on their side, or
+// within MIRROR_REACH of it) is always fair, however low its Town Hall.
 export function gapFor({ attackerTH, defenderTH, enemyTopTH, mirror }) {
   const gap = thGap(attackerTH, defenderTH, enemyTopTH);
   return mirror ? Math.max(0, gap) : gap;
@@ -75,23 +76,29 @@ export function mapPositions(members) {
   );
 }
 
-// Which of one player's attacks in a war hit their mirror? Returns an index or -1.
+// Which of one player's attacks in a war hit their mirror, or close enough to it
+// to be fair? Returns one entry per attack: 'exact', 'near', 'likely' or null.
 //
-// Wars archived since positions were recorded give an exact answer. For older
+// Wars archived since positions were recorded give a real answer. For older
 // ones, `enemyTHs` (enemy Town Halls, strongest first) stands in for the map,
-// and an attack that could have been the mirror gets the benefit of the doubt.
-// Town Hall order matches map order to within one level about 97% of the time.
-export function mirrorIndex(attacks, position, enemyTHs, teamSize) {
-  const exact = attacks.findIndex(a => a.defenderPosition && a.defenderPosition === position);
-  if (exact >= 0 || attacks.some(a => a.defenderPosition)) return exact;
-  if (!position || enemyTHs.length === 0) return -1;
+// and one attack that could have been at or near the mirror gets the benefit of
+// the doubt. Town Hall order matches map order to within one level about 97% of
+// the time.
+export function mirrorMatches(attacks, position, enemyTHs, teamSize) {
+  const reach = CONFIG.MIRROR_REACH;
+  const matches = attacks.map(a => {
+    if (!position || !a.defenderPosition) return null;
+    const off = Math.abs(a.defenderPosition - position);
+    return off === 0 ? 'exact' : off <= reach ? 'near' : null;
+  });
+  if (attacks.some(a => a.defenderPosition) || !position || enemyTHs.length === 0) return matches;
 
   // Bases nobody attacked are missing from the list, which shifts it by up to
   // that many places.
   const unseen = Math.max(0, teamSize - enemyTHs.length);
   const at = i => enemyTHs[clamp(i, 0, enemyTHs.length - 1)];
-  const high = at(position - 1 - unseen) + 1;
-  const low = at(position - 1) - 1;
+  const high = at(position - 1 - reach - unseen) + 1;
+  const low = at(position - 1 + reach) - 1;
 
   let best = -1;
   let bestOff = Infinity;
@@ -100,7 +107,8 @@ export function mirrorIndex(attacks, position, enemyTHs, teamSize) {
     const off = Math.abs(a.defenderTH - at(position - 1));
     if (off < bestOff) [best, bestOff] = [i, off];
   });
-  return best;
+  if (best >= 0) matches[best] = 'likely';
+  return matches;
 }
 
 export function targetMultiplier(gap) {
