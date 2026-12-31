@@ -1,19 +1,20 @@
 # Clan USA war roll call
 
 Tracks how reliably clan members use their war attacks and how good those
-attacks are, and flags the ones who need a word. Regular clan wars only; Clan
-War Leagues are not tracked.
+attacks are, and flags the ones who need a word. Regular wars and Clan War
+Leagues (CWL) are tracked the same way but kept in separate views.
 
 ## Flags
 
-All of them look at the last 10 regular wars.
+The regular view covers the last 10 regular wars. The CWL view covers the latest
+season: up to seven wars with one attack each. Link to it with `#cwl`.
 
 | Flag | Meaning |
 |---|---|
 | Missed attacks | At least one unused attack. Serious at half or more. |
 | Hit way down | Attacked a base 2+ Town Halls below their own. Serious at half or more of their attacks. |
 | Idle | 7+ days with no sign of activity. Serious from 14. |
-| No recent wars | In the clan for 3+ of those wars but in none of them. |
+| No recent wars / Not in lineup | In the clan for 3+ of those wars but in none of them. |
 
 **Mirror attacks never count as hitting down.** Attacking the same map position
 as your own is fine however low the Town Hall, and keeps full quality. New wars
@@ -74,8 +75,8 @@ scripts/lib/rules.mjs       flags, quality and thresholds
 scripts/test-rules.mjs      tests, no network needed
 ```
 
-`history/wars/` also holds league wars from before this version (`"source":
-"cwl"`). They are ignored but kept, since they cannot be fetched again.
+`"source"` in each war file is `regular` or `cwl`. League wars are saved as each
+round ends. Idle looks at both kinds of war in both views.
 
 ## Setup
 

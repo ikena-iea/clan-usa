@@ -40,8 +40,13 @@
   .soft { color: var(--soft); font-size: 14px; }
   :focus-visible { outline: 3px solid var(--idle); outline-offset: 2px; }
 
+  .views { display: inline-flex; margin-top: 20px; border: 1px solid var(--ink); border-radius: 6px; overflow: hidden; }
+  .views button { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 9px 18px; cursor: pointer; }
+  .views button[aria-pressed="true"] { background: var(--ink); color: var(--ground); }
+  .views button:focus-visible { outline-offset: -4px; }
+
   /* Filters double as the headline numbers */
-  .filters { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 26px 0 14px; }
+  .filters { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 18px 0 14px; }
   .filters button { font: inherit; color: inherit; text-align: left; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; cursor: pointer; }
   .filters button:hover { border-color: var(--soft); }
   .filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
@@ -127,6 +132,10 @@
   <header>
     <h1>Clan USA war roll call</h1>
     <p class="lead" id="lead">Loading…</p>
+    <div class="views" id="views" role="group" aria-label="War type" hidden>
+      <button type="button" data-view="regular">Regular wars</button>
+      <button type="button" data-view="cwl">CWL</button>
+    </div>
   </header>
   <main id="main" hidden>
     <div class="filters" id="filters" role="group" aria-label="Filter players"></div>
@@ -150,7 +159,7 @@
     </div>
     <div id="players"></div>
 
-    <h2>Recent wars</h2>
+    <h2 id="wars-title">Recent wars</h2>
     <p class="soft">Open a war to see who missed.</p>
     <div class="wars" id="wars"></div>
 
@@ -167,23 +176,26 @@ const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
 const day = iso => new Date(iso + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
 const ROLES = { leader: 'Leader', coLeader: 'Co-leader', admin: 'Elder' };
 
-const state = { filter: 'all', sort: 'attention', search: '' };
-let DATA;
+const state = { view: 'regular', filter: 'all', sort: 'attention', search: '' };
+let FILE; // everything in players.json
+let DATA; // the view on screen: its wars, players, and the shared config
 
 const FILTERS = [
   ['all', 'Everyone'],
   ['missed', 'Missed attacks'],
   ['hitdown', 'Hit way down'],
   ['idle', 'Idle'],
-  ['nowars', 'No recent wars'],
+  ['nowars'],
 ];
+const isCwl = () => state.view === 'cwl';
+const noWarsText = () => (isCwl() ? 'Not in lineup' : 'No recent wars');
 const hasFlag = (p, type) => p.flags.some(f => f.type === type);
 
 const FLAG_TEXT = {
   missed: p => `Missed ${p.missed} of ${p.owed}`,
   hitdown: p => `Hit way down ${p.hitDowns} of ${p.used}`,
   idle: p => `Idle ${plural(p.idleDays, 'day')}`,
-  nowars: () => 'No recent wars',
+  nowars: noWarsText,
 };
 
 const attention = p =>
@@ -208,7 +220,7 @@ function strip(p) {
     const inner = h === null ? '' : h.length ? h.map(pip).join('') : '<i class="pip out"></i>';
     return `<span title="${esc(`${day(w.endDate)} vs ${w.opponent}`)}">${inner}</span>`;
   });
-  const label = p.owed ? `Used ${p.used} of ${p.owed} attacks in the last ${DATA.wars.length} wars` : 'No recent wars';
+  const label = p.owed ? `Used ${p.used} of ${p.owed} attacks over ${plural(DATA.wars.length, 'war')}` : noWarsText();
   return `<div class="strip" role="img" aria-label="${label}">${cells.join('')}</div>`;
 }
 
@@ -241,9 +253,11 @@ function attackRows(p) {
 
 function detail(p) {
   const rows = attackRows(p);
-  const joined = p.warsEligible
-    ? `Picked for ${p.warsJoined} of the ${plural(p.warsEligible, 'war')} since ${p.warsEligible < DATA.wars.length ? 'joining' : day(DATA.wars[0].endDate)}.`
-    : 'No wars since joining.';
+  const joined = !p.warsEligible
+    ? 'No wars since joining.'
+    : isCwl()
+    ? `In the lineup for ${p.warsJoined} of ${plural(p.warsEligible, 'league war')}.`
+    : `Picked for ${p.warsJoined} of the ${plural(p.warsEligible, 'war')} since ${p.warsEligible < DATA.wars.length ? 'joining' : day(DATA.wars[0].endDate)}.`;
   const last = p.lastActive
     ? `Last sign of activity: ${day(p.lastActive.date)} (${p.lastActive.via}).`
     : 'No activity seen yet.';
@@ -278,7 +292,7 @@ function renderPlayers() {
 function renderFilters() {
   $('filters').innerHTML = FILTERS.map(([key, label]) => {
     const n = key === 'all' ? DATA.players.length : DATA.players.filter(p => hasFlag(p, key)).length;
-    return `<button type="button" data-filter="${key}" aria-pressed="${state.filter === key}"><b>${n}</b><span>${label}</span></button>`;
+    return `<button type="button" data-filter="${key}" aria-pressed="${state.filter === key}"><b>${n}</b><span>${label || noWarsText()}</span></button>`;
   }).join('');
 }
 
@@ -298,38 +312,60 @@ function renderWars() {
 function renderRules() {
   const c = DATA.config;
   $('rules').innerHTML = [
-    ['Missed attacks', `Any unused attack in the last ${c.WAR_WINDOW} wars. Outlined when it is half of their attacks or more.`],
+    ['Missed attacks', `Any unused attack ${isCwl() ? 'this season. Each league war gives one attack' : `in the last ${c.WAR_WINDOW} wars`}. Outlined when it is half of their attacks or more.`],
     ['Hit way down', `Attacking a base ${c.HIT_DOWN_LEVELS} or more Town Halls below their own. Two exceptions: attacking your mirror (same map position) is always fine, and so is hitting low when the enemy clan had nobody closer. Outlined when it is half of their attacks or more.`],
     ['Idle', `${c.IDLE_DAYS} days with no donations, war or raid attacks, or levelling. Outlined from ${c.IDLE_DAYS_HIGH} days. The game does not share last-online times, so someone who only farms can look idle.`],
-    ['No recent wars', `In the clan but not in any of the last ${c.WAR_WINDOW} wars. They may have opted out or not been picked.`],
+    isCwl()
+      ? ['Not in lineup', 'In the clan but not in any league war this season. Sitting out a round is never counted as a miss.']
+      : ['No recent wars', `In the clan but not in any of the last ${c.WAR_WINDOW} wars. They may have opted out or not been picked.`],
     ['Attack quality', 'Average of every attack used, out of 100. Tripling an equal Town Hall is 100. Hitting up earns a bonus, one level down costs a little, two levels down halves it, and three or more quarters it. Mirror attacks lose nothing. Missed attacks are counted separately.'],
-    ['Which wars count', 'Regular clan wars only. Clan War Leagues are not included. Older wars did not record map positions, so an attack there that could have been a mirror gets the benefit of the doubt.'],
+    ['Which wars count', `${isCwl() ? 'Finished league wars from the latest season' : 'Regular clan wars'} only. The two are tracked separately. Older wars did not record map positions, so an attack there that could have been a mirror gets the benefit of the doubt.`],
   ].map(([h, t]) => `<div><h3>${h}</h3><p class="soft">${t}</p></div>`).join('');
+}
+
+function leadText() {
+  const { wars } = DATA;
+  if (!wars.length) return isCwl() ? 'No finished league wars recorded yet.' : 'No finished wars recorded yet.';
+  const owed = wars.reduce((s, w) => s + w.owed, 0);
+  const used = wars.reduce((s, w) => s + w.used, 0);
+  const month = new Date(wars[0].endDate + 'T12:00:00').toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+  const when = isCwl() ? `in the ${month} league season` : `over its last ${plural(wars.length, 'war')}`;
+  return `The clan used ${used} of ${owed} attacks (${Math.round((used / owed) * 100)}%) ${when}. Tap a player to see every attack.`;
+}
+
+function showView(view) {
+  state.view = view;
+  DATA = { ...FILE.views[view], config: FILE.config };
+  for (const b of $('views').children) b.setAttribute('aria-pressed', b.dataset.view === view);
+  $('lead').textContent = leadText();
+  $('wars-title').textContent = isCwl() ? 'League wars' : 'Recent wars';
+  renderFilters();
+  renderPlayers();
+  renderWars();
+  renderRules();
 }
 
 async function load() {
   try {
     const res = await fetch('./players.json', { cache: 'no-store' });
     if (!res.ok) throw new Error(`status ${res.status}`);
-    DATA = await res.json();
+    FILE = await res.json();
   } catch (e) {
     $('lead').textContent = `Could not load the player data (${e.message}). Check the latest run in the repo's Actions tab.`;
     return;
   }
 
-  const owed = DATA.wars.reduce((s, w) => s + w.owed, 0);
-  const used = DATA.wars.reduce((s, w) => s + w.used, 0);
-  $('lead').textContent = owed
-    ? `The clan used ${used} of ${owed} attacks (${Math.round((used / owed) * 100)}%) over its last ${plural(DATA.wars.length, 'war')}. Tap a player to see every attack.`
-    : 'No finished wars recorded yet.';
-  $('updated').textContent = `Updated ${new Date(DATA.generatedAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`;
-
-  renderFilters();
-  renderPlayers();
-  renderWars();
-  renderRules();
+  $('updated').textContent = `Updated ${new Date(FILE.generatedAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`;
+  $('views').hidden = false;
   $('main').hidden = false;
+  showView(location.hash === '#cwl' ? 'cwl' : 'regular');
 
+  $('views').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    history.replaceState(null, '', b.dataset.view === 'cwl' ? '#cwl' : location.pathname + location.search);
+    showView(b.dataset.view);
+  });
   $('filters').addEventListener('click', e => {
     const b = e.target.closest('button');
     if (!b) return;

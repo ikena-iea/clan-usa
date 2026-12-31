@@ -118,7 +118,7 @@ function warId(war) {
 
 // Computes INCREMENTAL stars/destruction per attack by replaying all attacks
 // in `order` and tracking each defending base's running best.
-function buildAttackRecords(war, ourSide, theirSide) {
+function buildAttackRecords(war, ourSide, theirSide, perMember) {
   const all = [];
   for (const m of ourSide.members) {
     for (const a of m.attacks || []) {
@@ -163,7 +163,6 @@ function buildAttackRecords(war, ourSide, theirSide) {
   }
 
   // Rostered members with unused attacks = misses (war has ended by now)
-  const perMember = war.attacksPerMember || 2;
   for (const m of ourSide.members) {
     const used = (m.attacks || []).length;
     for (let i = used; i < perMember; i++) {
@@ -185,7 +184,7 @@ function buildAttackRecords(war, ourSide, theirSide) {
   return records;
 }
 
-function archiveWar(war) {
+function archiveWar(war, source) {
   const isUs = normTag(war.clan.tag) === OUR_TAG;
   const ourSide = isUs ? war.clan : war.opponent;
   const theirSide = isUs ? war.opponent : war.clan;
@@ -195,13 +194,14 @@ function archiveWar(war) {
   const file = path.join(DIRS.wars, `${id}.json`);
   if (fs.existsSync(file)) return null; // write-once
 
+  const perMember = war.attacksPerMember || (source === 'cwl' ? 1 : 2);
   const record = {
     id,
-    source: 'regular',
+    source,
     state: war.state,
     endTime: war.endTime,
     teamSize: war.teamSize,
-    attacksPerMember: war.attacksPerMember || 2,
+    attacksPerMember: perMember,
     opponent: { tag: theirSide.tag, name: theirSide.name },
     result: {
       ourStars: ourSide.stars,
@@ -215,7 +215,7 @@ function archiveWar(war) {
       th: m.townhallLevel,
       mapPosition: m.mapPosition,
     })),
-    attacks: buildAttackRecords(war, ourSide, theirSide),
+    attacks: buildAttackRecords(war, ourSide, theirSide, perMember),
     opponentTHs: theirSide.members.map(m => m.townhallLevel).sort((a, b) => b - a),
     archivedAt: new Date().toISOString(),
   };
@@ -242,8 +242,29 @@ async function collectRegularWar() {
     console.log(`Regular war: in progress (${war.state}), not archiving yet.`);
     return;
   }
-  const id = archiveWar(war);
+  const id = archiveWar(war, 'regular');
   console.log(id ? `Regular war archived: ${id}` : 'Regular war already archived.');
+}
+
+async function collectCwlWars() {
+  const group = await apiGetSoft(`/clans/${encTag(CLAN_TAG)}/currentwar/leaguegroup`);
+  if (group.notFound) {
+    console.log('CWL: no active league group.');
+    return;
+  }
+
+  let archived = 0;
+  for (const round of group.rounds || []) {
+    for (const tag of round.warTags) {
+      if (tag === '#0') continue; // round not drawn yet
+      const war = await apiGet(`/clanwarleagues/wars/${encTag(tag)}`);
+      const involvesUs = [war.clan.tag, war.opponent.tag].some(t => normTag(t) === OUR_TAG);
+      if (!involvesUs) continue;
+      if (war.state === 'warEnded' && archiveWar(war, 'cwl')) archived++;
+      break; // we only play once per round
+    }
+  }
+  console.log(`CWL: ${archived} newly archived war(s).`);
 }
 
 // --- 3. Raid weekends -------------------------------------------------------
@@ -293,6 +314,13 @@ async function main() {
   await collectMembers();
   await collectRegularWar();
   await collectRaids();
+  // Last, and allowed to fail: everything above should still be saved. Finished
+  // league wars stay available for the season, so the next run picks them up.
+  try {
+    await collectCwlWars();
+  } catch (e) {
+    console.log(`::warning::CWL collection failed, will retry next run: ${e.message}`);
+  }
   console.log('Collector done.');
 }
 

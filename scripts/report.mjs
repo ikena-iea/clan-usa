@@ -10,6 +10,7 @@ import {
   flagsFor,
   gapFor,
   isHitDown,
+  latestSeason,
   mapPositions,
   mirrorIndex,
   shiftDays,
@@ -37,11 +38,7 @@ const latest = snapshots.at(-1);
 const today = latest.date;
 const firstSeen = JSON.parse(fs.readFileSync('history/first-seen.json', 'utf8'));
 
-// Older archives also hold clan war league wars. Only regular wars count here.
-const allWars = loadDir('wars')
-  .filter(w => w.source === 'regular')
-  .sort((a, b) => a.endTime.localeCompare(b.endTime));
-const wars = allWars.slice(-CONFIG.WAR_WINDOW).map(w => {
+const allWars = loadDir('wars').sort((a, b) => a.endTime.localeCompare(b.endTime)).map(w => {
   const enemyTHs = w.opponentTHs || attackedTHs(w);
   return {
     ...w,
@@ -91,109 +88,121 @@ const inClanFor = (tag, war) => roster.get(shiftDays(war.endDate, -2))?.has(tag)
 
 // --- players ----------------------------------------------------------------
 
-const players = latest.members.map(m => {
-  let owed = 0;
-  let used = 0;
-  let stars = 0;
-  let quality = 0;
-  let hitDowns = 0;
-  let warsJoined = 0;
-  let warsEligible = 0;
+// Regular and league wars get separate views: league wars give one attack
+// instead of two and come as a week-long season.
+function buildView(wars) {
+  const players = latest.members.map(m => {
+    let owed = 0;
+    let used = 0;
+    let stars = 0;
+    let quality = 0;
+    let hitDowns = 0;
+    let warsJoined = 0;
+    let warsEligible = 0;
 
-  // One entry per war in the window: null = not in the clan then,
-  // [] = in the clan but not picked, otherwise the attacks owed.
-  const history = wars.map(w => {
-    if (!w.roster.some(r => r.tag === m.tag)) {
-      if (!inClanFor(m.tag, w)) return null;
+    // One entry per war in the window: null = not in the clan then,
+    // [] = in the clan but not picked, otherwise the attacks owed.
+    const history = wars.map(w => {
+      if (!w.roster.some(r => r.tag === m.tag)) {
+        if (!inClanFor(m.tag, w)) return null;
+        warsEligible++;
+        return [];
+      }
       warsEligible++;
-      return [];
-    }
-    warsEligible++;
-    warsJoined++;
-    const attacks = w.attacks.filter(a => a.attackerTag === m.tag);
-    const mirrorAt = mirrorIndex(attacks, w.positions[m.tag], w.enemyTHs, w.teamSize);
-    return attacks
-      .map((a, i) => {
-        owed++;
-        if (a.missed) return { missed: true };
-        const mirror = i === mirrorAt;
-        const gap = gapFor({ ...a, enemyTopTH: w.enemyTopTH, mirror });
-        const q = attackQuality(a, gap);
-        const hitDown = isHitDown(gap);
-        used++;
-        stars += a.stars;
-        quality += q;
-        if (hitDown) hitDowns++;
-        return {
-          stars: a.stars,
-          dest: round(a.dest),
-          th: a.attackerTH,
-          targetTH: a.defenderTH,
-          quality: round(q),
-          ...(hitDown && { hitDown }),
-          ...(mirror && { mirror: a.defenderPosition ? 'exact' : 'likely' }),
-          ...(a.stars === 3 && a.starsGained === 0 && { repeat: true }),
-        };
-      });
+      warsJoined++;
+      const attacks = w.attacks.filter(a => a.attackerTag === m.tag);
+      const mirrorAt = mirrorIndex(attacks, w.positions[m.tag], w.enemyTHs, w.teamSize);
+      return attacks
+        .map((a, i) => {
+          owed++;
+          if (a.missed) return { missed: true };
+          const mirror = i === mirrorAt;
+          const gap = gapFor({ ...a, enemyTopTH: w.enemyTopTH, mirror });
+          const q = attackQuality(a, gap);
+          const hitDown = isHitDown(gap);
+          used++;
+          stars += a.stars;
+          quality += q;
+          if (hitDown) hitDowns++;
+          return {
+            stars: a.stars,
+            dest: round(a.dest),
+            th: a.attackerTH,
+            targetTH: a.defenderTH,
+            quality: round(q),
+            ...(hitDown && { hitDown }),
+            ...(mirror && { mirror: a.defenderPosition ? 'exact' : 'likely' }),
+            ...(a.stars === 3 && a.starsGained === 0 && { repeat: true }),
+          };
+        });
+    });
+
+    const seen = firstSeen[m.tag]?.firstSeen || today;
+    const last = lastActive[m.tag] || null;
+    const idleDays = daysBetween(last ? last.date : seen, today);
+    const missed = owed - used;
+
+    return {
+      tag: m.tag,
+      name: m.name,
+      role: m.role,
+      th: m.th,
+      isNew: daysBetween(seen, today) < CONFIG.NEW_DAYS,
+      lastActive: last,
+      idleDays,
+      warsJoined,
+      warsEligible,
+      owed,
+      used,
+      missed,
+      hitDowns,
+      avgStars: used ? round(stars / used, 1) : null,
+      quality: used ? round(quality / used) : null,
+      flags: flagsFor({ owed, used, missed, hitDowns, idleDays, warsJoined, warsEligible }),
+      history,
+    };
   });
 
-  const seen = firstSeen[m.tag]?.firstSeen || today;
-  const last = lastActive[m.tag] || null;
-  const idleDays = daysBetween(last ? last.date : seen, today);
-  const missed = owed - used;
-
   return {
-    tag: m.tag,
-    name: m.name,
-    role: m.role,
-    th: m.th,
-    isNew: daysBetween(seen, today) < CONFIG.NEW_DAYS,
-    lastActive: last,
-    idleDays,
-    warsJoined,
-    warsEligible,
-    owed,
-    used,
-    missed,
-    hitDowns,
-    avgStars: used ? round(stars / used, 1) : null,
-    quality: used ? round(quality / used) : null,
-    flags: flagsFor({ owed, used, missed, hitDowns, idleDays, warsJoined, warsEligible }),
-    history,
+    wars: wars.map(w => ({
+      endDate: w.endDate,
+      opponent: w.opponent.name,
+      teamSize: w.teamSize,
+      ourStars: w.result.ourStars,
+      theirStars: w.result.theirStars,
+      ourDestruction: round(w.result.ourDestruction, 1),
+      theirDestruction: round(w.result.theirDestruction, 1),
+      owed: w.attacks.length,
+      used: w.attacks.filter(a => !a.missed).length,
+      // Everyone who missed, including people who have since left.
+      missedBy: Object.values(
+        w.attacks
+          .filter(a => a.missed)
+          .reduce((acc, a) => {
+            (acc[a.attackerTag] ||= { name: a.attackerName, count: 0 }).count++;
+            return acc;
+          }, {})
+      ).sort((a, b) => b.count - a.count),
+    })),
+    players,
   };
-});
+}
 
-const out = {
-  generatedAt: new Date().toISOString(),
-  config: CONFIG,
-  wars: wars.map(w => ({
-    endDate: w.endDate,
-    opponent: w.opponent.name,
-    teamSize: w.teamSize,
-    ourStars: w.result.ourStars,
-    theirStars: w.result.theirStars,
-    ourDestruction: round(w.result.ourDestruction, 1),
-    theirDestruction: round(w.result.theirDestruction, 1),
-    owed: w.attacks.length,
-    used: w.attacks.filter(a => !a.missed).length,
-    // Everyone who missed, including people who have since left.
-    missedBy: Object.values(
-      w.attacks
-        .filter(a => a.missed)
-        .reduce((acc, a) => {
-          (acc[a.attackerTag] ||= { name: a.attackerName, count: 0 }).count++;
-          return acc;
-        }, {})
-    ).sort((a, b) => b.count - a.count),
-  })),
-  players,
+const views = {
+  regular: buildView(allWars.filter(w => w.source === 'regular').slice(-CONFIG.WAR_WINDOW)),
+  cwl: buildView(latestSeason(allWars.filter(w => w.source === 'cwl'))),
 };
 
-fs.writeFileSync('players.json', JSON.stringify(out, null, 1));
-
-const count = type => players.filter(p => p.flags.some(f => f.type === type)).length;
-console.log(
-  `Wrote players.json: ${players.length} players, ${wars.length} wars. Flagged: ` +
-    `${count('missed')} missed attacks, ${count('hitdown')} hit down, ` +
-    `${count('idle')} idle, ${count('nowars')} no recent wars.`
+fs.writeFileSync(
+  'players.json',
+  JSON.stringify({ generatedAt: new Date().toISOString(), config: CONFIG, views }, null, 1)
 );
+
+for (const [name, { wars, players }] of Object.entries(views)) {
+  const count = type => players.filter(p => p.flags.some(f => f.type === type)).length;
+  console.log(
+    `${name}: ${players.length} players, ${wars.length} wars. Flagged: ` +
+      `${count('missed')} missed attacks, ${count('hitdown')} hit down, ` +
+      `${count('idle')} idle, ${count('nowars')} not in any.`
+  );
+}

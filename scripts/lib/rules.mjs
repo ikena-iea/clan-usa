@@ -2,7 +2,8 @@
 // Pure functions: no network, no filesystem. Tested by scripts/test-rules.mjs.
 
 export const CONFIG = {
-  WAR_WINDOW: 10,        // how many recent clan wars count
+  WAR_WINDOW: 10,        // how many recent regular wars count
+  SEASON_GAP_DAYS: 5,    // a longer gap between league wars means a new season
   HIT_DOWN_LEVELS: 2,    // this many Town Halls below you (or more) is "hitting down"
   IDLE_DAYS: 7,          // days without any sign of activity before the idle flag
   IDLE_DAYS_HIGH: 14,    // ...before it turns serious
@@ -28,6 +29,14 @@ export function shiftDays(iso, n) {
 // Clash timestamps look like 20261226T212100.000Z
 export function apiDate(t) {
   return t && t.length >= 8 ? `${t.slice(0, 4)}-${t.slice(4, 6)}-${t.slice(6, 8)}` : null;
+}
+
+// League wars run back to back, so the latest season is everything at the end of
+// the list without a long gap. `wars` is oldest first, each with an endDate.
+export function latestSeason(wars) {
+  let start = wars.length - 1;
+  while (start > 0 && daysBetween(wars[start - 1].endDate, wars[start].endDate) <= CONFIG.SEASON_GAP_DAYS) start--;
+  return wars.slice(Math.max(0, start));
 }
 
 // Levels between attacker and defender; negative means hitting down.
