@@ -45,7 +45,7 @@ export async function apiGet(path) {
 }
 
 // Returns { notFound: true } on 404 / 403 instead of throwing.
-// 404 = no active CWL or no current war (normal between events).
+// 404 = no current war (normal between wars).
 // 403 = clan war log is set to private in-game (a config problem, but we
 //       don't want it to kill the whole collector run).
 export async function apiGetSoft(path) {

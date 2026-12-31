@@ -1,8 +1,9 @@
-// Hourly collector. Writes raw history that scoring reads later.
+// Hourly collector. Writes raw history that report.mjs reads later.
 //
 //   history/members/YYYY-MM-DD.json   daily roster snapshot (overwritten hourly)
 //   history/wars/{warId}.json         archived completed wars (write-once)
-//   history/raids/{endTime}.json      archived raid weekends (write-once)
+//   history/raids/{endTime}.json      archived raid weekends (write-once), used
+//                                     only as a sign that someone is active
 //   history/first-seen.json           tag -> first date we ever saw them
 //
 // Everything is write-once except the current day's member snapshot, which is
@@ -10,6 +11,7 @@
 
 import fs from 'fs';
 import path from 'path';
+import { mapPositions } from './lib/rules.mjs';
 import {
   apiGet,
   apiGetSoft,
@@ -49,6 +51,17 @@ function readJson(file, fallback) {
 
 // --- 1. Member snapshot -----------------------------------------------------
 
+// If the ledger is ever lost, the daily snapshots still know when each player
+// first appeared.
+function rebuildFirstSeen() {
+  const seen = {};
+  for (const f of fs.readdirSync(DIRS.members).sort()) {
+    const snap = readJson(path.join(DIRS.members, f), null);
+    for (const m of snap?.members || []) seen[m.tag] ||= { firstSeen: snap.date, name: m.name };
+  }
+  return seen;
+}
+
 async function collectMembers() {
   const clan = await apiGet(`/clans/${encTag(CLAN_TAG)}`);
 
@@ -74,7 +87,9 @@ async function collectMembers() {
 
   // first-seen ledger, keyed on tag, never reset on rejoin
   const fsPath = path.join(H, 'first-seen.json');
-  const seen = readJson(fsPath, {});
+  const seen = fs.existsSync(fsPath)
+    ? JSON.parse(fs.readFileSync(fsPath, 'utf8'))
+    : rebuildFirstSeen();
   let added = 0;
   for (const m of members) {
     if (!seen[m.tag]) {
@@ -103,7 +118,7 @@ function warId(war) {
 
 // Computes INCREMENTAL stars/destruction per attack by replaying all attacks
 // in `order` and tracking each defending base's running best.
-function buildAttackRecords(war, ourSide, theirSide, source) {
+function buildAttackRecords(war, ourSide, theirSide, perMember) {
   const all = [];
   for (const m of ourSide.members) {
     for (const a of m.attacks || []) {
@@ -115,6 +130,8 @@ function buildAttackRecords(war, ourSide, theirSide, source) {
   all.sort((x, y) => (x.order || 0) - (y.order || 0));
 
   const best = {}; // defenderTag -> { stars, dest }
+  const ourPosition = mapPositions(ourSide.members);
+  const theirPosition = mapPositions(theirSide.members);
   const thByTag = {};
   for (const m of theirSide.members) thByTag[m.tag] = m.townhallLevel;
 
@@ -134,18 +151,18 @@ function buildAttackRecords(war, ourSide, theirSide, source) {
       attackerName: a.attackerName,
       attackerTH: a.attackerTH,
       defenderTH: thByTag[a.defenderTag] ?? null,
+      attackerPosition: ourPosition[a.attackerTag],
+      defenderPosition: theirPosition[a.defenderTag] ?? null,
       stars: a.stars,
       dest: a.destructionPercentage,
       starsGained,
       destGained: Math.round(destGained * 100) / 100,
       order: a.order,
       missed: false,
-      source,
     });
   }
 
   // Rostered members with unused attacks = misses (war has ended by now)
-  const perMember = war.attacksPerMember || (source === 'cwl' ? 1 : 2);
   for (const m of ourSide.members) {
     const used = (m.attacks || []).length;
     for (let i = used; i < perMember; i++) {
@@ -160,7 +177,6 @@ function buildAttackRecords(war, ourSide, theirSide, source) {
         destGained: 0,
         order: null,
         missed: true,
-        source,
       });
     }
   }
@@ -178,13 +194,14 @@ function archiveWar(war, source) {
   const file = path.join(DIRS.wars, `${id}.json`);
   if (fs.existsSync(file)) return null; // write-once
 
+  const perMember = war.attacksPerMember || (source === 'cwl' ? 1 : 2);
   const record = {
     id,
     source,
     state: war.state,
     endTime: war.endTime,
     teamSize: war.teamSize,
-    attacksPerMember: war.attacksPerMember || (source === 'cwl' ? 1 : 2),
+    attacksPerMember: perMember,
     opponent: { tag: theirSide.tag, name: theirSide.name },
     result: {
       ourStars: ourSide.stars,
@@ -198,7 +215,8 @@ function archiveWar(war, source) {
       th: m.townhallLevel,
       mapPosition: m.mapPosition,
     })),
-    attacks: buildAttackRecords(war, ourSide, theirSide, source),
+    attacks: buildAttackRecords(war, ourSide, theirSide, perMember),
+    opponentTHs: theirSide.members.map(m => m.townhallLevel).sort((a, b) => b - a),
     archivedAt: new Date().toISOString(),
   };
 
@@ -236,21 +254,14 @@ async function collectCwlWars() {
   }
 
   let archived = 0;
-  for (const round of group.rounds) {
+  for (const round of group.rounds || []) {
     for (const tag of round.warTags) {
-      if (tag === '#0') continue;
-      let war;
-      try {
-        war = await apiGet(`/clanwarleagues/wars/${encTag(tag)}`);
-      } catch (e) {
-        console.warn('  skip war tag', tag, e.message);
-        continue;
-      }
-      if (war.state !== 'warEnded') continue;
-      const involvesUs =
-        normTag(war.clan.tag) === OUR_TAG || normTag(war.opponent.tag) === OUR_TAG;
+      if (tag === '#0') continue; // round not drawn yet
+      const war = await apiGet(`/clanwarleagues/wars/${encTag(tag)}`);
+      const involvesUs = [war.clan.tag, war.opponent.tag].some(t => normTag(t) === OUR_TAG);
       if (!involvesUs) continue;
-      if (archiveWar(war, 'cwl')) archived++;
+      if (war.state === 'warEnded' && archiveWar(war, 'cwl')) archived++;
+      break; // we only play once per round
     }
   }
   console.log(`CWL: ${archived} newly archived war(s).`);
@@ -282,22 +293,12 @@ async function collectRaids() {
       looted: m.capitalResourcesLooted,
     }));
 
-    // Median loot-per-attack across participants, used for the efficiency
-    // sub-score. Relative to the clan that weekend, not an absolute target.
-    const rates = members
-      .filter(m => m.attacksUsed > 0)
-      .map(m => m.looted / m.attacksUsed)
-      .sort((a, b) => a - b);
-    const median =
-      rates.length > 0 ? rates[Math.floor(rates.length / 2)] : 0;
-
     writeJson(file, {
       id,
       startTime: season.startTime,
       endTime: season.endTime,
       offensiveReward: season.offensiveReward,
       defensiveReward: season.defensiveReward,
-      clanMedianLootPerAttack: Math.round(median),
       members,
       archivedAt: new Date().toISOString(),
     });
@@ -312,8 +313,14 @@ async function main() {
   console.log(`Collector starting. BASE=${BASE} CLAN=${OUR_TAG}`);
   await collectMembers();
   await collectRegularWar();
-  await collectCwlWars();
   await collectRaids();
+  // Last, and allowed to fail: everything above should still be saved. Finished
+  // league wars stay available for the season, so the next run picks them up.
+  try {
+    await collectCwlWars();
+  } catch (e) {
+    console.log(`::warning::CWL collection failed, will retry next run: ${e.message}`);
+  }
   console.log('Collector done.');
 }
 

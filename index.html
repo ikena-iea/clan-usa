@@ -1,443 +1,446 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Clan USA — member scores</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clan USA war roll call</title>
+<meta name="description" content="Who is using their war attacks, who is missing them, and who is hitting below their Town Hall.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0f1115;
-    --card: #171a21;
-    --card-2: #1d212a;
-    --border: #2a2d36;
-    --text: #e8e8ea;
-    --text-secondary: #9a9ba5;
-    --danger: #ef4444;
-
-    --legendary: #EF9F27;
-    --epic: #8981E0;
-    --rare: #4A93DE;
-    --uncommon: #7FB03A;
-    --common: #888780;
+    color-scheme: light dark;
+    --ground: #eef1ea; --panel: #fbfcf9; --line: #d3dacd; --ink: #1b2922; --soft: #56655c;
+    --hit: #2c7a57; --hit-ink: #fff;
+    --down: #f0b13c; --down-ink: #3a2600; --down-text: #855200; --down-wash: #fbeccb;
+    --miss: #c0342b; --miss-wash: #f8dedb;
+    --idle: #4a5d8f; --idle-wash: #dfe4f2;
+    --mute-wash: #e2e7dd; --hit-wash: #d5eade; --hit-text: #1f6545;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #131b17; --panel: #1b2520; --line: #303d36; --ink: #e8eee9;
+      --soft: #9caba2;
+      --hit: #3d9a70; --hit-ink: #08150f;
+      --down: #e8a834; --down-ink: #2b1c00; --down-text: #f0bd5e; --down-wash: #3d3118;
+      --miss: #ff8177; --miss-wash: #48231f;
+      --idle: #a9b9e6; --idle-wash: #29324a;
+      --mute-wash: #2a3630; --hit-wash: #1c4232; --hit-text: #7fd3ab;
+    }
   }
   * { box-sizing: border-box; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    margin: 0;
-    padding: 24px 16px 80px;
-    -webkit-font-smoothing: antialiased;
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 400 16px/1.45 Barlow, system-ui, sans-serif; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 32px 20px 72px; }
+  h1, h2 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; line-height: 1.05; margin: 0; text-wrap: balance; }
+  h1 { font-size: clamp(34px, 6vw, 52px); font-weight: 700; }
+  h2 { font-size: 28px; font-weight: 700; margin: 52px 0 4px; }
+  p { margin: 0; }
+  .lead { margin-top: 8px; font-size: 18px; max-width: 62ch; }
+  .soft { color: var(--soft); font-size: 14px; }
+  :focus-visible { outline: 3px solid var(--idle); outline-offset: 2px; }
+
+  .views { display: inline-flex; margin-top: 20px; border: 1px solid var(--ink); border-radius: 6px; overflow: hidden; }
+  .views button { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 9px 18px; cursor: pointer; }
+  .views button[aria-pressed="true"] { background: var(--ink); color: var(--ground); }
+  .views button:focus-visible { outline-offset: -4px; }
+
+  /* Filters double as the headline numbers */
+  .filters { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 18px 0 14px; }
+  .filters button { font: inherit; color: inherit; text-align: left; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; cursor: pointer; }
+  .filters button:hover { border-color: var(--soft); }
+  .filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+  .filters b { display: block; font: 700 32px/1 "Barlow Condensed", sans-serif; }
+  .filters span { font-size: 14px; }
+
+  .tools { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .tools input, .tools select { font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; min-height: 42px; }
+  .tools input { flex: 1 1 200px; min-width: 0; }
+
+  .key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0 10px; }
+  .key > span { display: inline-flex; align-items: center; gap: 6px; }
+
+  /* One attack */
+  .pip { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 4px; font: normal 600 13px/1 Barlow, sans-serif; background: var(--hit); color: var(--hit-ink); }
+  .pip.down { background: var(--down); color: var(--down-ink); border-radius: 4px 4px 10px 10px; }
+  .pip.miss { background: none; border: 2px solid var(--miss); color: var(--miss); }
+  .pip.out { background: none; }
+  .pip.out::after { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--line); }
+
+  .player { background: var(--panel); border: 1px solid var(--line); border-bottom-width: 0; }
+  .player:first-child { border-radius: 8px 8px 0 0; }
+  .player:last-child { border-radius: 0 0 8px 8px; border-bottom-width: 1px; }
+  .player:only-child { border-radius: 8px; }
+  summary { display: grid; grid-template-columns: minmax(0, 1fr) auto 72px 72px; gap: 4px 20px; align-items: center; padding: 10px 14px; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover { background: color-mix(in srgb, var(--mute-wash) 45%, transparent); }
+  .who { font-weight: 600; font-size: 17px; overflow-wrap: anywhere; }
+  .who small { font-weight: 400; font-size: 14px; color: var(--soft); margin-left: 6px; white-space: nowrap; }
+  .flags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+  .flag { font-size: 13px; font-weight: 500; line-height: 1.3; padding: 2px 7px; border-radius: 4px; background: var(--mute-wash); }
+  .flag.missed { background: var(--miss-wash); color: var(--miss); }
+  .flag.hitdown { background: var(--down-wash); color: var(--down-text); }
+  .flag.idle { background: var(--idle-wash); color: var(--idle); }
+  .flag.high { font-weight: 600; box-shadow: inset 0 0 0 1.5px currentColor; }
+  .strip { display: flex; gap: 4px; }
+  .strip > span { display: grid; gap: 3px; width: 20px; align-content: center; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .num b { font-size: 18px; font-weight: 600; }
+  .num small { display: block; color: var(--soft); font-size: 13px; }
+
+  .detail { padding: 4px 14px 16px; border-top: 1px solid var(--line); }
+  .detail > p { margin: 10px 0; max-width: 70ch; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; font-weight: 500; color: var(--soft); font-size: 13px; }
+  th, td { padding: 6px 14px 6px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tbody tr:last-child td, td.last { border-bottom: 0; }
+  .target { white-space: nowrap; }
+  .target small { font-size: 13px; font-weight: 400; color: var(--soft); margin-left: 8px; }
+  .t-down small { color: inherit; }
+  td.n, th.n { text-align: right; white-space: nowrap; }
+  .t-miss { color: var(--miss); font-weight: 600; }
+  .t-down { color: var(--down-text); font-weight: 600; }
+
+  .wars { margin-top: 14px; }
+  .wars .player summary { grid-template-columns: minmax(0, 1fr) 110px 120px; }
+  .result { display: inline-block; font-size: 13px; font-weight: 600; line-height: 1.3; padding: 2px 8px; border-radius: 4px; background: var(--mute-wash); }
+  .war .num b { display: block; margin-bottom: 2px; }
+  #record-lead { max-width: 66ch; }
+  .result.won { background: var(--hit-wash); color: var(--hit-text); }
+  .result.lost { background: var(--miss-wash); color: var(--miss); }
+  .war.won summary { background: color-mix(in srgb, var(--hit-wash) 45%, transparent); }
+  .war.lost summary { background: color-mix(in srgb, var(--miss-wash) 38%, transparent); }
+
+  .record { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; margin: 14px 0 0; padding: 4px 14px; }
+  .record li { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+  .record li:first-child { border-top: 0; }
+  .record .name { font-weight: 600; }
+  .record .blocks { display: flex; flex-wrap: wrap; gap: 4px; }
+  .pip.lost { background: var(--miss-wash); color: var(--miss); }
+  .pip.draw { background: var(--mute-wash); color: var(--soft); }
+
+  .rules { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 36px; margin-top: 14px; }
+  .rules h3 { font-size: 17px; font-weight: 600; margin: 0 0 2px; }
+  .rules p { max-width: 58ch; }
+  .note { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+  footer { margin-top: 44px; }
+
+  @media (max-width: 760px) {
+    .wrap { padding: 22px 12px 56px; }
+    .filters { grid-template-columns: repeat(6, 1fr); }
+    .filters button { grid-column: span 2; padding: 8px 10px; }
+    .filters button:nth-child(-n+2) { grid-column: span 3; }
+    .filters b { font-size: 28px; }
+    #players summary { grid-template-columns: minmax(0, 1fr) 58px 58px; gap: 8px 10px; }
+    #players .strip { grid-column: 1 / -1; grid-row: 2; }
+    .wars .player summary { grid-template-columns: minmax(0, 1fr) 70px 76px; gap: 10px; }
+    .rules { grid-template-columns: 1fr; }
+    .record li { grid-template-columns: minmax(0, 1fr) auto; }
+    .record .blocks { grid-column: 1 / -1; grid-row: 2; }
+    .target small { display: block; margin: 0; }
+    th, td { padding-right: 10px; }
+    .tools input { flex-basis: 100%; }
+    .tools select { flex: 1; }
   }
-  .wrap { max-width: 840px; margin: 0 auto; }
-
-  h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; }
-  .subtitle { color: var(--text-secondary); font-size: 13px; margin: 0 0 18px; }
-
-  nav { display: flex; gap: 6px; margin-bottom: 22px; }
-  nav a {
-    font-size: 13px; text-decoration: none; color: var(--text-secondary);
-    padding: 6px 14px; border-radius: 8px; border: 1px solid var(--border);
-  }
-  nav a:hover { background: var(--card); color: var(--text); }
-  nav a.active { background: var(--card); color: var(--text); border-color: #3a3e49; }
-
-  select {
-    background: var(--card); color: var(--text); border: 1px solid var(--border);
-    border-radius: 8px; padding: 9px 12px; font-size: 14px; width: 100%;
-    font-family: inherit;
-  }
-  label.pick { display: block; font-size: 12px; color: var(--text-secondary); margin: 0 0 6px; }
-
-  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 18px 0 0; }
-  @media (max-width: 620px) { .cards { grid-template-columns: 1fr; } }
-
-  .score-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
-  .score-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
-  .score-label { font-size: 13px; color: var(--text-secondary); }
-  .score-value { font-size: 28px; font-weight: 600; margin: 2px 0 16px; letter-spacing: -0.5px; }
-  .score-value.none { font-size: 18px; color: var(--text-secondary); font-weight: 400; }
-
-  .badge {
-    font-size: 12px; font-weight: 600; padding: 3px 11px; border-radius: 6px;
-    white-space: nowrap;
-  }
-  .b-legendary { background: rgba(239,159,39,0.16); color: var(--legendary); }
-  .b-epic      { background: rgba(137,129,224,0.16); color: var(--epic); }
-  .b-rare      { background: rgba(74,147,222,0.16); color: var(--rare); }
-  .b-uncommon  { background: rgba(127,176,58,0.16); color: var(--uncommon); }
-  .b-common    { background: rgba(136,135,128,0.18); color: var(--common); }
-  .b-none      { background: rgba(136,135,128,0.14); color: var(--text-secondary); }
-
-  .pillars { display: grid; grid-template-columns: auto minmax(0,1fr) 30px; gap: 8px 10px; align-items: center; font-size: 13px; }
-  .pillars .pname { color: var(--text-secondary); white-space: nowrap; }
-  .bar { background: #0f1115; border-radius: 3px; height: 7px; display: block; overflow: hidden; }
-  .bar > span { display: block; height: 100%; border-radius: 3px; }
-  .pval { text-align: right; font-variant-numeric: tabular-nums; }
-
-  .card-foot {
-    border-top: 1px solid var(--border); margin-top: 14px; padding-top: 12px;
-    font-size: 13px; color: var(--text-secondary);
-  }
-  .card-foot strong { color: var(--text); font-weight: 600; }
-
-  h2 { font-size: 16px; font-weight: 600; margin: 34px 0 10px; }
-
-  table { width: 100%; border-collapse: collapse; font-size: 14px; }
-  th {
-    text-align: left; padding: 9px 8px; color: var(--text-secondary);
-    font-weight: 500; font-size: 12px; border-bottom: 1px solid var(--border);
-    white-space: nowrap;
-  }
-  td { padding: 10px 8px; border-bottom: 1px solid var(--border); }
-  th.num, td.num { text-align: right; }
-  tr.me td { background: rgba(137,129,224,0.07); }
-  .mobile-label { display: none; color: var(--text-secondary); }
-
-  tbody tr { cursor: pointer; }
-  tbody tr:hover td { background: rgba(255,255,255,0.035); }
-  tr.me:hover td { background: rgba(137,129,224,0.11); }
-  tr.me td:first-child { box-shadow: inset 2px 0 0 var(--epic); }
-
-  .pick-hint { font-size: 12px; color: var(--text-secondary); margin: 0 0 10px; }
-
-  .empty-cards {
-    background: var(--card); border: 1px dashed var(--border);
-    border-radius: 12px; padding: 22px 18px; text-align: center;
-    font-size: 14px; color: var(--text-secondary); margin: 0 0 4px;
-  }
-
-  .clear-pick {
-    background: transparent; border: 1px solid var(--border); color: var(--text-secondary);
-    border-radius: 7px; padding: 4px 11px; font-size: 12px; cursor: pointer;
-    font-family: inherit;
-  }
-  .clear-pick:hover { background: var(--card); color: var(--text); }
-
-  @media (max-width: 620px) {
-    .mobile-label { display: inline; }
-    table thead { display: none; }
-    table, tbody, tr, td { display: block; width: 100%; }
-    tr { border-bottom: 1px solid var(--border); padding: 10px 0; }
-    td { border: none; padding: 2px 0; }
-    td.name-cell { font-size: 15px; font-weight: 500; margin-bottom: 4px; }
-    td.mobile-line { font-size: 13px; color: var(--text-secondary); }
-    td.num { text-align: left; }
-    td.hide-mobile { display: none; }
-  }
-
-  details {
-    background: var(--card); border: 1px solid var(--border);
-    border-radius: 12px; padding: 14px 18px; margin-top: 30px;
-  }
-  summary { cursor: pointer; font-size: 14px; font-weight: 500; }
-  details p { font-size: 13px; color: var(--text-secondary); line-height: 1.65; margin: 10px 0; }
-  details code {
-    background: rgba(255,255,255,0.06); border-radius: 4px; padding: 1px 6px;
-    font-size: 12px; color: var(--text);
-  }
-  .tier-key { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
-
-  .notice {
-    background: rgba(255,255,255,0.03); border: 1px solid var(--border);
-    border-radius: 10px; padding: 12px 16px; font-size: 13px;
-    color: var(--text-secondary); margin-top: 16px;
-  }
-  .error {
-    background: rgba(239,68,68,0.1); border: 1px solid var(--danger);
-    color: var(--danger); padding: 12px 16px; border-radius: 8px; font-size: 13px;
-  }
-  .updated { color: var(--text-secondary); font-size: 12px; margin-top: 30px; text-align: center; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Clan USA</h1>
-  <p class="subtitle" id="subtitle">Loading...</p>
+  <header>
+    <h1>Clan USA war roll call</h1>
+    <p class="lead" id="lead">Loading…</p>
+    <div class="views" id="views" role="group" aria-label="War type" hidden>
+      <button type="button" data-view="regular">Regular wars</button>
+      <button type="button" data-view="cwl">CWL</button>
+    </div>
+  </header>
+  <main id="main" hidden>
+    <div class="filters" id="filters" role="group" aria-label="Filter players"></div>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Find a player" aria-label="Find a player" autocomplete="off">
+      <label class="soft" for="sort">Sort by</label>
+      <select id="sort">
+        <option value="attention">Needs attention</option>
+        <option value="reliable">Most reliable</option>
+        <option value="quality">Attack quality</option>
+        <option value="idle">Longest idle</option>
+        <option value="name">Name</option>
+      </select>
+    </div>
+    <div class="key soft">
+      <span><i class="pip">3</i> attack, with stars</span>
+      <span><i class="pip down">3</i> hit way down</span>
+      <span><i class="pip miss">✕</i> missed</span>
+      <span><i class="pip out"></i> not in that war</span>
+      <span>Newest war on the right</span>
+    </div>
+    <div id="players"></div>
 
-  <nav>
-    <a href="./index.html" class="active">Members</a>
-    <a href="./cwl.html">CWL</a>
-  </nav>
+    <h2>Win record</h2>
+    <p id="record-lead"></p>
+    <ul class="record" id="record" style="list-style:none"></ul>
 
-  <div id="content">
-    <div id="cards"></div>
+    <h2 id="wars-title">Recent wars</h2>
+    <p class="soft">Open a war to see who missed.</p>
+    <div class="wars" id="wars"></div>
 
-    <h2 id="everyone-heading">Everyone</h2>
-    <p class="pick-hint" id="pick-hint">Tap your name to pin your cards to the top.</p>
-    <div id="table-wrap"></div>
-
-    <details>
-      <summary>How scoring works</summary>
-
-      <p><strong>Two separate scores.</strong> Clan score is about contribution and is the basis for staying in the clan. War score is about war only and affects whether you get picked for the next war. They are independent: not warring does not hurt your clan score, and a great war record does not cover for contributing nothing.</p>
-
-      <div class="tier-key">
-        <span class="badge b-legendary">Legendary 85+</span>
-        <span class="badge b-epic">Epic 70 to 84</span>
-        <span class="badge b-rare">Rare 55 to 69</span>
-        <span class="badge b-uncommon">Uncommon 40 to 54</span>
-        <span class="badge b-common">Common below 40</span>
-      </div>
-
-      <p>Tiers are fixed targets, not a ranking. Everyone can be Legendary at the same time. Nobody drops because someone else improved.</p>
-
-      <p><strong>Clan score</strong> = 40% donations, 35% raids, 25% loot.<br>
-      Donations counts troops given only, never what you receive. Raids is attacks used out of attacks available across recent Capital weekends. Loot is gold per attack measured against the clan's own median that weekend, so it rewards making your attacks count rather than simply raiding more.</p>
-      <p>Raiding zero times in a weekend you were in the clan for counts as a zero on both raid pillars, not as missing data.</p>
-
-      <p><strong>War score</strong> = 60% reliability, 40% performance.<br>
-      Reliability is attacks used out of attacks you were rostered for. Performance scores each attack as
-      <code>(stars + destruction/100) &times; TH multiplier</code>, where the multiplier is
-      <code>1 + 0.3 &times; (defender TH &minus; attacker TH)</code>, capped between 0.4 and 1.8.</p>
-
-      <p>That means a perfect 3-star at 100% against an equal Town Hall is worth 4.0 points, the benchmark. Attacking up is worth more, and farming a much lower Town Hall is worth much less, so clearing easy bases will not carry your score.</p>
-
-      <p><strong>Caps.</strong> Two or more misses in your last 10 rostered attacks caps your war tier at Rare. Three or more caps it at Uncommon. A performance score under 50, which is the consistent-farming range, also caps at Rare regardless of how reliable you are.</p>
-
-      <p><strong>New members</strong> are not scored for the first 14 days. Pillars still show so you can see data accumulating, but no tier is assigned until there is enough history to be fair about it.</p>
-    </details>
-  </div>
-
-  <p class="updated" id="updated-at"></p>
+    <h2>How the flags work</h2>
+    <div class="rules" id="rules"></div>
+  </main>
+  <footer class="soft" id="updated"></footer>
 </div>
 
 <script>
-const TIERS = [
-  { name: 'Legendary', min: 85, cls: 'b-legendary', color: '#EF9F27' },
-  { name: 'Epic',      min: 70, cls: 'b-epic',      color: '#8981E0' },
-  { name: 'Rare',      min: 55, cls: 'b-rare',      color: '#4A93DE' },
-  { name: 'Uncommon',  min: 40, cls: 'b-uncommon',  color: '#7FB03A' },
-  { name: 'Common',    min: 0,  cls: 'b-common',    color: '#888780' },
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
+const day = iso => new Date(iso + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+const ROLES = { leader: 'Leader', coLeader: 'Co-leader', admin: 'Elder' };
+
+const state = { view: 'regular', filter: 'all', sort: 'attention', search: '' };
+let FILE; // everything in players.json
+let DATA; // the view on screen: its wars, players, and the shared config
+
+const FILTERS = [
+  ['all', 'Everyone'],
+  ['missed', 'Missed attacks'],
+  ['hitdown', 'Hit way down'],
+  ['idle', 'Idle'],
+  ['nowars'],
 ];
+const isCwl = () => state.view === 'cwl';
+const noWarsText = () => (isCwl() ? 'Not in lineup' : 'No recent wars');
+const hasFlag = (p, type) => p.flags.some(f => f.type === type);
 
-function tierByName(name) {
-  return TIERS.find(t => t.name === name) || null;
-}
-function tierByScore(score) {
-  if (score === null || score === undefined) return null;
-  return TIERS.find(t => score >= t.min) || TIERS[TIERS.length - 1];
-}
-function badge(tierName, fallbackText) {
-  const t = tierByName(tierName);
-  if (!t) return '<span class="badge b-none">' + (fallbackText || 'New') + '</span>';
-  return '<span class="badge ' + t.cls + '">' + t.name + '</span>';
-}
-function esc(s) {
-  return String(s == null ? '' : s).replace(/[&<>"]/g, c =>
-    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-}
+const FLAG_TEXT = {
+  missed: p => `Missed ${p.missed} of ${p.owed}`,
+  hitdown: p => `Hit way down ${p.hitDowns} of ${p.used}`,
+  idle: p => `Idle ${plural(p.idleDays, 'day')}`,
+  nowars: noWarsText,
+};
 
-let DATA = null;
+const attention = p =>
+  p.flags.reduce((s, f) => s + { high: 100, warn: 30, info: 10 }[f.level], 0) + p.missed + p.hitDowns;
+const rate = p => (p.owed ? p.used / p.owed : -1);
+const SORTS = {
+  attention: (a, b) => attention(b) - attention(a),
+  reliable: (a, b) => rate(b) - rate(a) || b.used - a.used,
+  quality: (a, b) => (b.quality ?? -1) - (a.quality ?? -1),
+  idle: (a, b) => b.idleDays - a.idleDays,
+  name: () => 0,
+};
 
-function pillarRow(label, value) {
-  if (value === null || value === undefined) {
-    return '<span class="pname">' + label + '</span>' +
-           '<span class="bar"></span>' +
-           '<span class="pval" style="color:var(--text-secondary)">n/a</span>';
-  }
-  const color = tierByScore(value).color;
-  return '<span class="pname">' + label + '</span>' +
-         '<span class="bar"><span style="width:' + Math.max(2, value) + '%;background:' + color + '"></span></span>' +
-         '<span class="pval">' + value + '</span>';
+function pip(a) {
+  if (a.missed) return '<i class="pip miss">✕</i>';
+  return `<i class="pip${a.hitDown ? ' down' : ''}">${a.stars}</i>`;
 }
 
-function renderCards(m) {
-  const cards = document.getElementById('cards');
-  if (!m) {
-    cards.className = '';
-    cards.innerHTML =
-      '<div class="empty-cards">Tap your name in the list below to see your scores here.</div>';
-    return;
-  }
-  cards.className = 'cards';
+function strip(p) {
+  const cells = p.history.map((h, i) => {
+    const w = DATA.wars[i];
+    const inner = h === null ? '' : h.length ? h.map(pip).join('') : '<i class="pip out"></i>';
+    return `<span title="${esc(`${day(w.endDate)} vs ${w.opponent}`)}">${inner}</span>`;
+  });
+  const label = p.owed ? `Used ${p.used} of ${p.owed} attacks over ${plural(DATA.wars.length, 'war')}` : noWarsText();
+  return `<div class="strip" role="img" aria-label="${label}">${cells.join('')}</div>`;
+}
 
-  const clanTotal = m.clan.total;
-  const warTotal = m.war.total;
+function note(a) {
+  const text = a.hitDown ? 'way down'
+    : a.mirror === 'exact' ? 'mirror'
+    : a.mirror && a.th - a.targetTH >= DATA.config.HIT_DOWN_LEVELS ? 'likely mirror' : '';
+  const all = [text, a.repeat && 'already tripled'].filter(Boolean).join(', ');
+  return all ? `<small>${all}</small>` : '';
+}
 
-  const clanColor = tierByName(m.clan.tier)?.color || 'var(--text)';
-  const warColor = tierByName(m.war.tier)?.color || 'var(--text)';
+function attackRows(p) {
+  const rows = [];
+  const oldest = p.history.findIndex(h => h && h.length);
+  p.history.forEach((h, i) => {
+    if (!h) return;
+    const w = DATA.wars[i];
+    h.forEach((a, n) => {
+      const war = n === 0 ? `<td rowspan="${h.length}"${i === oldest ? ' class="last"' : ''}>${day(w.endDate)} vs <bdi>${esc(w.opponent)}</bdi></td>` : '';
+      const cells = a.missed
+        ? '<td class="t-miss" colspan="4">Missed</td>'
+        : `<td class="target${a.hitDown ? ' t-down' : ''}">TH${a.th} hit TH${a.targetTH}${note(a)}</td>
+           <td class="n">${a.stars}</td><td class="n">${a.dest}%</td><td class="n">${a.quality}</td>`;
+      rows.unshift({ i, n, html: `<tr>${war}${cells}</tr>` });
+    });
+  });
+  // newest war first, attacks in order within each war
+  return rows.sort((a, b) => b.i - a.i || a.n - b.n).map(r => r.html).join('');
+}
 
-  const clanValue = clanTotal === null
-    ? '<div class="score-value none">' + (m.inGrace ? 'Scoring starts in ' + m.gracePeriodEndsIn + ' days' : 'Not enough data') + '</div>'
-    : '<div class="score-value" style="color:' + clanColor + '">' + clanTotal + '</div>';
-
-  let warValue;
-  if (warTotal === null && m.war.status === 'New' && !m.inGrace) {
-    warValue = '<div class="score-value none">Not enough war history</div>';
-  } else if (warTotal === null) {
-    warValue = '<div class="score-value none">' + (m.inGrace ? 'Scoring starts in ' + m.gracePeriodEndsIn + ' days' : 'Not warring') + '</div>';
-  } else {
-    warValue = '<div class="score-value" style="color:' + warColor + '">' + warTotal + '</div>';
-  }
-
-  const missText = m.war.misses > 0
-    ? ' · <span style="color:var(--danger)">' + m.war.misses + ' missed</span>'
-    : '';
-
-  cards.innerHTML =
-    '<div style="grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:-2px">' +
-      '<span style="font-size:17px;font-weight:600">' + esc(m.name) + '</span>' +
-      '<button class="clear-pick" id="clear-pick">Not me</button>' +
-    '</div>' +
-
-    '<div class="score-card">' +
-      '<div class="score-head"><span class="score-label">Clan score</span>' +
-        badge(m.clan.tier, m.inGrace ? 'New' : '—') + '</div>' +
-      clanValue +
-      '<div class="pillars">' +
-        pillarRow('Donations', m.clan.pillars.donations) +
-        pillarRow('Raids', m.clan.pillars.raids) +
-        pillarRow('Loot', m.clan.pillars.loot) +
-      '</div>' +
-      '<div class="card-foot">Joined <strong>' + m.warsJoined + ' of ' + m.warsTotal + '</strong> wars</div>' +
-    '</div>' +
-
-    '<div class="score-card">' +
-      '<div class="score-head"><span class="score-label">War score</span>' +
-        badge(m.war.tier, m.inGrace ? 'New' : (m.war.status || '—')) + '</div>' +
-      warValue +
-      '<div class="pillars">' +
-        pillarRow('Reliability', m.war.pillars.reliability) +
-        pillarRow('Performance', m.war.pillars.performance) +
-      '</div>' +
-      '<div class="card-foot">Used <strong>' + m.war.used + ' of ' + m.war.available + '</strong> attacks' + missText + '</div>' +
+function detail(p) {
+  const rows = attackRows(p);
+  const joined = !p.warsEligible
+    ? 'No wars since joining.'
+    : isCwl()
+    ? `In the lineup for ${p.warsJoined} of ${plural(p.warsEligible, 'league war')}.`
+    : `Picked for ${p.warsJoined} of the ${plural(p.warsEligible, 'war')} since ${p.warsEligible < DATA.wars.length ? 'joining' : day(DATA.wars[0].endDate)}.`;
+  const last = p.lastActive
+    ? `Last sign of activity: ${day(p.lastActive.date)} (${p.lastActive.via}).`
+    : 'No activity seen yet.';
+  return `<div class="detail"><p class="soft">${joined} ${last}</p>` +
+    (rows ? `<div class="scroll"><table><thead><tr><th>War</th><th>Target</th><th class="n">Stars</th><th class="n">Destroyed</th><th class="n">Quality</th></tr></thead><tbody>${rows}</tbody></table></div>` : '') +
     '</div>';
 }
 
-function scoreCell(total, tierName, inGrace, fallback) {
-  if (total === null || total === undefined) {
-    return '<span style="color:var(--text-secondary)">' + (inGrace ? 'New' : (fallback || '—')) + '</span>';
-  }
-  const t = tierByName(tierName);
-  const color = t ? t.color : 'var(--text)';
-  return '<span style="color:' + color + ';font-weight:600">' + total + '</span>';
+function playerRow(p) {
+  const tags = [`TH${p.th}`, ROLES[p.role], p.isNew && 'New'].filter(Boolean).join(', ');
+  const flags = p.flags
+    .map(f => `<span class="flag ${f.type}${f.level === 'high' ? ' high' : ''}">${FLAG_TEXT[f.type](p)}</span>`)
+    .join('');
+  return `<details class="player" data-tag="${esc(p.tag)}"><summary>
+      <div><div class="who"><bdi>${esc(p.name)}</bdi><small>${tags}</small></div>${flags ? `<div class="flags">${flags}</div>` : ''}</div>
+      ${strip(p)}
+      <div class="num">${p.owed ? `<b>${p.used}/${p.owed}</b>` : '<b>–</b>'}<small>attacks</small></div>
+      <div class="num"><b>${p.quality ?? '–'}</b><small>quality</small></div>
+    </summary></details>`;
 }
 
-function renderTable(selectedTag) {
-  const rows = DATA.members.slice().sort((a, b) => {
-    const av = a.clan.total === null ? -1 : a.clan.total;
-    const bv = b.clan.total === null ? -1 : b.clan.total;
-    return bv - av;
-  });
-
-  let html = '<table><thead><tr>' +
-    '<th>Name</th><th class="num">TH</th>' +
-    '<th class="num">Clan</th>' +
-    '<th class="num">War</th>' +
-    '<th class="num">Attacks</th>' +
-    '</tr></thead><tbody>';
-
-  for (const m of rows) {
-    const isMe = m.tag === selectedTag;
-    const clanCell = scoreCell(m.clan.total, m.clan.tier, m.inGrace, '—');
-    const warCell = scoreCell(m.war.total, m.war.tier, m.inGrace, m.war.status || '—');
-    const missText = m.war.misses > 0
-      ? ' <span style="color:var(--danger)">(' + m.war.misses + ' missed)</span>' : '';
-
-    html += '<tr' + (isMe ? ' class="me"' : '') + ' data-tag="' + esc(m.tag) + '">' +
-      '<td class="name-cell">' + esc(m.name) + '</td>' +
-      '<td class="num hide-mobile">' + (m.th ?? '—') + '</td>' +
-      '<td class="num mobile-line"><span class="mobile-label">Clan </span>' + clanCell + '</td>' +
-      '<td class="num mobile-line"><span class="mobile-label">War </span>' + warCell + '</td>' +
-      '<td class="num mobile-line">' + m.war.used + '/' + m.war.available + ' attacks' + missText + '</td>' +
-      '</tr>';
-  }
-  html += '</tbody></table>';
-  const wrap = document.getElementById('table-wrap');
-  wrap.innerHTML = html;
-
-  wrap.querySelectorAll('tbody tr').forEach(tr => {
-    tr.addEventListener('click', () => {
-      const tag = tr.dataset.tag;
-      // tapping the already-selected row deselects
-      selectMember(tag === selectedTag ? null : tag, true);
-    });
-  });
+function renderPlayers() {
+  const q = state.search.trim().toLowerCase();
+  const list = DATA.players
+    .filter(p => (state.filter === 'all' || hasFlag(p, state.filter)) && p.name.toLowerCase().includes(q))
+    .sort((a, b) => SORTS[state.sort](a, b) || a.name.localeCompare(b.name));
+  $('players').innerHTML = list.length
+    ? list.map(playerRow).join('')
+    : '<p class="note">No players match. Clear the search or pick another filter.</p>';
 }
 
-function scrollToCards() {
-  const cards = document.getElementById('cards');
-  const top = cards.getBoundingClientRect().top;
-  if (top < 0 || top > window.innerHeight * 0.5) {
-    cards.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
+function renderFilters() {
+  $('filters').innerHTML = FILTERS.map(([key, label]) => {
+    const n = key === 'all' ? DATA.players.length : DATA.players.filter(p => hasFlag(p, key)).length;
+    return `<button type="button" data-filter="${key}" aria-pressed="${state.filter === key}"><b>${n}</b><span>${label || noWarsText()}</span></button>`;
+  }).join('');
 }
 
-function selectMember(tag, scroll) {
-  const m = tag ? DATA.members.find(x => x.tag === tag) || null : null;
-  renderCards(m);
-  renderTable(m ? tag : null);
+const OUTCOMES = { won: 'Won', lost: 'Lost', draw: 'Draw' };
+const tally = list => {
+  const n = o => list.filter(x => x === o).length;
+  return { won: n('won'), lost: n('lost'), draw: n('draw'), total: list.length, rate: n('won') / list.length };
+};
+const pct = t => `${Math.round(t.rate * 100)}%`;
 
-  const hint = document.getElementById('pick-hint');
-  if (hint) hint.style.display = m ? 'none' : '';
+function renderRecord() {
+  const rows = DATA.record.map(r => ({
+    ...r,
+    name: r.teamSize
+      ? `${r.teamSize} v ${r.teamSize}`
+      : new Date(r.season + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', year: 'numeric' }),
+    t: tally(r.outcomes),
+  }));
+  const all = tally(rows.flatMap(r => r.outcomes));
+  const score = t => `${plural(t.won, 'win')}, ${plural(t.lost, 'loss', 'losses')}${t.draw ? `, ${plural(t.draw, 'draw')}` : ''}`;
 
-  const clearBtn = document.getElementById('clear-pick');
-  if (clearBtn) clearBtn.addEventListener('click', () => selectMember(null, false));
+  let text = all.total ? `${score(all)} in the ${plural(all.total, isCwl() ? 'league war' : 'regular war')} on record (${pct(all)} won).` : 'No finished wars yet.';
+  if (!isCwl()) {
+    // Only sizes with enough wars behind them are worth comparing.
+    const judged = rows.filter(r => r.t.total >= DATA.config.MIN_WARS_TO_JUDGE).sort((a, b) => b.t.rate - a.t.rate);
+    if (judged.length > 1 && judged[0].t.rate > judged[1].t.rate) {
+      const [best] = judged;
+      const worst = judged.at(-1);
+      text += ` Best size so far is ${best.name}, with ${best.t.won} of ${best.t.total} won. The worst is ${worst.name}, with ${worst.t.won} of ${worst.t.total}.`;
+    }
+  }
+  $('record-lead').textContent = text;
+  $('record').hidden = !rows.length;
+  $('record').innerHTML = rows.map(({ name, outcomes, t }) => {
+    const few = !isCwl() && t.total < DATA.config.MIN_WARS_TO_JUDGE;
+    const blocks = outcomes.map(o => `<i class="pip ${o}">${OUTCOMES[o][0]}</i>`).join('');
+    return `<li><span class="name">${name}</span><div class="blocks" role="img" aria-label="${score(t)}">${blocks}</div>
+      <div class="num">${few ? '<small>too few to judge</small>' : `<b>${pct(t)}</b><small>${t.won} of ${t.total} won</small>`}</div></li>`;
+  }).join('');
+}
 
-  try {
-    if (tag) localStorage.setItem('clanusa-me', tag);
-    else localStorage.removeItem('clanusa-me');
-  } catch (e) {}
+function renderWars() {
+  $('wars').innerHTML = DATA.wars.slice().reverse().map(w => {
+    const missed = w.missedBy.map(m => `<bdi>${esc(m.name)}</bdi>${m.count > 1 ? ` (${m.count})` : ''}`).join(', ');
+    return `<details class="player war ${w.outcome}"><summary>
+        <div><div class="who"><bdi>${esc(w.opponent)}</bdi></div><span class="soft">${day(w.endDate)}, ${w.teamSize} v ${w.teamSize}</span></div>
+        <div class="num"><b>${w.ourStars}–${w.theirStars}</b><span class="result ${w.outcome}">${OUTCOMES[w.outcome]}</span></div>
+        <div class="num"><b>${w.used}/${w.owed}</b><small>attacks</small></div>
+      </summary><div class="detail"><p>${missed ? `<strong>Missed by ${w.missedBy.length}:</strong> ${missed}` : 'Everyone used their attacks.'}</p></div></details>`;
+  }).join('');
+}
 
-  if (m && scroll) scrollToCards();
+function renderRules() {
+  const c = DATA.config;
+  $('rules').innerHTML = [
+    ['Missed attacks', `Any unused attack ${isCwl() ? 'this season. Each league war gives one attack' : `in the last ${c.WAR_WINDOW} wars`}. Outlined when it is half of their attacks or more.`],
+    ['Hit way down', `Attacking a base ${c.HIT_DOWN_LEVELS} or more Town Halls below their own. Two exceptions: attacking your mirror (same map position) is always fine, and so is hitting low when the enemy clan had nobody closer. Outlined when it is half of their attacks or more.`],
+    ['Idle', `${c.IDLE_DAYS} days with no donations, war or raid attacks, or levelling. Outlined from ${c.IDLE_DAYS_HIGH} days. The game does not share last-online times, so someone who only farms can look idle.`],
+    isCwl()
+      ? ['Not in lineup', 'In the clan but not in any league war this season. Sitting out a round is never counted as a miss.']
+      : ['No recent wars', `In the clan but not in any of the last ${c.WAR_WINDOW} wars. They may have opted out or not been picked.`],
+    ['Attack quality', 'Average of every attack used, out of 100. Tripling an equal Town Hall is 100. Hitting up earns a bonus, one level down costs a little, two levels down halves it, and three or more quarters it. Mirror attacks lose nothing. Missed attacks are counted separately.'],
+    ['Which wars count', `${isCwl() ? 'Finished league wars from the latest season' : 'Regular clan wars'} only. The two are tracked separately. Older wars did not record map positions, so an attack there that could have been a mirror gets the benefit of the doubt.`],
+  ].map(([h, t]) => `<div><h3>${h}</h3><p class="soft">${t}</p></div>`).join('');
+}
+
+function leadText() {
+  const { wars } = DATA;
+  if (!wars.length) return isCwl() ? 'No finished league wars recorded yet.' : 'No finished wars recorded yet.';
+  const owed = wars.reduce((s, w) => s + w.owed, 0);
+  const used = wars.reduce((s, w) => s + w.used, 0);
+  const month = new Date(wars[0].endDate + 'T12:00:00').toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+  const when = isCwl() ? `in the ${month} league season` : `over its last ${plural(wars.length, 'war')}`;
+  return `The clan used ${used} of ${owed} attacks (${Math.round((used / owed) * 100)}%) ${when}. Tap a player to see every attack.`;
+}
+
+function showView(view) {
+  state.view = view;
+  DATA = { ...FILE.views[view], config: FILE.config };
+  for (const b of $('views').children) b.setAttribute('aria-pressed', b.dataset.view === view);
+  $('lead').textContent = leadText();
+  $('wars-title').textContent = isCwl() ? 'League wars' : 'Recent wars';
+  renderFilters();
+  renderPlayers();
+  renderRecord();
+  renderWars();
+  renderRules();
 }
 
 async function load() {
-  const isDemo = new URLSearchParams(location.search).get('demo') === '1';
-  const file = isDemo ? './scores.demo.json' : './scores.json';
-
-  let data;
   try {
-    const res = await fetch(file, { cache: 'no-store' });
-    if (!res.ok) throw new Error(file + ' not found (status ' + res.status + ')');
-    data = await res.json();
+    const res = await fetch('./players.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error(`status ${res.status}`);
+    FILE = await res.json();
   } catch (e) {
-    document.getElementById('content').innerHTML =
-      '<div class="error">Could not load ' + esc(file) + '. ' +
-      (isDemo
-        ? 'Run <code>node scripts/make-demo.mjs</code> to generate it.'
-        : 'This usually means the collector has not run yet. Trigger the Action manually from the Actions tab, or run <code>node scripts/collect.mjs</code> then <code>node scripts/score.mjs</code> locally.') +
-      '<br><br>Details: ' + esc(e.message) + '</div>';
-    document.getElementById('subtitle').textContent = '';
+    $('lead').textContent = `Could not load the player data (${e.message}). Check the latest run in the repo's Actions tab.`;
     return;
   }
 
-  DATA = data;
+  $('updated').textContent = `Updated ${new Date(FILE.generatedAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`;
+  $('views').hidden = false;
+  $('main').hidden = false;
+  showView(location.hash === '#cwl' ? 'cwl' : 'regular');
 
-  if (data.demo) {
-    const b = document.createElement('div');
-    b.className = 'notice';
-    b.style.cssText = 'margin:0 0 16px;border-color:#8981E0;color:#8981E0';
-    b.innerHTML = 'Demo mode. These are made up members for previewing the layout. ' +
-      '<a href="./index.html" style="color:inherit">Switch to real data</a>';
-    document.getElementById('content').prepend(b);
-  }
-
-  if (!data.members || data.members.length === 0) {
-    document.getElementById('content').innerHTML =
-      '<div class="notice">No members scored yet. The collector needs at least one snapshot. ' +
-      'If it just ran for the first time, everyone will be inside the 14 day grace period.</div>';
-    document.getElementById('subtitle').textContent = '';
-    return;
-  }
-
-  const inGrace = data.members.filter(m => m.inGrace).length;
-  document.getElementById('subtitle').textContent =
-    data.members.length + ' members · ' + data.warsArchived + ' wars tracked · ' +
-    data.raidWeekendsAvailable + ' raid weekends' +
-    (inGrace > 0 ? ' · ' + inGrace + ' in grace period' : '');
-
-  let saved = null;
-  try { saved = localStorage.getItem('clanusa-me'); } catch (e) {}
-  const valid = saved && data.members.some(m => m.tag === saved) ? saved : null;
-
-  selectMember(valid, false);
-
-  if (data.generatedAt) {
-    document.getElementById('updated-at').textContent =
-      'Last updated ' + new Date(data.generatedAt).toLocaleString();
-  }
+  $('views').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    history.replaceState(null, '', b.dataset.view === 'cwl' ? '#cwl' : location.pathname + location.search);
+    showView(b.dataset.view);
+  });
+  $('filters').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    state.filter = b.dataset.filter;
+    for (const x of $('filters').children) x.setAttribute('aria-pressed', x === b);
+    renderPlayers();
+  });
+  $('sort').addEventListener('change', e => { state.sort = e.target.value; renderPlayers(); });
+  $('search').addEventListener('input', e => { state.search = e.target.value; renderPlayers(); });
+  // Attack tables are built the first time a player is opened.
+  $('players').addEventListener('toggle', e => {
+    const d = e.target;
+    if (d.open && !d.querySelector('.detail')) {
+      d.insertAdjacentHTML('beforeend', detail(DATA.players.find(p => p.tag === d.dataset.tag)));
+    }
+  }, true);
 }
 
 load();
