@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "capturedAt": "2026-12-31T17:45:29.646Z",
+  "capturedAt": "2026-12-31T23:37:22.772Z",
   "clanLevel": 10,
-  "memberCount": 50,
+  "memberCount": 39,
   "members": [
     {
       "tag": "#GYVPLJRRL",
@@ -35,28 +35,6 @@
       "trophies": 177,
       "donations": 103,
       "donationsReceived": 143,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#9Y8JCVPGL",
-      "name": ",,,",
-      "role": "admin",
-      "th": 19,
-      "expLevel": 207,
-      "trophies": 101,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#8YCVGRC08",
-      "name": "Checheng.",
-      "role": "admin",
-      "th": 17,
-      "expLevel": 272,
-      "trophies": 0,
-      "donations": 117,
-      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -108,8 +86,8 @@
       "name": "gangster1000000",
       "role": "admin",
       "th": 16,
-      "expLevel": 184,
-      "trophies": 217,
+      "expLevel": 185,
+      "trophies": 229,
       "donations": 59,
       "donationsReceived": 156,
       "capitalContributions": 0
@@ -131,7 +109,7 @@
       "role": "coLeader",
       "th": 14,
       "expLevel": 138,
-      "trophies": 24,
+      "trophies": 35,
       "donations": 0,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -170,28 +148,6 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#QV9LVYCUR",
-      "name": "Oso",
-      "role": "member",
-      "th": 16,
-      "expLevel": 184,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GRYP88PV",
-      "name": "Kaiquezzy",
-      "role": "member",
-      "th": 16,
-      "expLevel": 183,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#GRGL2UUUJ",
       "name": "Toslim",
       "role": "member",
@@ -200,17 +156,6 @@
       "trophies": 364,
       "donations": 212,
       "donationsReceived": 276,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GV8P2GCJL",
-      "name": "Aryak",
-      "role": "member",
-      "th": 15,
-      "expLevel": 94,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -229,7 +174,7 @@
       "name": "thegodlynoob",
       "role": "admin",
       "th": 13,
-      "expLevel": 116,
+      "expLevel": 117,
       "trophies": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -247,17 +192,6 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#PVGPV2CR",
-      "name": "SayedRrules",
-      "role": "member",
-      "th": 14,
-      "expLevel": 137,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#Y9P09C9LR",
       "name": "thenerve",
       "role": "admin",
@@ -269,17 +203,6 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#GCGVGG09Q",
-      "name": "ano jay",
-      "role": "member",
-      "th": 14,
-      "expLevel": 106,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#QU0VVP8RJ",
       "name": "DaHairyVeer",
       "role": "coLeader",
@@ -288,17 +211,6 @@
       "trophies": 177,
       "donations": 0,
       "donationsReceived": 67,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#GV2LCQPYC",
-      "name": "ريتاج احمد",
-      "role": "member",
-      "th": 13,
-      "expLevel": 113,
-      "trophies": 89,
-      "donations": 0,
-      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -346,17 +258,6 @@
       "capitalContributions": 0
     },
     {
-      "tag": "#RYLL90GG",
-      "name": "FHM",
-      "role": "admin",
-      "th": 15,
-      "expLevel": 223,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
-      "capitalContributions": 0
-    },
-    {
       "tag": "#YVPVGYLJ",
       "name": "bmriera",
       "role": "member",
@@ -365,17 +266,6 @@
       "trophies": 0,
       "donations": 21,
       "donationsReceived": 405,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#LVCJPGLQC",
-      "name": "KhanSher",
-      "role": "admin",
-      "th": 18,
-      "expLevel": 170,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
       "capitalContributions": 0
     },
     {
@@ -418,7 +308,7 @@
       "th": 15,
       "expLevel": 189,
       "trophies": 0,
-      "donations": 446,
+      "donations": 499,
       "donationsReceived": 349,
       "capitalContributions": 0
     },
@@ -518,18 +408,7 @@
       "expLevel": 218,
       "trophies": 0,
       "donations": 405,
-      "donationsReceived": 419,
-      "capitalContributions": 0
-    },
-    {
-      "tag": "#QQ88UP9C2",
-      "name": "Progame04",
-      "role": "member",
-      "th": 15,
-      "expLevel": 166,
-      "trophies": 0,
-      "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 472,
       "capitalContributions": 0
     },
     {
