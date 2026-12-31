@@ -1,0 +1,5766 @@
+{
+ "generatedAt": "2026-12-31T17:26:42.618Z",
+ "config": {
+  "WAR_WINDOW": 10,
+  "HIT_DOWN_LEVELS": 2,
+  "IDLE_DAYS": 7,
+  "IDLE_DAYS_HIGH": 14,
+  "HIGH_RATE": 0.5,
+  "NEW_DAYS": 14,
+  "MIN_WARS_FOR_BENCH": 3
+ },
+ "wars": [
+  {
+   "endDate": "2026-11-01",
+   "opponent": "LAQAYISTAN",
+   "teamSize": 30,
+   "ourStars": 84,
+   "theirStars": 90,
+   "ourDestruction": 95,
+   "theirDestruction": 100,
+   "owed": 60,
+   "used": 44,
+   "missedBy": [
+    {
+     "name": "thegodlynoob",
+     "count": 2
+    },
+    {
+     "name": "cnt",
+     "count": 2
+    },
+    {
+     "name": "NES",
+     "count": 2
+    },
+    {
+     "name": "mobina",
+     "count": 2
+    },
+    {
+     "name": "Lakers",
+     "count": 2
+    },
+    {
+     "name": "IRAQ",
+     "count": 2
+    },
+    {
+     "name": "TbSeikChan",
+     "count": 2
+    },
+    {
+     "name": "HongSar",
+     "count": 1
+    },
+    {
+     "name": "Aaron",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-11-12",
+   "opponent": "ملوك اضلام",
+   "teamSize": 5,
+   "ourStars": 10,
+   "theirStars": 3,
+   "ourDestruction": 88.2,
+   "theirDestruction": 22.4,
+   "owed": 10,
+   "used": 7,
+   "missedBy": [
+    {
+     "name": "Sekhon",
+     "count": 2
+    },
+    {
+     "name": "Checheng.",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-11-20",
+   "opponent": "Attack active",
+   "teamSize": 30,
+   "ourStars": 84,
+   "theirStars": 34,
+   "ourDestruction": 96.3,
+   "theirDestruction": 38.3,
+   "owed": 60,
+   "used": 34,
+   "missedBy": [
+    {
+     "name": "Limeranch",
+     "count": 2
+    },
+    {
+     "name": "thegodlynoob",
+     "count": 2
+    },
+    {
+     "name": "ali,ma999",
+     "count": 2
+    },
+    {
+     "name": "JoAaKeR",
+     "count": 2
+    },
+    {
+     "name": "jalisco3530",
+     "count": 2
+    },
+    {
+     "name": "turjo",
+     "count": 2
+    },
+    {
+     "name": "gurney halleck",
+     "count": 2
+    },
+    {
+     "name": "Diego",
+     "count": 2
+    },
+    {
+     "name": "ANDREWS BOAMAH",
+     "count": 2
+    },
+    {
+     "name": ",,,",
+     "count": 2
+    },
+    {
+     "name": "Aryak",
+     "count": 2
+    },
+    {
+     "name": "tobito",
+     "count": 2
+    },
+    {
+     "name": "Schlitz",
+     "count": 1
+    },
+    {
+     "name": "LegitN00b98",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-11-25",
+   "opponent": "Eɴᴅ Gᴀϻᴇ",
+   "teamSize": 30,
+   "ourStars": 81,
+   "theirStars": 90,
+   "ourDestruction": 95.7,
+   "theirDestruction": 100,
+   "owed": 60,
+   "used": 40,
+   "missedBy": [
+    {
+     "name": "FHM",
+     "count": 2
+    },
+    {
+     "name": "KhanSher",
+     "count": 2
+    },
+    {
+     "name": "thegodlynoob",
+     "count": 2
+    },
+    {
+     "name": "cnt",
+     "count": 2
+    },
+    {
+     "name": "jalisco3530",
+     "count": 2
+    },
+    {
+     "name": "zaman777",
+     "count": 2
+    },
+    {
+     "name": "Diego",
+     "count": 2
+    },
+    {
+     "name": "thenerve",
+     "count": 2
+    },
+    {
+     "name": "Aryak",
+     "count": 2
+    },
+    {
+     "name": "JoAaKeR",
+     "count": 1
+    },
+    {
+     "name": "lucky",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-11-27",
+   "opponent": "COOLDUDZ",
+   "teamSize": 30,
+   "ourStars": 81,
+   "theirStars": 89,
+   "ourDestruction": 94.3,
+   "theirDestruction": 99.7,
+   "owed": 60,
+   "used": 42,
+   "missedBy": [
+    {
+     "name": "FHM",
+     "count": 2
+    },
+    {
+     "name": "Checheng.",
+     "count": 2
+    },
+    {
+     "name": "jalisco3530",
+     "count": 2
+    },
+    {
+     "name": "Schlitz",
+     "count": 2
+    },
+    {
+     "name": "Diego",
+     "count": 2
+    },
+    {
+     "name": "ANDREWS BOAMAH",
+     "count": 2
+    },
+    {
+     "name": ",,,",
+     "count": 2
+    },
+    {
+     "name": "Aryak",
+     "count": 2
+    },
+    {
+     "name": "JoAaKeR",
+     "count": 1
+    },
+    {
+     "name": "samia",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-11-30",
+   "opponent": "AMT",
+   "teamSize": 30,
+   "ourStars": 80,
+   "theirStars": 90,
+   "ourDestruction": 93,
+   "theirDestruction": 100,
+   "owed": 60,
+   "used": 39,
+   "missedBy": [
+    {
+     "name": "Checheng.",
+     "count": 2
+    },
+    {
+     "name": "thegodlynoob",
+     "count": 2
+    },
+    {
+     "name": "JoAaKeR",
+     "count": 2
+    },
+    {
+     "name": "lemonyakult",
+     "count": 2
+    },
+    {
+     "name": "DaHairyVeer",
+     "count": 2
+    },
+    {
+     "name": "Hilkeröderjunge",
+     "count": 2
+    },
+    {
+     "name": "Lakers",
+     "count": 2
+    },
+    {
+     "name": "ANDREWS BOAMAH",
+     "count": 2
+    },
+    {
+     "name": "Aryak",
+     "count": 2
+    },
+    {
+     "name": "samia",
+     "count": 2
+    },
+    {
+     "name": "ano jay",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-12-16",
+   "opponent": "HYPER ARMY",
+   "teamSize": 35,
+   "ourStars": 95,
+   "theirStars": 58,
+   "ourDestruction": 94.2,
+   "theirDestruction": 58.9,
+   "owed": 70,
+   "used": 43,
+   "missedBy": [
+    {
+     "name": "FHM",
+     "count": 2
+    },
+    {
+     "name": "Oso",
+     "count": 2
+    },
+    {
+     "name": "Checheng.",
+     "count": 2
+    },
+    {
+     "name": "ريتاج احمد",
+     "count": 2
+    },
+    {
+     "name": "Kaiquezzy",
+     "count": 2
+    },
+    {
+     "name": "zaman777",
+     "count": 2
+    },
+    {
+     "name": "Lakers",
+     "count": 2
+    },
+    {
+     "name": "SayedRrules",
+     "count": 2
+    },
+    {
+     "name": "thenerve",
+     "count": 2
+    },
+    {
+     "name": "Progame04",
+     "count": 2
+    },
+    {
+     "name": ",,,",
+     "count": 2
+    },
+    {
+     "name": "Aryak",
+     "count": 2
+    },
+    {
+     "name": "KhanSher",
+     "count": 1
+    },
+    {
+     "name": "thegodlynoob",
+     "count": 1
+    },
+    {
+     "name": "Electro Dragon",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-12-20",
+   "opponent": "* DMA CLASH *",
+   "teamSize": 30,
+   "ourStars": 81,
+   "theirStars": 89,
+   "ourDestruction": 93.1,
+   "theirDestruction": 100,
+   "owed": 60,
+   "used": 42,
+   "missedBy": [
+    {
+     "name": "KhanSher",
+     "count": 2
+    },
+    {
+     "name": "ريتاج احمد",
+     "count": 2
+    },
+    {
+     "name": "LegitN00b98",
+     "count": 2
+    },
+    {
+     "name": "Progame04",
+     "count": 2
+    },
+    {
+     "name": ",,,",
+     "count": 2
+    },
+    {
+     "name": "ano jay",
+     "count": 2
+    },
+    {
+     "name": "bmriera",
+     "count": 1
+    },
+    {
+     "name": "thegodlynoob",
+     "count": 1
+    },
+    {
+     "name": "lemonyakult",
+     "count": 1
+    },
+    {
+     "name": "DaHairyVeer",
+     "count": 1
+    },
+    {
+     "name": "thenerve",
+     "count": 1
+    },
+    {
+     "name": "samia",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-12-24",
+   "opponent": "BD Maxx Wizards",
+   "teamSize": 35,
+   "ourStars": 83,
+   "theirStars": 103,
+   "ourDestruction": 81.9,
+   "theirDestruction": 99.3,
+   "owed": 70,
+   "used": 34,
+   "missedBy": [
+    {
+     "name": "Limeranch",
+     "count": 2
+    },
+    {
+     "name": "THE ROCK",
+     "count": 2
+    },
+    {
+     "name": "KhanSher",
+     "count": 2
+    },
+    {
+     "name": "Checheng.",
+     "count": 2
+    },
+    {
+     "name": "Kickass",
+     "count": 2
+    },
+    {
+     "name": "thegodlynoob",
+     "count": 2
+    },
+    {
+     "name": "Baba Ganoush",
+     "count": 2
+    },
+    {
+     "name": "lemonyakult",
+     "count": 2
+    },
+    {
+     "name": "ريتاج احمد",
+     "count": 2
+    },
+    {
+     "name": "Kaiquezzy",
+     "count": 2
+    },
+    {
+     "name": "Schlitz",
+     "count": 2
+    },
+    {
+     "name": "Meitei",
+     "count": 2
+    },
+    {
+     "name": "Lakers",
+     "count": 2
+    },
+    {
+     "name": "Progame04",
+     "count": 2
+    },
+    {
+     "name": "Aryak",
+     "count": 2
+    },
+    {
+     "name": "ano jay",
+     "count": 2
+    },
+    {
+     "name": "your mom",
+     "count": 1
+    },
+    {
+     "name": "bmriera",
+     "count": 1
+    },
+    {
+     "name": "LegitN00b98",
+     "count": 1
+    },
+    {
+     "name": ",,,",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "endDate": "2026-12-26",
+   "opponent": "Palembang Ura!!",
+   "teamSize": 35,
+   "ourStars": 77,
+   "theirStars": 105,
+   "ourDestruction": 77.1,
+   "theirDestruction": 100,
+   "owed": 70,
+   "used": 31,
+   "missedBy": [
+    {
+     "name": "your mom",
+     "count": 2
+    },
+    {
+     "name": "THE ROCK",
+     "count": 2
+    },
+    {
+     "name": "KhanSher",
+     "count": 2
+    },
+    {
+     "name": "Checheng.",
+     "count": 2
+    },
+    {
+     "name": "Kickass",
+     "count": 2
+    },
+    {
+     "name": "Baba Ganoush",
+     "count": 2
+    },
+    {
+     "name": "lemonyakult",
+     "count": 2
+    },
+    {
+     "name": "ريتاج احمد",
+     "count": 2
+    },
+    {
+     "name": "Kaiquezzy",
+     "count": 2
+    },
+    {
+     "name": "dashampion",
+     "count": 2
+    },
+    {
+     "name": "Lakers",
+     "count": 2
+    },
+    {
+     "name": "thenerve",
+     "count": 2
+    },
+    {
+     "name": "Progame04",
+     "count": 2
+    },
+    {
+     "name": ",,,",
+     "count": 2
+    },
+    {
+     "name": "Aryak",
+     "count": 2
+    },
+    {
+     "name": "REVANTH",
+     "count": 2
+    },
+    {
+     "name": "ano jay",
+     "count": 2
+    },
+    {
+     "name": "FHM",
+     "count": 1
+    },
+    {
+     "name": "thegodlynoob",
+     "count": 1
+    },
+    {
+     "name": "DaHairyVeer",
+     "count": 1
+    },
+    {
+     "name": "Schlitz",
+     "count": 1
+    },
+    {
+     "name": "Electro Dragon",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "players": [
+  {
+   "tag": "#GYVPLJRRL",
+   "name": "DaHairyVeer2",
+   "role": "coLeader",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 18,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": 2.6,
+   "quality": 92,
+   "flags": [],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 17,
+      "quality": 100
+     },
+     {
+      "stars": 2,
+      "dest": 91,
+      "th": 14,
+      "targetTH": 18,
+      "quality": 95
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 17,
+      "quality": 100
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 96,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 74
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 91,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 73,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 93,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 48
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 98,
+      "th": 15,
+      "targetTH": 17,
+      "quality": 89
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 74,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 75
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#28UUJQGVC",
+   "name": "Kickass",
+   "role": "admin",
+   "th": 18,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 10,
+   "warsEligible": 10,
+   "owed": 20,
+   "used": 16,
+   "missed": 4,
+   "hitDowns": 6,
+   "avgStars": 2.1,
+   "quality": 54,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 2,
+      "dest": 68,
+      "th": 17,
+      "targetTH": 15,
+      "quality": 34,
+      "hitDown": true
+     },
+     {
+      "stars": 2,
+      "dest": 50,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 69,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 69,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 67,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 73,
+      "th": 18,
+      "targetTH": 16,
+      "quality": 22,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 68,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 42,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 13,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 57,
+      "th": 18,
+      "targetTH": 17,
+      "quality": 39,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 17,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 86,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 47,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 16,
+      "quality": 50,
+      "hitDown": true
+     },
+     {
+      "stars": 2,
+      "dest": 62,
+      "th": 18,
+      "targetTH": 17,
+      "quality": 66,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 59,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 65,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 90,
+      "th": 18,
+      "targetTH": 15,
+      "quality": 18,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 14,
+      "quality": 25,
+      "hitDown": true
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#YCUPQPCY2",
+   "name": "DROGBA",
+   "role": "admin",
+   "th": 17,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 18,
+   "missed": 0,
+   "hitDowns": 3,
+   "avgStars": 2.7,
+   "quality": 83,
+   "flags": [
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 14,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 15,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 13,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 65,
+      "th": 16,
+      "targetTH": 18,
+      "quality": 50,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 16,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 16,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 97,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 82,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 100
+     },
+     {
+      "stars": 2,
+      "dest": 99,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 75,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 17,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 15,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 84,
+      "th": 17,
+      "targetTH": 19,
+      "quality": 85
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#9Y8JCVPGL",
+   "name": ",,,",
+   "role": "admin",
+   "th": 19,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-28",
+    "via": "raid weekend"
+   },
+   "idleDays": 3,
+   "warsJoined": 8,
+   "warsEligible": 10,
+   "owed": 16,
+   "used": 5,
+   "missed": 11,
+   "hitDowns": 1,
+   "avgStars": 1.8,
+   "quality": 59,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [],
+    [
+     {
+      "stars": 2,
+      "dest": 76,
+      "th": 18,
+      "targetTH": 16,
+      "quality": 69,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 80,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 70
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 68,
+      "th": 18,
+      "targetTH": 16,
+      "quality": 67,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 68,
+      "th": 18,
+      "targetTH": 16,
+      "quality": 21,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 77,
+      "th": 19,
+      "targetTH": 17,
+      "quality": 69,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#8YCVGRC08",
+   "name": "Checheng.",
+   "role": "admin",
+   "th": 17,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-24",
+    "via": "donations or levelling"
+   },
+   "idleDays": 7,
+   "warsJoined": 10,
+   "warsEligible": 10,
+   "owed": 20,
+   "used": 9,
+   "missed": 11,
+   "hitDowns": 2,
+   "avgStars": 2.4,
+   "quality": 70,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 17,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 78,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 63
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 90
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 92,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 80,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 89,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 47,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 13,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 15,
+      "quality": 50,
+      "hitDown": true
+     },
+     {
+      "stars": 2,
+      "dest": 86,
+      "th": 17,
+      "targetTH": 17,
+      "quality": 72,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#92L2Y2JG",
+   "name": "Seth",
+   "role": "admin",
+   "th": 17,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-25",
+    "via": "donations or levelling"
+   },
+   "idleDays": 6,
+   "warsJoined": 0,
+   "warsEligible": 10,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#LCVCL0LU0",
+   "name": "Limeranch",
+   "role": "coLeader",
+   "th": 18,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-14",
+    "via": "donations or levelling"
+   },
+   "idleDays": 17,
+   "warsJoined": 2,
+   "warsEligible": 10,
+   "owed": 4,
+   "used": 0,
+   "missed": 4,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "high"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    []
+   ]
+  },
+  {
+   "tag": "#GC28UJL8L",
+   "name": "zaman777",
+   "role": "admin",
+   "th": 17,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 8,
+   "warsEligible": 10,
+   "owed": 16,
+   "used": 12,
+   "missed": 4,
+   "hitDowns": 0,
+   "avgStars": 2.4,
+   "quality": 84,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 2,
+      "dest": 90,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 73,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 90
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 2,
+      "dest": 93,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 81,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 67,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 73
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 17,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 89,
+      "th": 17,
+      "targetTH": 17,
+      "quality": 72
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 2,
+      "dest": 93,
+      "th": 17,
+      "targetTH": 19,
+      "quality": 88
+     },
+     {
+      "stars": 2,
+      "dest": 74,
+      "th": 17,
+      "targetTH": 17,
+      "quality": 69,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 73,
+      "th": 17,
+      "targetTH": 17,
+      "quality": 68
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 17,
+      "targetTH": 18,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#QU2P02CQC",
+   "name": "REVANTH",
+   "role": "member",
+   "th": 18,
+   "isNew": true,
+   "lastActive": {
+    "date": "2026-12-25",
+    "via": "donations or levelling"
+   },
+   "idleDays": 6,
+   "warsJoined": 1,
+   "warsEligible": 2,
+   "owed": 2,
+   "used": 0,
+   "missed": 2,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#G2G8R9RPC",
+   "name": "gangster1000000",
+   "role": "admin",
+   "th": 16,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 0,
+   "warsEligible": 10,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#Q09L0QV8L",
+   "name": "dashampion",
+   "role": "member",
+   "th": 17,
+   "isNew": true,
+   "lastActive": {
+    "date": "2026-12-24",
+    "via": "joined the clan"
+   },
+   "idleDays": 7,
+   "warsJoined": 1,
+   "warsEligible": 1,
+   "owed": 2,
+   "used": 0,
+   "missed": 2,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#R292L228Q",
+   "name": "Ikena",
+   "role": "coLeader",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-26",
+    "via": "donations or levelling"
+   },
+   "idleDays": 5,
+   "warsJoined": 3,
+   "warsEligible": 10,
+   "owed": 6,
+   "used": 6,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": 2.8,
+   "quality": 98,
+   "flags": [],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 18,
+      "quality": 100
+     },
+     {
+      "stars": 2,
+      "dest": 92,
+      "th": 14,
+      "targetTH": 16,
+      "quality": 88,
+      "mirror": "likely"
+     }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100
+     }
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#GGRR02GLG",
+   "name": "jude",
+   "role": "admin",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 18,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": 2.7,
+   "quality": 91,
+   "flags": [],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 99,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 75
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 97,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 67
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 90
+     },
+     {
+      "stars": 1,
+      "dest": 70,
+      "th": 14,
+      "targetTH": 18,
+      "quality": 55
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 98,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 75
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 100
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#LQV9Q00R2",
+   "name": "Electro Dragon",
+   "role": "member",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 8,
+   "warsEligible": 9,
+   "owed": 16,
+   "used": 14,
+   "missed": 2,
+   "hitDowns": 2,
+   "avgStars": 2.4,
+   "quality": 74,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 11,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 100
+     },
+     {
+      "stars": 1,
+      "dest": 70,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 43,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 77,
+      "th": 15,
+      "targetTH": 17,
+      "quality": 83,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 52,
+      "th": 15,
+      "targetTH": 18,
+      "quality": 82
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 81,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 70,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 75,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 69
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 68,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 67,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 97,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 74,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 13,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 82,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 71,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#QLV80QQCY",
+   "name": "THE ROCK",
+   "role": "admin",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-29",
+    "via": "donations or levelling"
+   },
+   "idleDays": 2,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 14,
+   "missed": 4,
+   "hitDowns": 3,
+   "avgStars": 2.2,
+   "quality": 65,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 13,
+      "quality": 50,
+      "hitDown": true
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 13,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 98,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 67
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 95,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 49,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 90
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 76,
+      "th": 15,
+      "targetTH": 14,
+      "quality": 44,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 13,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 96,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 49
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 79,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 45,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 41,
+      "th": 15,
+      "targetTH": 16,
+      "quality": 39
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#QV9LVYCUR",
+   "name": "Oso",
+   "role": "member",
+   "th": 16,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-26",
+    "via": "war attack"
+   },
+   "idleDays": 5,
+   "warsJoined": 5,
+   "warsEligible": 6,
+   "owed": 10,
+   "used": 8,
+   "missed": 2,
+   "hitDowns": 8,
+   "avgStars": 2.3,
+   "quality": 24,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "high"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    [],
+    [
+     {
+      "stars": 2,
+      "dest": 98,
+      "th": 15,
+      "targetTH": 13,
+      "quality": 37,
+      "hitDown": true
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 12,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 13,
+      "quality": 25,
+      "hitDown": true
+     },
+     {
+      "stars": 1,
+      "dest": 85,
+      "th": 16,
+      "targetTH": 14,
+      "quality": 23,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 87,
+      "th": 16,
+      "targetTH": 13,
+      "quality": 18,
+      "hitDown": true
+     },
+     {
+      "stars": 1,
+      "dest": 92,
+      "th": 16,
+      "targetTH": 13,
+      "quality": 12,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 12,
+      "quality": 25,
+      "hitDown": true
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 11,
+      "quality": 25,
+      "hitDown": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#GRYP88PV",
+   "name": "Kaiquezzy",
+   "role": "member",
+   "th": 16,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-22",
+    "via": "donations or levelling"
+   },
+   "idleDays": 9,
+   "warsJoined": 3,
+   "warsEligible": 4,
+   "owed": 6,
+   "used": 0,
+   "missed": 6,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#GRGL2UUUJ",
+   "name": "Toslim",
+   "role": "member",
+   "th": 13,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 8,
+   "warsEligible": 10,
+   "owed": 16,
+   "used": 16,
+   "missed": 0,
+   "hitDowns": 1,
+   "avgStars": 2.9,
+   "quality": 91,
+   "flags": [
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 15,
+      "quality": 100
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 10,
+      "quality": 25,
+      "hitDown": true
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 1,
+      "dest": 92,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 48,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#GV8P2GCJL",
+   "name": "Aryak",
+   "role": "member",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-07",
+    "via": "raid weekend"
+   },
+   "idleDays": 24,
+   "warsJoined": 7,
+   "warsEligible": 8,
+   "owed": 14,
+   "used": 0,
+   "missed": 14,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "high"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#R8GPLGRVQ",
+   "name": "LegitN00b98",
+   "role": "coLeader",
+   "th": 13,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-28",
+    "via": "raid weekend"
+   },
+   "idleDays": 3,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 14,
+   "missed": 4,
+   "hitDowns": 0,
+   "avgStars": 2.6,
+   "quality": 90,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 12,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 12,
+      "targetTH": 12,
+      "quality": 100
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 1,
+      "dest": 56,
+      "th": 13,
+      "targetTH": 18,
+      "quality": 51
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 61,
+      "th": 13,
+      "targetTH": 15,
+      "quality": 78
+     },
+     {
+      "stars": 2,
+      "dest": 73,
+      "th": 13,
+      "targetTH": 16,
+      "quality": 89
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 48,
+      "th": 13,
+      "targetTH": 18,
+      "quality": 48
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#PJ22QYY22",
+   "name": "thegodlynoob",
+   "role": "admin",
+   "th": 13,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-28",
+    "via": "raid weekend"
+   },
+   "idleDays": 3,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 5,
+   "missed": 13,
+   "hitDowns": 0,
+   "avgStars": 2.6,
+   "quality": 87,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    }
+   ],
+   "history": [
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 83,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 71
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 64,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 66,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#GYC8Q2R20",
+   "name": "lucky",
+   "role": "admin",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-29",
+    "via": "donations or levelling"
+   },
+   "idleDays": 2,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 17,
+   "missed": 1,
+   "hitDowns": 2,
+   "avgStars": 2.5,
+   "quality": 78,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 78,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 70
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 11,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 11,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 92,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 73,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 9,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 84,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 46,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 16,
+      "quality": 100
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 65,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 66,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 64,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 66,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 58,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 40
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#PVGPV2CR",
+   "name": "SayedRrules",
+   "role": "member",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-05",
+    "via": "donations or levelling"
+   },
+   "idleDays": 26,
+   "warsJoined": 1,
+   "warsEligible": 4,
+   "owed": 2,
+   "used": 0,
+   "missed": 2,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "high"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#Y9P09C9LR",
+   "name": "thenerve",
+   "role": "admin",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 7,
+   "warsEligible": 9,
+   "owed": 14,
+   "used": 7,
+   "missed": 7,
+   "hitDowns": 2,
+   "avgStars": 2,
+   "quality": 53,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    [],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 55,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 39,
+      "mirror": "likely"
+     },
+     {
+      "stars": 0,
+      "dest": 36,
+      "th": 13,
+      "targetTH": 15,
+      "quality": 11
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 11,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 82,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 46,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 11,
+      "quality": 25,
+      "hitDown": true
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 12,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#GCGVGG09Q",
+   "name": "ano jay",
+   "role": "member",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 5,
+   "warsEligible": 5,
+   "owed": 10,
+   "used": 3,
+   "missed": 7,
+   "hitDowns": 1,
+   "avgStars": 2.7,
+   "quality": 24,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "stars": 2,
+      "dest": 83,
+      "th": 13,
+      "targetTH": 12,
+      "quality": 71,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 11,
+      "quality": 0,
+      "mirror": "likely",
+      "repeat": true
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 11,
+      "quality": 0,
+      "hitDown": true,
+      "repeat": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#QU0VVP8RJ",
+   "name": "DaHairyVeer",
+   "role": "coLeader",
+   "th": 11,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 14,
+   "missed": 4,
+   "hitDowns": 1,
+   "avgStars": 2.6,
+   "quality": 84,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 10,
+      "targetTH": 10,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 10,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 7,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 8,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 0,
+      "dest": 16,
+      "th": 11,
+      "targetTH": 8,
+      "quality": 4,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 10,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 10,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 11,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 11,
+      "quality": 100
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 10,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 65,
+      "th": 11,
+      "targetTH": 13,
+      "quality": 80,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 8,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 78,
+      "th": 11,
+      "targetTH": 13,
+      "quality": 83
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 11,
+      "targetTH": 9,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#GV2LCQPYC",
+   "name": "ريتاج احمد",
+   "role": "member",
+   "th": 13,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-22",
+    "via": "donations or levelling"
+   },
+   "idleDays": 9,
+   "warsJoined": 4,
+   "warsEligible": 5,
+   "owed": 8,
+   "used": 0,
+   "missed": 8,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#P9JRU9GY2",
+   "name": "yuwen",
+   "role": "member",
+   "th": 13,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 0,
+   "warsEligible": 8,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#QVPQ8G2VQ",
+   "name": "your mom",
+   "role": "member",
+   "th": 13,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 2,
+   "warsEligible": 2,
+   "owed": 4,
+   "used": 1,
+   "missed": 3,
+   "hitDowns": 0,
+   "avgStars": 2,
+   "quality": 67,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "stars": 2,
+      "dest": 67,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 67
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#R0LJC8GJG",
+   "name": "lemonyakult",
+   "role": "member",
+   "th": 13,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-28",
+    "via": "donations or levelling"
+   },
+   "idleDays": 3,
+   "warsJoined": 7,
+   "warsEligible": 8,
+   "owed": 14,
+   "used": 7,
+   "missed": 7,
+   "hitDowns": 1,
+   "avgStars": 3,
+   "quality": 91,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 12,
+      "targetTH": 11,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 12,
+      "targetTH": 11,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 12,
+      "targetTH": 12,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 12,
+      "targetTH": 13,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 11,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 11,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#R0U9URRJQ",
+   "name": "samia",
+   "role": "member",
+   "th": 9,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 6,
+   "warsEligible": 7,
+   "owed": 12,
+   "used": 8,
+   "missed": 4,
+   "hitDowns": 1,
+   "avgStars": 2.3,
+   "quality": 71,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    [],
+    [
+     {
+      "stars": 0,
+      "dest": 36,
+      "th": 8,
+      "targetTH": 9,
+      "quality": 10,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 9,
+      "targetTH": 7,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 9,
+      "targetTH": 9,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 0,
+      "dest": 24,
+      "th": 9,
+      "targetTH": 13,
+      "quality": 8,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 9,
+      "targetTH": 5,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 9,
+      "targetTH": 7,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 9,
+      "targetTH": 8,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 9,
+      "targetTH": 10,
+      "quality": 100
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#RYLL90GG",
+   "name": "FHM",
+   "role": "admin",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-28",
+    "via": "raid weekend"
+   },
+   "idleDays": 3,
+   "warsJoined": 7,
+   "warsEligible": 10,
+   "owed": 14,
+   "used": 7,
+   "missed": 7,
+   "hitDowns": 0,
+   "avgStars": 1.9,
+   "quality": 65,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 2,
+      "dest": 69,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 67,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 84,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 71
+     }
+    ],
+    [],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 80,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 70,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 72,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 43
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 60,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 65,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 77,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 69
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 89,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 72,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#YVPVGYLJ",
+   "name": "bmriera",
+   "role": "member",
+   "th": 18,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 3,
+   "warsEligible": 3,
+   "owed": 6,
+   "used": 4,
+   "missed": 2,
+   "hitDowns": 0,
+   "avgStars": 1.8,
+   "quality": 63,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "stars": 2,
+      "dest": 65,
+      "th": 18,
+      "targetTH": 19,
+      "quality": 73,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 65,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 66,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 63,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 66
+     },
+     {
+      "stars": 1,
+      "dest": 71,
+      "th": 18,
+      "targetTH": 19,
+      "quality": 47,
+      "mirror": "likely"
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#LVCJPGLQC",
+   "name": "KhanSher",
+   "role": "admin",
+   "th": 18,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-19",
+    "via": "donations or levelling"
+   },
+   "idleDays": 12,
+   "warsJoined": 6,
+   "warsEligible": 10,
+   "owed": 12,
+   "used": 3,
+   "missed": 9,
+   "hitDowns": 1,
+   "avgStars": 1.3,
+   "quality": 43,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 1,
+      "dest": 60,
+      "th": 17,
+      "targetTH": 16,
+      "quality": 40,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 78,
+      "th": 17,
+      "targetTH": 15,
+      "quality": 22,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 65,
+      "th": 18,
+      "targetTH": 17,
+      "quality": 66,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#9Q08VPPQ",
+   "name": "Bros118",
+   "role": "admin",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-23",
+    "via": "donations or levelling"
+   },
+   "idleDays": 8,
+   "warsJoined": 0,
+   "warsEligible": 4,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "idle",
+     "level": "warn"
+    },
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#P29Y2RLYL",
+   "name": "Baba Ganoush",
+   "role": "member",
+   "th": 18,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-27",
+    "via": "donations or levelling"
+   },
+   "idleDays": 4,
+   "warsJoined": 4,
+   "warsEligible": 4,
+   "owed": 8,
+   "used": 4,
+   "missed": 4,
+   "hitDowns": 0,
+   "avgStars": 1.8,
+   "quality": 62,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "stars": 2,
+      "dest": 96,
+      "th": 18,
+      "targetTH": 17,
+      "quality": 74,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 79,
+      "th": 18,
+      "targetTH": 17,
+      "quality": 63
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 64,
+      "th": 18,
+      "targetTH": 19,
+      "quality": 73,
+      "mirror": "likely"
+     },
+     {
+      "stars": 1,
+      "dest": 75,
+      "th": 18,
+      "targetTH": 17,
+      "quality": 39
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#Q8QPY2L2",
+   "name": "Aaron",
+   "role": "admin",
+   "th": 19,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 9,
+   "warsEligible": 10,
+   "owed": 18,
+   "used": 17,
+   "missed": 1,
+   "hitDowns": 6,
+   "avgStars": 2.2,
+   "quality": 53,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 2,
+      "dest": 58,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 65,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 2,
+      "dest": 70,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 68,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 10,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 64,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 66,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 66,
+      "th": 19,
+      "targetTH": 17,
+      "quality": 33,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 96,
+      "th": 19,
+      "targetTH": 16,
+      "quality": 19,
+      "hitDown": true
+     },
+     {
+      "stars": 2,
+      "dest": 87,
+      "th": 19,
+      "targetTH": 17,
+      "quality": 36,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 57,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 64,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 16,
+      "quality": 25,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 57,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 64,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 71,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 61
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 79,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 70,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 17,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 62,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 66,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 66,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 60
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 59,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 65,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 55,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 64
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#9RQRQQRCQ",
+   "name": "ι ο γ α ι τ γ",
+   "role": "member",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 0,
+   "warsEligible": 4,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#CVLPRGYY",
+   "name": "Schlitz",
+   "role": "admin",
+   "th": 16,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-27",
+    "via": "donations or levelling"
+   },
+   "idleDays": 4,
+   "warsJoined": 7,
+   "warsEligible": 10,
+   "owed": 14,
+   "used": 8,
+   "missed": 6,
+   "hitDowns": 1,
+   "avgStars": 2.9,
+   "quality": 90,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 15,
+      "targetTH": 15,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 15,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 14,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 17,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 16,
+      "targetTH": 16,
+      "quality": 100
+     }
+    ],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 93,
+      "th": 16,
+      "targetTH": 15,
+      "quality": 73,
+      "mirror": "likely"
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#GYVCGJJG2",
+   "name": "Meitei",
+   "role": "member",
+   "th": 18,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-28",
+    "via": "donations or levelling"
+   },
+   "idleDays": 3,
+   "warsJoined": 4,
+   "warsEligible": 5,
+   "owed": 8,
+   "used": 6,
+   "missed": 2,
+   "hitDowns": 3,
+   "avgStars": 2,
+   "quality": 45,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    },
+    {
+     "type": "hitdown",
+     "level": "high"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    [],
+    [
+     {
+      "stars": 1,
+      "dest": 79,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 45,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 70,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 68
+     }
+    ],
+    [
+     {
+      "stars": 1,
+      "dest": 82,
+      "th": 18,
+      "targetTH": 16,
+      "quality": 23,
+      "hitDown": true
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 16,
+      "quality": 50,
+      "hitDown": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 69,
+      "th": 18,
+      "targetTH": 17,
+      "quality": 61
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 15,
+      "quality": 25,
+      "hitDown": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#R00YJ900G",
+   "name": "Lakers",
+   "role": "coLeader",
+   "th": 13,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-30",
+    "via": "donations or levelling"
+   },
+   "idleDays": 1,
+   "warsJoined": 5,
+   "warsEligible": 10,
+   "owed": 10,
+   "used": 0,
+   "missed": 10,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    }
+   ],
+   "history": [
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#2299L899V",
+   "name": "Dr.B00m",
+   "role": "admin",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 5,
+   "warsEligible": 10,
+   "owed": 10,
+   "used": 10,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": 2.4,
+   "quality": 81,
+   "flags": [],
+   "history": [
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 15,
+      "quality": 100
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 13,
+      "targetTH": 14,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 0,
+      "dest": 47,
+      "th": 14,
+      "targetTH": 18,
+      "quality": 15
+     },
+     {
+      "stars": 1,
+      "dest": 61,
+      "th": 14,
+      "targetTH": 15,
+      "quality": 44,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 14,
+      "targetTH": 13,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 64,
+      "th": 14,
+      "targetTH": 14,
+      "quality": 66
+     }
+    ],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#L9P9CY20G",
+   "name": "Limerence",
+   "role": "coLeader",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-26",
+    "via": "donations or levelling"
+   },
+   "idleDays": 5,
+   "warsJoined": 0,
+   "warsEligible": 10,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#GQLRC8P8",
+   "name": "cristian franco",
+   "role": "member",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-11-27",
+    "via": "joined the clan"
+   },
+   "idleDays": 34,
+   "warsJoined": 0,
+   "warsEligible": 5,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "idle",
+     "level": "high"
+    },
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#G8VGPGY8J",
+   "name": "asap",
+   "role": "admin",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-16",
+    "via": "donations or levelling"
+   },
+   "idleDays": 15,
+   "warsJoined": 0,
+   "warsEligible": 10,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "idle",
+     "level": "high"
+    },
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#2L2LGVR0Y",
+   "name": "Sekhon",
+   "role": "admin",
+   "th": 19,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-28",
+    "via": "raid weekend"
+   },
+   "idleDays": 3,
+   "warsJoined": 10,
+   "warsEligible": 10,
+   "owed": 20,
+   "used": 18,
+   "missed": 2,
+   "hitDowns": 0,
+   "avgStars": 2.7,
+   "quality": 89,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    [
+     {
+      "stars": 2,
+      "dest": 78,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 70,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 18,
+      "targetTH": 18,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 93,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 73,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 89,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 72
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 2,
+      "dest": 68,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 67
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 95,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 74,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 100
+     }
+    ],
+    [
+     {
+      "stars": 2,
+      "dest": 97,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 74,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 90
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 100,
+      "mirror": "likely"
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 18,
+      "quality": 90
+     }
+    ],
+    [
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 100,
+      "mirror": "likely"
+     },
+     {
+      "stars": 3,
+      "dest": 100,
+      "th": 19,
+      "targetTH": 19,
+      "quality": 100
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#9RLCR8GRY",
+   "name": "THE GODFATHER",
+   "role": "member",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-31",
+    "via": "donations or levelling"
+   },
+   "idleDays": 0,
+   "warsJoined": 0,
+   "warsEligible": 4,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#QQ88UP9C2",
+   "name": "Progame04",
+   "role": "member",
+   "th": 15,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-22",
+    "via": "donations or levelling"
+   },
+   "idleDays": 9,
+   "warsJoined": 4,
+   "warsEligible": 4,
+   "owed": 8,
+   "used": 0,
+   "missed": 8,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "missed",
+     "level": "high"
+    },
+    {
+     "type": "idle",
+     "level": "warn"
+    }
+   ],
+   "history": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ],
+    [
+     {
+      "missed": true
+     },
+     {
+      "missed": true
+     }
+    ]
+   ]
+  },
+  {
+   "tag": "#R8PJY0U0J",
+   "name": "Didetz",
+   "role": "leader",
+   "th": 14,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-11-30",
+    "via": "raid weekend"
+   },
+   "idleDays": 31,
+   "warsJoined": 0,
+   "warsEligible": 10,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "idle",
+     "level": "high"
+    },
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "tag": "#LJLLP2GR8",
+   "name": "surje",
+   "role": "admin",
+   "th": 19,
+   "isNew": false,
+   "lastActive": {
+    "date": "2026-12-27",
+    "via": "donations or levelling"
+   },
+   "idleDays": 4,
+   "warsJoined": 0,
+   "warsEligible": 10,
+   "owed": 0,
+   "used": 0,
+   "missed": 0,
+   "hitDowns": 0,
+   "avgStars": null,
+   "quality": null,
+   "flags": [
+    {
+     "type": "nowars",
+     "level": "info"
+    }
+   ],
+   "history": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}
