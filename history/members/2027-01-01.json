@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "capturedAt": "2027-01-01T15:49:43.844Z",
+  "capturedAt": "2027-01-01T22:15:33.355Z",
   "clanLevel": 10,
   "memberCount": 40,
   "members": [
@@ -22,7 +22,7 @@
       "th": 15,
       "expLevel": 149,
       "trophies": 413,
-      "donations": 224,
+      "donations": 274,
       "donationsReceived": 0,
       "capitalContributions": 0
     },
@@ -130,7 +130,7 @@
       "name": "jude",
       "role": "admin",
       "th": 15,
-      "expLevel": 130,
+      "expLevel": 131,
       "trophies": 528,
       "donations": 112,
       "donationsReceived": 0,
@@ -142,7 +142,7 @@
       "role": "member",
       "th": 15,
       "expLevel": 189,
-      "trophies": 457,
+      "trophies": 489,
       "donations": 185,
       "donationsReceived": 0,
       "capitalContributions": 0
@@ -317,7 +317,7 @@
       "name": "ι ο γ α ι τ γ",
       "role": "member",
       "th": 15,
-      "expLevel": 189,
+      "expLevel": 190,
       "trophies": 0,
       "donations": 682,
       "donationsReceived": 565,
@@ -419,7 +419,7 @@
       "expLevel": 218,
       "trophies": 0,
       "donations": 621,
-      "donationsReceived": 655,
+      "donationsReceived": 705,
       "capitalContributions": 0
     },
     {
