@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T06:55:27.480Z",
+ "generatedAt": "2027-01-01T15:49:44.523Z",
  "config": {
   "WAR_WINDOW": 10,
   "SEASON_GAP_DAYS": 5,
@@ -674,6 +674,39 @@
    ],
    "players": [
     {
+     "tag": "#8Q0P2VUQL",
+     "name": "BZ the Great",
+     "role": "member",
+     "th": 19,
+     "isNew": true,
+     "lastActive": {
+      "date": "2027-01-01",
+      "via": "joined the clan"
+     },
+     "idleDays": 0,
+     "warsJoined": 0,
+     "warsEligible": 0,
+     "owed": 0,
+     "used": 0,
+     "missed": 0,
+     "hitDowns": 0,
+     "avgStars": null,
+     "quality": null,
+     "flags": [],
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
      "tag": "#GYVPLJRRL",
      "name": "DaHairyVeer2",
      "role": "coLeader",
@@ -857,10 +890,10 @@
      "th": 18,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 10,
      "warsEligible": 10,
      "owed": 20,
@@ -1037,10 +1070,10 @@
      "th": 17,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 9,
      "warsEligible": 10,
      "owed": 18,
@@ -2030,10 +2063,10 @@
      "th": 15,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-29",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 3,
+     "idleDays": 0,
      "warsJoined": 9,
      "warsEligible": 10,
      "owed": 18,
@@ -4464,10 +4497,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 10,
      "warsEligible": 10,
      "owed": 20,
@@ -4734,10 +4767,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-27",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 5,
+     "idleDays": 0,
      "warsJoined": 0,
      "warsEligible": 10,
      "owed": 0,
@@ -5150,6 +5183,36 @@
    ],
    "players": [
     {
+     "tag": "#8Q0P2VUQL",
+     "name": "BZ the Great",
+     "role": "member",
+     "th": 19,
+     "isNew": true,
+     "lastActive": {
+      "date": "2027-01-01",
+      "via": "joined the clan"
+     },
+     "idleDays": 0,
+     "warsJoined": 0,
+     "warsEligible": 0,
+     "owed": 0,
+     "used": 0,
+     "missed": 0,
+     "hitDowns": 0,
+     "avgStars": null,
+     "quality": null,
+     "flags": [],
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
      "tag": "#GYVPLJRRL",
      "name": "DaHairyVeer2",
      "role": "coLeader",
@@ -5249,10 +5312,10 @@
      "th": 18,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -5342,10 +5405,10 @@
      "th": 17,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -6075,10 +6138,10 @@
      "th": 15,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-29",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 3,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7599,10 +7662,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7761,10 +7824,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-27",
+      "date": "2027-01-01",
       "via": "donations or levelling"
      },
-     "idleDays": 5,
+     "idleDays": 0,
      "warsJoined": 0,
      "warsEligible": 7,
      "owed": 0,
