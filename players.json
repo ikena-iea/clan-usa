@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T02:43:33.943Z",
+ "generatedAt": "2027-01-02T10:24:07.324Z",
  "config": {
   "WAR_WINDOW": 10,
   "SEASON_GAP_DAYS": 5,
@@ -2222,10 +2222,10 @@
      "th": 13,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 8,
      "warsEligible": 10,
      "owed": 16,
@@ -2994,10 +2994,10 @@
      "th": 11,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 8,
      "warsEligible": 10,
      "owed": 16,
@@ -3416,10 +3416,10 @@
      "th": 9,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 3,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 8,
      "owed": 14,
@@ -3545,10 +3545,10 @@
      "th": 18,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 4,
      "warsEligible": 4,
      "owed": 8,
@@ -3777,10 +3777,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 9,
      "warsEligible": 10,
      "owed": 18,
@@ -3963,10 +3963,10 @@
      "th": 15,
      "isNew": false,
      "lastActive": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 0,
      "warsEligible": 5,
      "owed": 0,
@@ -4001,10 +4001,10 @@
      "th": 16,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-27",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 6,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 10,
      "owed": 14,
@@ -4724,10 +4724,10 @@
      "th": 15,
      "isNew": false,
      "lastActive": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 0,
      "warsEligible": 5,
      "owed": 0,
@@ -6263,10 +6263,10 @@
      "th": 13,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -6728,10 +6728,10 @@
      "th": 11,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7007,10 +7007,10 @@
      "th": 9,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-30",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 3,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7100,10 +7100,10 @@
      "th": 18,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 2,
+     "idleDays": 0,
      "warsJoined": 0,
      "warsEligible": 0,
      "owed": 0,
@@ -7229,10 +7229,10 @@
      "th": 19,
      "isNew": false,
      "lastActive": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7322,10 +7322,10 @@
      "th": 15,
      "isNew": false,
      "lastActive": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 0,
      "warsEligible": 0,
      "owed": 0,
@@ -7352,10 +7352,10 @@
      "th": 16,
      "isNew": false,
      "lastActive": {
-      "date": "2026-12-27",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 6,
+     "idleDays": 0,
      "warsJoined": 7,
      "warsEligible": 7,
      "owed": 7,
@@ -7826,10 +7826,10 @@
      "th": 15,
      "isNew": false,
      "lastActive": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "via": "donations or levelling"
      },
-     "idleDays": 1,
+     "idleDays": 0,
      "warsJoined": 0,
      "warsEligible": 0,
      "owed": 0,
